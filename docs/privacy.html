@@ -84,7 +84,7 @@
 
         <h2>1. Overview</h2>
         <p>JapaMalaSol ("the App") is published by MidMightBit Games, based in Melbourne, VIC, Australia. The App is a mantra meditation tool for the Solana Seeker device. It provides a digital Japa Mala (prayer bead counter), a library of traditional Hindu mantras, daily wisdom quotes, and a home screen widget.</p>
-        <p>JapaMalaSol is built with privacy as a core principle. We do not collect personal data, we do not use analytics or tracking services, we do not store data in the cloud, and we do not serve advertisements. All data remains on your device.</p>
+        <p>JapaMalaSol is built with privacy as a core principle. We do not collect personal data, we do not build a profile of you, and we do not serve advertisements. The only data we receive is anonymous, aggregate usage analytics that contain no personal data (see Section 4A). All of your practice data remains on your device.</p>
 
         <h2>2. Legal Basis for Data Processing</h2>
         <p>Under the EU General Data Protection Regulation (GDPR) and UK GDPR, the legal basis for processing your wallet public address (if you choose to connect a wallet) is <strong>legitimate interest</strong> (Article 6(1)(f)) &mdash; specifically, the legitimate interest in providing SGT verification that you voluntarily opt into by connecting your wallet. This processing is minimal, expected by the user, and proportionate.</p>
@@ -122,7 +122,7 @@
             <li>Personal information (name, email, address)</li>
             <li>Location data</li>
             <li>Device identifiers</li>
-            <li>Usage analytics or telemetry</li>
+            <li>Personally-identifiable usage analytics or telemetry (we collect only anonymous aggregate counts &mdash; see Section 4A)</li>
             <li>Crash reports</li>
             <li>Advertising identifiers</li>
             <li>Browsing history</li>
@@ -131,6 +131,10 @@
             <li>Payment card details or bank information</li>
             <li>Cookies or similar tracking technologies</li>
         </ul>
+
+        <h2>4A. Anonymous Usage Analytics</h2>
+        <p>JapaMalaSol sends anonymous, aggregate usage events to our own privacy-preserving analytics service &mdash; a Cloudflare Worker with a D1 database that we operate. Each event records only the event name (for example, "app opened" or "a 108-bead round completed"), the date, and an approximate country and city that Cloudflare derives at its network edge from the connection.</p>
+        <p>Your IP address is never logged or stored by us. No user or device identifier, no wallet address, no mantra or meditation history, and no content of your practice is ever transmitted. Only aggregate counts &mdash; how many times each event occurred, per country, per day &mdash; are retained. Because this data is anonymous and aggregate, it is not personal data under GDPR Recital 26 and equivalent laws, and no consent is required. We use no third-party analytics SDKs and no advertising trackers.</p>
 
         <h2>5. Wallet Connection (Optional)</h2>
         <p>JapaMalaSol supports optional wallet connection via Sign In With Solana (SIWS) using the Solana Mobile Wallet Adapter (MWA). Wallet connection enables:</p>
@@ -151,12 +155,12 @@
         <p>The App does not collect or store your IP address. However, when the App makes network requests to Solana RPC endpoints, <strong>your IP address is transmitted to those services</strong> as part of standard internet protocol. MidMightBit Games has no access to any logs or data collected by third-party RPC providers.</p>
 
         <h2>8. Data Storage and Security</h2>
-        <p>All data is stored locally on your device. No data is transmitted to any server owned or operated by MidMightBit Games. Security measures include:</p>
+        <p>Your practice data and wallet address are stored locally on your device. The only data transmitted to a server we operate is the anonymous, aggregate usage analytics described in Section 4A, which contain no personal data. Security measures include:</p>
         <ul>
             <li>Wallet public address encrypted with Android EncryptedSharedPreferences (AES-256)</li>
             <li>Encryption keys secured by the Android Keystore</li>
             <li>HTTPS enforced for all network connections</li>
-            <li>No cloud storage, no server-side databases, no remote backups</li>
+            <li>No cloud storage of your personal or practice data, no server-side database of personal data, no remote backups</li>
             <li><strong>allowBackup</strong> is set to <strong>false</strong> in the App manifest to prevent wallet data from being included in device backups</li>
         </ul>
 
@@ -286,7 +290,7 @@
 
         <h2>1. نظرة عامة</h2>
         <p>JapaMalaSol ("التطبيق") تنشره MidMightBit Games، ومقرّها ملبورن، فيكتوريا، أستراليا. التطبيق أداة للتأمل بالمانترا مخصصة لجهاز Solana Seeker. وهو يوفّر مسبحة جابا مالا رقمية (عدّاد حبات الصلاة)، ومكتبة من المانترات الهندوسية التقليدية، واقتباسات حكمة يومية، وأداة على الشاشة الرئيسية.</p>
-        <p>صُمِّم JapaMalaSol والخصوصية مبدأ أساسي فيه. نحن لا نجمع بيانات شخصية، ولا نستخدم خدمات تحليلات أو تتبّع، ولا نخزّن البيانات في السحابة، ولا نعرض إعلانات. وتبقى جميع البيانات على جهازك.</p>
+        <p>صُمِّم JapaMalaSol والخصوصية مبدأ أساسي فيه. نحن لا نجمع بيانات شخصية، ولا نبني ملفًا تعريفيًا عنك، ولا نعرض إعلانات. البيانات الوحيدة التي نتلقاها هي تحليلات استخدام مجهولة ومجمّعة لا تتضمن أي بيانات شخصية (انظر القسم 4A). وتبقى جميع بيانات ممارستك على جهازك.</p>
 
         <h2>2. الأساس القانوني لمعالجة البيانات</h2>
         <p>بموجب اللائحة العامة لحماية البيانات في الاتحاد الأوروبي (GDPR) واللائحة البريطانية GDPR، فإن الأساس القانوني لمعالجة العنوان العام لمحفظتك (إذا اخترت ربط محفظة) هو <strong>المصلحة المشروعة</strong> (المادة 6(1)(و)) &mdash; وتحديدًا المصلحة المشروعة في توفير التحقق من SGT الذي تختار الاشتراك فيه طوعًا بربط محفظتك. وهذه المعالجة محدودة، ومتوقَّعة من المستخدم، ومتناسبة.</p>
@@ -324,7 +328,7 @@
             <li>المعلومات الشخصية (الاسم، البريد الإلكتروني، العنوان)</li>
             <li>بيانات الموقع</li>
             <li>معرّفات الجهاز</li>
-            <li>تحليلات الاستخدام أو بيانات القياس عن بُعد</li>
+            <li>تحليلات الاستخدام أو بيانات القياس عن بُعد المُعرِّفة للهوية الشخصية (لا نجمع سوى أعداد إجمالية مجهولة &mdash; انظر القسم 4A)</li>
             <li>تقارير الأعطال</li>
             <li>معرّفات الإعلانات</li>
             <li>سجل التصفح</li>
@@ -333,6 +337,10 @@
             <li>تفاصيل بطاقات الدفع أو المعلومات المصرفية</li>
             <li>ملفات تعريف الارتباط أو تقنيات التتبع المشابهة</li>
         </ul>
+
+        <h2>4A. تحليلات الاستخدام المجهولة</h2>
+        <p>يرسل JapaMalaSol أحداث استخدام مجهولة ومجمّعة إلى خدمة التحليلات الخاصة بنا التي تحافظ على الخصوصية &mdash; وهي Cloudflare Worker مع قاعدة بيانات D1 نشغّلها بأنفسنا. ولا يسجّل كل حدث سوى اسم الحدث (على سبيل المثال، "فتح التطبيق" أو "اكتملت جولة من 108 حبات")، والتاريخ، وبلدًا ومدينةً تقريبيين تستنتجهما Cloudflare عند حافة شبكتها من الاتصال.</p>
+        <p>لا نسجّل عنوان IP الخاص بك أو نخزّنه أبدًا. ولا يُنقل أبدًا أي معرّف مستخدم أو جهاز، ولا أي عنوان محفظة، ولا أي سجل مانترا أو تأمل، ولا أي محتوى من ممارستك. ولا يُحتفظ سوى بالأعداد المجمّعة &mdash; كم مرة وقع كل حدث، لكل بلد، ولكل يوم. ولأن هذه البيانات مجهولة ومجمّعة، فهي ليست بيانات شخصية بموجب الحيثية 26 من GDPR والقوانين المماثلة، ولا تتطلب أي موافقة. ونحن لا نستخدم أي حزم تطوير تحليلات تابعة لأطراف خارجية ولا أي أدوات تتبّع إعلانية.</p>
 
         <h2>5. ربط المحفظة (اختياري)</h2>
         <p>يدعم JapaMalaSol ربطًا اختياريًا بالمحفظة عبر تسجيل الدخول باستخدام Solana (SIWS) باستخدام Solana Mobile Wallet Adapter (MWA). ويتيح ربط المحفظة ما يلي:</p>
@@ -353,12 +361,12 @@
         <p>لا يجمع التطبيق عنوان IP الخاص بك ولا يخزّنه. ومع ذلك، عندما يُجري التطبيق طلبات شبكة إلى نقاط نهاية Solana RPC، <strong>يُنقل عنوان IP الخاص بك إلى تلك الخدمات</strong> كجزء من بروتوكول الإنترنت القياسي. وليس لدى MidMightBit Games أي وصول إلى أي سجلات أو بيانات يجمعها مزوّدو RPC الخارجيون.</p>
 
         <h2>8. تخزين البيانات وأمانها</h2>
-        <p>تُخزَّن جميع البيانات محليًا على جهازك. ولا تُنقل أي بيانات إلى أي خادم تملكه أو تشغّله MidMightBit Games. وتشمل الإجراءات الأمنية ما يلي:</p>
+        <p>تُخزَّن بيانات ممارستك وعنوان محفظتك محليًا على جهازك. والبيانات الوحيدة التي تُنقل إلى خادم نشغّله هي تحليلات الاستخدام المجهولة والمجمّعة الموضّحة في القسم 4A، والتي لا تتضمن أي بيانات شخصية. وتشمل الإجراءات الأمنية ما يلي:</p>
         <ul>
             <li>تشفير العنوان العام للمحفظة باستخدام Android EncryptedSharedPreferences (AES-256)</li>
             <li>تأمين مفاتيح التشفير بواسطة Android Keystore</li>
             <li>فرض HTTPS على جميع اتصالات الشبكة</li>
-            <li>لا تخزين سحابي، ولا قواعد بيانات على جانب الخادم، ولا نسخ احتياطية عن بُعد</li>
+            <li>لا تخزين سحابي لبياناتك الشخصية أو بيانات ممارستك، ولا قاعدة بيانات على جانب الخادم للبيانات الشخصية، ولا نسخ احتياطية عن بُعد</li>
             <li>تم ضبط <strong>allowBackup</strong> على <strong>false</strong> في بيان التطبيق لمنع إدراج بيانات المحفظة في النسخ الاحتياطية للجهاز</li>
         </ul>
 
@@ -488,7 +496,7 @@
 
         <h2>1. সংক্ষিপ্ত বিবরণ</h2>
         <p>JapaMalaSol ("অ্যাপ") প্রকাশ করেছে MidMightBit Games, যার অবস্থান Melbourne, VIC, Australia। অ্যাপটি Solana Seeker ডিভাইসের জন্য একটি মন্ত্র ধ্যানের সরঞ্জাম। এটি একটি ডিজিটাল জপ মালা (প্রার্থনা-পুঁতির গণক), ঐতিহ্যবাহী হিন্দু মন্ত্রের একটি সংগ্রহ, দৈনিক প্রজ্ঞার উক্তি এবং একটি হোম স্ক্রিন উইজেট প্রদান করে।</p>
-        <p>JapaMalaSol গোপনীয়তাকে মূল নীতি হিসেবে ধরে তৈরি। আমরা ব্যক্তিগত তথ্য সংগ্রহ করি না, আমরা অ্যানালিটিক্স বা ট্র্যাকিং পরিষেবা ব্যবহার করি না, আমরা ক্লাউডে ডেটা সংরক্ষণ করি না এবং আমরা বিজ্ঞাপন প্রদর্শন করি না। সমস্ত ডেটা আপনার ডিভাইসেই থাকে।</p>
+        <p>JapaMalaSol গোপনীয়তাকে মূল নীতি হিসেবে ধরে তৈরি। আমরা ব্যক্তিগত তথ্য সংগ্রহ করি না, আমরা আপনার কোনো প্রোফাইল তৈরি করি না এবং আমরা বিজ্ঞাপন প্রদর্শন করি না। আমরা কেবল বেনামী, সমষ্টিগত ব্যবহারের অ্যানালিটিক্স গ্রহণ করি, যাতে কোনো ব্যক্তিগত তথ্য থাকে না (বিভাগ 4A দেখুন)। আপনার অনুশীলনের সমস্ত ডেটা আপনার ডিভাইসেই থাকে।</p>
 
         <h2>2. ডেটা প্রক্রিয়াকরণের আইনি ভিত্তি</h2>
         <p>EU General Data Protection Regulation (GDPR) এবং UK GDPR-এর অধীনে, আপনার ওয়ালেটের সর্বজনীন ঠিকানা (যদি আপনি একটি ওয়ালেট সংযুক্ত করতে বেছে নেন) প্রক্রিয়াকরণের আইনি ভিত্তি হলো <strong>বৈধ স্বার্থ</strong> (অনুচ্ছেদ 6(1)(f)) &mdash; বিশেষত, আপনি ওয়ালেট সংযুক্ত করে স্বেচ্ছায় যে SGT যাচাইকরণে অংশ নেন তা প্রদান করার বৈধ স্বার্থ। এই প্রক্রিয়াকরণ ন্যূনতম, ব্যবহারকারীর প্রত্যাশিত এবং সমানুপাতিক।</p>
@@ -526,7 +534,7 @@
             <li>ব্যক্তিগত তথ্য (নাম, ইমেল, ঠিকানা)</li>
             <li>অবস্থানের ডেটা</li>
             <li>ডিভাইস শনাক্তকারী</li>
-            <li>ব্যবহারের অ্যানালিটিক্স বা টেলিমেট্রি</li>
+            <li>ব্যক্তিগতভাবে শনাক্তযোগ্য ব্যবহারের অ্যানালিটিক্স বা টেলিমেট্রি (আমরা কেবল বেনামী সমষ্টিগত গণনা সংগ্রহ করি &mdash; বিভাগ 4A দেখুন)</li>
             <li>ক্র্যাশ রিপোর্ট</li>
             <li>বিজ্ঞাপন শনাক্তকারী</li>
             <li>ব্রাউজিং ইতিহাস</li>
@@ -535,6 +543,10 @@
             <li>পেমেন্ট কার্ডের বিবরণ বা ব্যাংকের তথ্য</li>
             <li>কুকি বা অনুরূপ ট্র্যাকিং প্রযুক্তি</li>
         </ul>
+
+        <h2>4A. বেনামী ব্যবহারের অ্যানালিটিক্স</h2>
+        <p>JapaMalaSol আমাদের নিজস্ব গোপনীয়তা-সংরক্ষণকারী অ্যানালিটিক্স পরিষেবায় বেনামী, সমষ্টিগত ব্যবহারের ইভেন্ট পাঠায় &mdash; একটি Cloudflare Worker যার সাথে একটি D1 ডেটাবেস রয়েছে যা আমরা পরিচালনা করি। প্রতিটি ইভেন্ট কেবল ইভেন্টের নাম (উদাহরণস্বরূপ, "অ্যাপ খোলা হয়েছে" বা "108-পুঁতির একটি চক্র সম্পন্ন হয়েছে"), তারিখ, এবং একটি আনুমানিক দেশ ও শহর রেকর্ড করে, যা Cloudflare সংযোগ থেকে তার নেটওয়ার্ক এজে নির্ণয় করে।</p>
+        <p>আপনার আইপি ঠিকানা আমরা কখনোই লগ বা সংরক্ষণ করি না। কোনো ব্যবহারকারী বা ডিভাইস শনাক্তকারী, কোনো ওয়ালেট ঠিকানা, কোনো মন্ত্র বা ধ্যানের ইতিহাস, এবং আপনার অনুশীলনের কোনো বিষয়বস্তু কখনোই প্রেরণ করা হয় না। কেবল সমষ্টিগত গণনা &mdash; প্রতিটি ইভেন্ট প্রতি দেশে, প্রতিদিন কতবার ঘটেছে &mdash; ধরে রাখা হয়। যেহেতু এই ডেটা বেনামী ও সমষ্টিগত, এটি GDPR রিসাইটাল 26 এবং সমতুল্য আইনের অধীনে ব্যক্তিগত তথ্য নয়, এবং কোনো সম্মতির প্রয়োজন নেই। আমরা কোনো তৃতীয় পক্ষের অ্যানালিটিক্স SDK এবং কোনো বিজ্ঞাপন ট্র্যাকার ব্যবহার করি না।</p>
 
         <h2>5. ওয়ালেট সংযোগ (ঐচ্ছিক)</h2>
         <p>JapaMalaSol Solana Mobile Wallet Adapter (MWA) ব্যবহার করে Sign In With Solana (SIWS)-এর মাধ্যমে ঐচ্ছিক ওয়ালেট সংযোগ সমর্থন করে। ওয়ালেট সংযোগ সক্ষম করে:</p>
@@ -555,12 +567,12 @@
         <p>অ্যাপটি আপনার আইপি ঠিকানা সংগ্রহ বা সংরক্ষণ করে না। তবে, অ্যাপটি যখন Solana RPC এন্ডপয়েন্টে নেটওয়ার্ক অনুরোধ করে, তখন স্ট্যান্ডার্ড ইন্টারনেট প্রোটোকলের অংশ হিসেবে <strong>আপনার আইপি ঠিকানা সেই পরিষেবাগুলিতে প্রেরিত হয়</strong>। তৃতীয় পক্ষের RPC প্রদানকারীদের দ্বারা সংগৃহীত কোনো লগ বা ডেটাতে MidMightBit Games-এর কোনো অ্যাক্সেস নেই।</p>
 
         <h2>8. ডেটা সংরক্ষণ ও নিরাপত্তা</h2>
-        <p>সমস্ত ডেটা আপনার ডিভাইসে স্থানীয়ভাবে সংরক্ষিত হয়। MidMightBit Games-এর মালিকানাধীন বা পরিচালিত কোনো সার্ভারে কোনো ডেটা প্রেরণ করা হয় না। নিরাপত্তা ব্যবস্থাসমূহের মধ্যে রয়েছে:</p>
+        <p>আপনার অনুশীলনের ডেটা ও ওয়ালেট ঠিকানা আপনার ডিভাইসে স্থানীয়ভাবে সংরক্ষিত হয়। আমাদের পরিচালিত কোনো সার্ভারে প্রেরিত একমাত্র ডেটা হলো বিভাগ 4A-তে বর্ণিত বেনামী, সমষ্টিগত ব্যবহারের অ্যানালিটিক্স, যাতে কোনো ব্যক্তিগত তথ্য থাকে না। নিরাপত্তা ব্যবস্থাসমূহের মধ্যে রয়েছে:</p>
         <ul>
             <li>Android EncryptedSharedPreferences (AES-256) দিয়ে ওয়ালেটের সর্বজনীন ঠিকানা এনক্রিপ্ট করা</li>
             <li>Android Keystore দ্বারা সুরক্ষিত এনক্রিপশন কী</li>
             <li>সমস্ত নেটওয়ার্ক সংযোগের জন্য HTTPS বাধ্যতামূলক</li>
-            <li>কোনো ক্লাউড স্টোরেজ নেই, কোনো সার্ভার-সাইড ডেটাবেস নেই, কোনো দূরবর্তী ব্যাকআপ নেই</li>
+            <li>আপনার ব্যক্তিগত বা অনুশীলনের ডেটার কোনো ক্লাউড স্টোরেজ নেই, ব্যক্তিগত তথ্যের কোনো সার্ভার-সাইড ডেটাবেস নেই, কোনো দূরবর্তী ব্যাকআপ নেই</li>
             <li>ডিভাইস ব্যাকআপে ওয়ালেট ডেটা অন্তর্ভুক্ত হওয়া রোধ করতে অ্যাপ ম্যানিফেস্টে <strong>allowBackup</strong> <strong>false</strong>-এ সেট করা আছে</li>
         </ul>
 
@@ -690,7 +702,7 @@
 
         <h2>1. Přehled</h2>
         <p>Aplikaci JapaMalaSol („aplikace") vydává společnost MidMightBit Games se sídlem v Melbourne, VIC, Austrálie. Aplikace je meditačním nástrojem pro mantry určeným pro zařízení Solana Seeker. Poskytuje digitální japa málu (počítadlo modlitebních korálků), knihovnu tradičních hinduistických manter, denní citáty moudrosti a widget na domovskou obrazovku.</p>
-        <p>JapaMalaSol je postavena na soukromí jako základním principu. Neshromažďujeme osobní údaje, nepoužíváme analytické ani sledovací služby, neukládáme data do cloudu a nezobrazujeme reklamy. Veškerá data zůstávají ve vašem zařízení.</p>
+        <p>JapaMalaSol je postavena na soukromí jako základním principu. Neshromažďujeme osobní údaje, nevytváříme o vás žádný profil a nezobrazujeme reklamy. Jediné údaje, které získáváme, jsou anonymní, agregovaná analytická data o užívání, která neobsahují žádné osobní údaje (viz oddíl 4A). Veškerá vaše data o praxi zůstávají ve vašem zařízení.</p>
 
         <h2>2. Právní základ zpracování údajů</h2>
         <p>Podle obecného nařízení EU o ochraně osobních údajů (GDPR) a britského GDPR je právním základem pro zpracování veřejné adresy vaší peněženky (pokud se rozhodnete peněženku připojit) <strong>oprávněný zájem</strong> (čl. 6 odst. 1 písm. f)) &mdash; konkrétně oprávněný zájem na poskytování ověření SGT, do něhož se dobrovolně zapojíte připojením své peněženky. Toto zpracování je minimální, uživatelem očekávané a přiměřené.</p>
@@ -728,7 +740,7 @@
             <li>Osobní údaje (jméno, e-mail, adresa)</li>
             <li>Údaje o poloze</li>
             <li>Identifikátory zařízení</li>
-            <li>Analytická data o užívání nebo telemetrii</li>
+            <li>Osobně identifikovatelná analytická data o užívání nebo telemetrii (shromažďujeme pouze anonymní agregované počty &mdash; viz oddíl 4A)</li>
             <li>Hlášení o pádech aplikace</li>
             <li>Reklamní identifikátory</li>
             <li>Historii prohlížení</li>
@@ -737,6 +749,10 @@
             <li>Údaje o platebních kartách nebo bankovní údaje</li>
             <li>Cookies nebo podobné sledovací technologie</li>
         </ul>
+
+        <h2>4A. Anonymní analytická data o užívání</h2>
+        <p>JapaMalaSol odesílá anonymní, agregované události o užívání do naší vlastní analytické služby chránící soukromí &mdash; do Cloudflare Workeru s databází D1, kterou provozujeme. Každá událost zaznamenává pouze název události (například „aplikace otevřena" nebo „dokončeno kolo 108 korálků"), datum a přibližnou zemi a město, které Cloudflare odvozuje z připojení na okraji své sítě.</p>
+        <p>Vaši IP adresu nikdy nezaznamenáváme ani neukládáme. Nikdy není přenášen žádný identifikátor uživatele ani zařízení, žádná adresa peněženky, žádná historie manter ani meditací a žádný obsah vaší praxe. Pouze agregované počty &mdash; kolikrát každá událost nastala, podle země a podle dne &mdash; jsou uchovávány. Protože jsou tato data anonymní a agregovaná, nepředstavují osobní údaje podle bodu odůvodnění 26 GDPR a rovnocenných zákonů a není vyžadován žádný souhlas. Nepoužíváme žádné analytické SDK třetích stran ani žádné reklamní sledovací nástroje.</p>
 
         <h2>5. Připojení peněženky (volitelné)</h2>
         <p>JapaMalaSol podporuje volitelné připojení peněženky prostřednictvím Sign In With Solana (SIWS) s využitím Solana Mobile Wallet Adapter (MWA). Připojení peněženky umožňuje:</p>
@@ -757,12 +773,12 @@
         <p>Aplikace neshromažďuje ani neukládá vaši IP adresu. Když však aplikace provádí síťové požadavky na Solana RPC endpointy, <strong>je vaše IP adresa těmto službám předána</strong> jako součást standardního internetového protokolu. Společnost MidMightBit Games nemá přístup k žádným protokolům ani datům shromážděným poskytovateli RPC třetích stran.</p>
 
         <h2>8. Ukládání dat a zabezpečení</h2>
-        <p>Veškerá data jsou uložena lokálně ve vašem zařízení. Žádná data nejsou přenášena na server vlastněný nebo provozovaný společností MidMightBit Games. Bezpečnostní opatření zahrnují:</p>
+        <p>Vaše data o praxi a adresa vaší peněženky se ukládají lokálně ve vašem zařízení. Jedinými daty přenášenými na server, který provozujeme, jsou anonymní, agregovaná analytická data o užívání popsaná v oddílu 4A, která neobsahují žádné osobní údaje. Bezpečnostní opatření zahrnují:</p>
         <ul>
             <li>Veřejná adresa peněženky šifrovaná pomocí Android EncryptedSharedPreferences (AES-256)</li>
             <li>Šifrovací klíče zabezpečené úložištěm Android Keystore</li>
             <li>Vynucené HTTPS pro všechna síťová připojení</li>
-            <li>Žádné cloudové úložiště, žádné serverové databáze, žádné vzdálené zálohy</li>
+            <li>Žádné cloudové úložiště vašich osobních dat ani dat o praxi, žádná serverová databáze osobních údajů, žádné vzdálené zálohy</li>
             <li><strong>allowBackup</strong> je v manifestu aplikace nastaveno na <strong>false</strong>, aby se zabránilo zahrnutí dat peněženky do záloh zařízení</li>
         </ul>
 
@@ -892,7 +908,7 @@
 
         <h2>1. Überblick</h2>
         <p>JapaMalaSol ("die App") wird von MidMightBit Games mit Sitz in Melbourne, VIC, Australien, herausgegeben. Die App ist ein Mantra-Meditationswerkzeug für das Solana Seeker-Gerät. Sie bietet eine digitale Japa Mala (Gebetsperlenzähler), eine Bibliothek traditioneller hinduistischer Mantras, tägliche Weisheitszitate und ein Startbildschirm-Widget.</p>
-        <p>JapaMalaSol wurde mit Datenschutz als Grundprinzip entwickelt. Wir erheben keine personenbezogenen Daten, wir verwenden keine Analyse- oder Tracking-Dienste, wir speichern keine Daten in der Cloud und wir schalten keine Werbung. Alle Daten verbleiben auf Ihrem Gerät.</p>
+        <p>JapaMalaSol wurde mit Datenschutz als Grundprinzip entwickelt. Wir erheben keine personenbezogenen Daten, wir erstellen kein Profil von Ihnen und wir schalten keine Werbung. Die einzigen Daten, die wir erhalten, sind anonyme, aggregierte Nutzungsanalysen, die keine personenbezogenen Daten enthalten (siehe Abschnitt 4A). Alle Ihre Meditationsdaten verbleiben auf Ihrem Gerät.</p>
 
         <h2>2. Rechtsgrundlage für die Datenverarbeitung</h2>
         <p>Nach der EU-Datenschutz-Grundverordnung (DSGVO) und der UK-DSGVO ist die Rechtsgrundlage für die Verarbeitung Ihrer öffentlichen Wallet-Adresse (sofern Sie sich für eine Wallet-Verbindung entscheiden) das <strong>berechtigte Interesse</strong> (Artikel 6 Absatz 1 Buchstabe f) &mdash; konkret das berechtigte Interesse an der Bereitstellung der SGT-Verifizierung, für die Sie sich durch die Verbindung Ihrer Wallet freiwillig entscheiden. Diese Verarbeitung ist minimal, für den Nutzer erwartbar und verhältnismäßig.</p>
@@ -930,7 +946,7 @@
             <li>Personenbezogene Informationen (Name, E-Mail, Adresse)</li>
             <li>Standortdaten</li>
             <li>Gerätekennungen</li>
-            <li>Nutzungsanalysen oder Telemetrie</li>
+            <li>Personenbezogene Nutzungsanalysen oder Telemetrie (wir erfassen ausschließlich anonyme aggregierte Zählungen &mdash; siehe Abschnitt 4A)</li>
             <li>Absturzberichte</li>
             <li>Werbekennungen</li>
             <li>Browserverlauf</li>
@@ -939,6 +955,10 @@
             <li>Zahlungskartendaten oder Bankinformationen</li>
             <li>Cookies oder ähnliche Tracking-Technologien</li>
         </ul>
+
+        <h2>4A. Anonyme Nutzungsanalysen</h2>
+        <p>JapaMalaSol sendet anonyme, aggregierte Nutzungsereignisse an unseren eigenen datenschutzfreundlichen Analysedienst &mdash; einen Cloudflare Worker mit einer D1-Datenbank, den wir selbst betreiben. Jedes Ereignis erfasst ausschließlich den Ereignisnamen (zum Beispiel "App geöffnet" oder "eine Runde mit 108 Perlen abgeschlossen"), das Datum sowie ein ungefähres Land und eine ungefähre Stadt, die Cloudflare am Rand seines Netzwerks aus der Verbindung ableitet.</p>
+        <p>Ihre IP-Adresse wird von uns niemals protokolliert oder gespeichert. Es werden zu keinem Zeitpunkt eine Nutzer- oder Gerätekennung, eine Wallet-Adresse, ein Mantra- oder Meditationsverlauf oder Inhalte Ihrer Meditationspraxis übertragen. Aufbewahrt werden ausschließlich aggregierte Zählungen &mdash; wie oft jedes Ereignis eingetreten ist, pro Land und pro Tag. Da diese Daten anonym und aggregiert sind, handelt es sich nicht um personenbezogene Daten im Sinne von DSGVO Erwägungsgrund 26 und gleichwertiger Gesetze, und es ist keine Einwilligung erforderlich. Wir verwenden keine Analyse-SDKs von Drittanbietern und keine Werbe-Tracker.</p>
 
         <h2>5. Wallet-Verbindung (optional)</h2>
         <p>JapaMalaSol unterstützt eine optionale Wallet-Verbindung über Sign In With Solana (SIWS) unter Verwendung des Solana Mobile Wallet Adapter (MWA). Die Wallet-Verbindung ermöglicht:</p>
@@ -959,12 +979,12 @@
         <p>Die App erhebt oder speichert Ihre IP-Adresse nicht. Wenn die App jedoch Netzwerkanfragen an Solana RPC-Endpunkte stellt, wird <strong>Ihre IP-Adresse an diese Dienste übermittelt</strong>, wie es dem Standard-Internetprotokoll entspricht. MidMightBit Games hat keinen Zugriff auf Protokolle oder Daten, die von RPC-Anbietern Dritter erhoben werden.</p>
 
         <h2>8. Datenspeicherung und Sicherheit</h2>
-        <p>Alle Daten werden lokal auf Ihrem Gerät gespeichert. Es werden keine Daten an einen von MidMightBit Games betriebenen oder besessenen Server übertragen. Zu den Sicherheitsmaßnahmen gehören:</p>
+        <p>Ihre Meditationsdaten und Ihre Wallet-Adresse werden lokal auf Ihrem Gerät gespeichert. Die einzigen Daten, die an einen von uns betriebenen Server übertragen werden, sind die in Abschnitt 4A beschriebenen anonymen, aggregierten Nutzungsanalysen, die keine personenbezogenen Daten enthalten. Zu den Sicherheitsmaßnahmen gehören:</p>
         <ul>
             <li>Öffentliche Wallet-Adresse verschlüsselt mit Android EncryptedSharedPreferences (AES-256)</li>
             <li>Verschlüsselungsschlüssel durch den Android Keystore gesichert</li>
             <li>HTTPS für alle Netzwerkverbindungen erzwungen</li>
-            <li>Kein Cloud-Speicher, keine serverseitigen Datenbanken, keine Remote-Backups</li>
+            <li>Kein Cloud-Speicher Ihrer personenbezogenen Daten oder Meditationsdaten, keine serverseitige Datenbank personenbezogener Daten, keine Remote-Backups</li>
             <li><strong>allowBackup</strong> ist im App-Manifest auf <strong>false</strong> gesetzt, um zu verhindern, dass Wallet-Daten in Gerätesicherungen einbezogen werden</li>
         </ul>
 
@@ -1094,7 +1114,7 @@
 
         <h2>1. Επισκόπηση</h2>
         <p>Το JapaMalaSol («η Εφαρμογή») εκδίδεται από τη MidMightBit Games, με έδρα τη Melbourne, VIC, Australia. Η Εφαρμογή είναι ένα εργαλείο διαλογισμού με μάντρα για τη συσκευή Solana Seeker. Παρέχει ένα ψηφιακό Japa Mala (μετρητή χαντρών προσευχής), μια βιβλιοθήκη παραδοσιακών ινδουιστικών μάντρα, καθημερινά αποφθέγματα σοφίας και ένα widget αρχικής οθόνης.</p>
-        <p>Το JapaMalaSol έχει κατασκευαστεί με το απόρρητο ως θεμελιώδη αρχή. Δεν συλλέγουμε προσωπικά δεδομένα, δεν χρησιμοποιούμε υπηρεσίες αναλυτικών στοιχείων ή παρακολούθησης, δεν αποθηκεύουμε δεδομένα στο cloud και δεν προβάλλουμε διαφημίσεις. Όλα τα δεδομένα παραμένουν στη συσκευή σας.</p>
+        <p>Το JapaMalaSol έχει κατασκευαστεί με το απόρρητο ως θεμελιώδη αρχή. Δεν συλλέγουμε προσωπικά δεδομένα, δεν δημιουργούμε προφίλ για εσάς και δεν προβάλλουμε διαφημίσεις. Τα μόνα δεδομένα που λαμβάνουμε είναι ανώνυμα, συγκεντρωτικά αναλυτικά στοιχεία χρήσης που δεν περιέχουν προσωπικά δεδομένα (βλ. Ενότητα 4A). Όλα τα δεδομένα της πρακτικής σας παραμένουν στη συσκευή σας.</p>
 
         <h2>2. Νομική Βάση Επεξεργασίας Δεδομένων</h2>
         <p>Βάσει του Γενικού Κανονισμού για την Προστασία Δεδομένων της EU (GDPR) και του UK GDPR, η νομική βάση για την επεξεργασία της δημόσιας διεύθυνσης του πορτοφολιού σας (εφόσον επιλέξετε να συνδέσετε πορτοφόλι) είναι το <strong>έννομο συμφέρον</strong> (Άρθρο 6 παρ. 1 στοιχείο στ) &mdash; ειδικότερα, το έννομο συμφέρον παροχής της επαλήθευσης SGT στην οποία συμμετέχετε οικειοθελώς συνδέοντας το πορτοφόλι σας. Η επεξεργασία αυτή είναι ελάχιστη, αναμενόμενη από τον χρήστη και αναλογική.</p>
@@ -1132,7 +1152,7 @@
             <li>Προσωπικές πληροφορίες (όνομα, email, διεύθυνση)</li>
             <li>Δεδομένα τοποθεσίας</li>
             <li>Αναγνωριστικά συσκευής</li>
-            <li>Αναλυτικά στοιχεία χρήσης ή τηλεμετρία</li>
+            <li>Αναλυτικά στοιχεία χρήσης ή τηλεμετρία που επιτρέπουν την ταυτοποίηση προσώπου (συλλέγουμε μόνο ανώνυμες συγκεντρωτικές καταμετρήσεις &mdash; βλ. Ενότητα 4A)</li>
             <li>Αναφορές σφαλμάτων</li>
             <li>Διαφημιστικά αναγνωριστικά</li>
             <li>Ιστορικό περιήγησης</li>
@@ -1141,6 +1161,10 @@
             <li>Στοιχεία καρτών πληρωμής ή τραπεζικές πληροφορίες</li>
             <li>Cookies ή παρόμοιες τεχνολογίες παρακολούθησης</li>
         </ul>
+
+        <h2>4A. Ανώνυμα Αναλυτικά Στοιχεία Χρήσης</h2>
+        <p>Το JapaMalaSol αποστέλλει ανώνυμα, συγκεντρωτικά συμβάντα χρήσης στη δική μας υπηρεσία αναλυτικών στοιχείων που σέβεται το απόρρητο &mdash; έναν Cloudflare Worker με μια βάση δεδομένων D1 που λειτουργούμε εμείς. Κάθε συμβάν καταγράφει μόνο το όνομα του συμβάντος (για παράδειγμα, «άνοιγμα εφαρμογής» ή «ολοκλήρωση ενός γύρου 108 χαντρών»), την ημερομηνία, καθώς και μια κατά προσέγγιση χώρα και πόλη που η Cloudflare εξάγει στο άκρο του δικτύου της από τη σύνδεση.</p>
+        <p>Η διεύθυνση IP σας δεν καταγράφεται ούτε αποθηκεύεται ποτέ από εμάς. Κανένα αναγνωριστικό χρήστη ή συσκευής, καμία διεύθυνση πορτοφολιού, κανένα ιστορικό μάντρα ή διαλογισμού και κανένα περιεχόμενο της πρακτικής σας δεν μεταδίδεται ποτέ. Διατηρούνται μόνο συγκεντρωτικές καταμετρήσεις &mdash; πόσες φορές συνέβη κάθε συμβάν, ανά χώρα, ανά ημέρα. Επειδή τα δεδομένα αυτά είναι ανώνυμα και συγκεντρωτικά, δεν συνιστούν προσωπικά δεδομένα βάσει της Αιτιολογικής Σκέψης 26 του GDPR και ισοδύναμων νόμων, και δεν απαιτείται συγκατάθεση. Δεν χρησιμοποιούμε αναλυτικά SDK τρίτων ούτε διαφημιστικά εργαλεία παρακολούθησης.</p>
 
         <h2>5. Σύνδεση Πορτοφολιού (Προαιρετική)</h2>
         <p>Το JapaMalaSol υποστηρίζει προαιρετική σύνδεση πορτοφολιού μέσω Sign In With Solana (SIWS) με χρήση του Solana Mobile Wallet Adapter (MWA). Η σύνδεση πορτοφολιού επιτρέπει:</p>
@@ -1161,12 +1185,12 @@
         <p>Η Εφαρμογή δεν συλλέγει ούτε αποθηκεύει τη διεύθυνση IP σας. Ωστόσο, όταν η Εφαρμογή πραγματοποιεί αιτήματα δικτύου προς σημεία πρόσβασης Solana RPC, <strong>η διεύθυνση IP σας μεταδίδεται σε αυτές τις υπηρεσίες</strong> ως μέρος του τυπικού πρωτοκόλλου διαδικτύου. Η MidMightBit Games δεν έχει πρόσβαση σε οποιαδήποτε αρχεία καταγραφής ή δεδομένα που συλλέγονται από τρίτους παρόχους RPC.</p>
 
         <h2>8. Αποθήκευση και Ασφάλεια Δεδομένων</h2>
-        <p>Όλα τα δεδομένα αποθηκεύονται τοπικά στη συσκευή σας. Κανένα δεδομένο δεν μεταδίδεται σε οποιονδήποτε διακομιστή που ανήκει ή λειτουργεί από τη MidMightBit Games. Τα μέτρα ασφαλείας περιλαμβάνουν:</p>
+        <p>Τα δεδομένα της πρακτικής σας και η διεύθυνση του πορτοφολιού σας αποθηκεύονται τοπικά στη συσκευή σας. Τα μόνα δεδομένα που μεταδίδονται σε διακομιστή που λειτουργούμε εμείς είναι τα ανώνυμα, συγκεντρωτικά αναλυτικά στοιχεία χρήσης που περιγράφονται στην Ενότητα 4A, τα οποία δεν περιέχουν προσωπικά δεδομένα. Τα μέτρα ασφαλείας περιλαμβάνουν:</p>
         <ul>
             <li>Η δημόσια διεύθυνση πορτοφολιού κρυπτογραφείται με Android EncryptedSharedPreferences (AES-256)</li>
             <li>Τα κλειδιά κρυπτογράφησης προστατεύονται από το Android Keystore</li>
             <li>Επιβάλλεται HTTPS για όλες τις συνδέσεις δικτύου</li>
-            <li>Καμία αποθήκευση στο cloud, καμία βάση δεδομένων σε διακομιστή, κανένα απομακρυσμένο αντίγραφο ασφαλείας</li>
+            <li>Καμία αποθήκευση των προσωπικών δεδομένων ή των δεδομένων πρακτικής σας στο cloud, καμία βάση προσωπικών δεδομένων σε διακομιστή, κανένα απομακρυσμένο αντίγραφο ασφαλείας</li>
             <li>Η παράμετρος <strong>allowBackup</strong> έχει οριστεί σε <strong>false</strong> στο manifest της Εφαρμογής, ώστε να αποτρέπεται η συμπερίληψη των δεδομένων πορτοφολιού στα αντίγραφα ασφαλείας της συσκευής</li>
         </ul>
 
@@ -1296,10 +1320,10 @@
 
         <h2>1. Descripción General</h2>
         <p>JapaMalaSol ("la Aplicación") es publicada por MidMightBit Games, con sede en Melbourne, VIC, Australia. La Aplicación es una herramienta de meditación con mantras para el dispositivo Solana Seeker. Ofrece un Japa Mala digital (contador de cuentas de oración), una biblioteca de mantras hindúes tradicionales, citas diarias de sabiduría y un widget para la pantalla de inicio.</p>
-        <p>JapaMalaSol está construida con la privacidad como principio fundamental. No recopilamos datos personales, no utilizamos servicios de analítica ni de rastreo, no almacenamos datos en la nube y no mostramos publicidad. Todos los datos permanecen en su dispositivo.</p>
+        <p>JapaMalaSol está construida con la privacidad como principio fundamental. No recopilamos datos personales, no elaboramos un perfil sobre usted y no mostramos publicidad. Los únicos datos que recibimos son analíticas de uso anónimas y agregadas que no contienen ningún dato personal (véase la Sección 4A). Todos los datos de su práctica permanecen en su dispositivo.</p>
 
         <h2>2. Base Jurídica para el Tratamiento de Datos</h2>
-        <p>Conforme al Reglamento General de Protección de Datos de la EU (GDPR) y al GDPR del Reino Unido, la base jurídica para el tratamiento de la dirección pública de su billetera (si usted decide conectar una billetera) es el <strong>interés legítimo</strong> (artículo 6(1)(f)) &mdash; en concreto, el interés legítimo en proporcionar la verificación de SGT a la que usted se adhiere voluntariamente al conectar su billetera. Este tratamiento es mínimo, previsible para el usuario y proporcionado.</p>
+        <p>Conforme al Reglamento General de Protección de Datos de la EU (RGPD) y al RGPD del Reino Unido, la base jurídica para el tratamiento de la dirección pública de su billetera (si usted decide conectar una billetera) es el <strong>interés legítimo</strong> (artículo 6(1)(f)) &mdash; en concreto, el interés legítimo en proporcionar la verificación de SGT a la que usted se adhiere voluntariamente al conectar su billetera. Este tratamiento es mínimo, previsible para el usuario y proporcionado.</p>
         <p>Conforme a la Australian Privacy Act 1988 y a los Australian Privacy Principles (APP), la dirección pública de la billetera se recopila de acuerdo con el APP 3 (recopilación de información personal solicitada) con la finalidad principal de la verificación de identidad on-chain y el acceso a funciones.</p>
 
         <h2>3. Datos que Almacenamos Localmente</h2>
@@ -1334,7 +1358,7 @@
             <li>Información personal (nombre, correo electrónico, dirección)</li>
             <li>Datos de ubicación</li>
             <li>Identificadores de dispositivo</li>
-            <li>Analítica de uso o telemetría</li>
+            <li>Analítica de uso o telemetría que permita identificarle personalmente (solo recopilamos recuentos agregados anónimos &mdash; véase la Sección 4A)</li>
             <li>Informes de fallos</li>
             <li>Identificadores publicitarios</li>
             <li>Historial de navegación</li>
@@ -1343,6 +1367,10 @@
             <li>Datos de tarjetas de pago o información bancaria</li>
             <li>Cookies o tecnologías de rastreo similares</li>
         </ul>
+
+        <h2>4A. Analítica de Uso Anónima</h2>
+        <p>JapaMalaSol envía eventos de uso anónimos y agregados a nuestro propio servicio de analítica respetuoso con la privacidad &mdash; un Cloudflare Worker con una base de datos D1 que nosotros operamos. Cada evento registra únicamente el nombre del evento (por ejemplo, "aplicación abierta" o "vuelta de 108 cuentas completada"), la fecha y un país y una ciudad aproximados que Cloudflare deduce de la conexión en el perímetro de su red.</p>
+        <p>Nunca registramos ni almacenamos su dirección IP. No se transmite jamás ningún identificador de usuario o de dispositivo, ninguna dirección de billetera, ningún historial de mantras o de meditación ni ningún contenido de su práctica. Solo los recuentos agregados &mdash; cuántas veces ocurrió cada evento, por país y por día &mdash; se conservan. Dado que estos datos son anónimos y agregados, no constituyen datos personales en virtud del considerando 26 del RGPD ni de leyes equivalentes, y no se requiere consentimiento. No utilizamos ningún SDK de analítica de terceros ni ningún rastreador publicitario.</p>
 
         <h2>5. Conexión de Billetera (Opcional)</h2>
         <p>JapaMalaSol admite la conexión opcional de billetera mediante Sign In With Solana (SIWS) usando el Solana Mobile Wallet Adapter (MWA). La conexión de billetera permite:</p>
@@ -1363,12 +1391,12 @@
         <p>La Aplicación no recopila ni almacena su dirección IP. Sin embargo, cuando la Aplicación realiza solicitudes de red a los endpoints RPC de Solana, <strong>su dirección IP se transmite a dichos servicios</strong> como parte del protocolo estándar de internet. MidMightBit Games no tiene acceso a ningún registro ni dato recopilado por proveedores RPC de terceros.</p>
 
         <h2>8. Almacenamiento y Seguridad de los Datos</h2>
-        <p>Todos los datos se almacenan localmente en su dispositivo. No se transmite ningún dato a ningún servidor propiedad de MidMightBit Games ni operado por esta. Las medidas de seguridad incluyen:</p>
+        <p>Los datos de su práctica y la dirección de su billetera se almacenan localmente en su dispositivo. Los únicos datos que se transmiten a un servidor operado por nosotros son las analíticas de uso anónimas y agregadas descritas en la Sección 4A, que no contienen ningún dato personal. Las medidas de seguridad incluyen:</p>
         <ul>
             <li>Dirección pública de la billetera cifrada con Android EncryptedSharedPreferences (AES-256)</li>
             <li>Claves de cifrado protegidas por el Android Keystore</li>
             <li>HTTPS obligatorio para todas las conexiones de red</li>
-            <li>Sin almacenamiento en la nube, sin bases de datos en servidor, sin copias de seguridad remotas</li>
+            <li>Sin almacenamiento en la nube de sus datos personales o de práctica, sin base de datos en servidor de datos personales, sin copias de seguridad remotas</li>
             <li><strong>allowBackup</strong> está establecido en <strong>false</strong> en el manifiesto de la Aplicación para evitar que los datos de la billetera se incluyan en las copias de seguridad del dispositivo</li>
         </ul>
 
@@ -1400,7 +1428,7 @@
 
         <h2>12. Transferencias Internacionales de Datos</h2>
         <p>Al realizar llamadas RPC, la dirección pública de su billetera y su dirección IP se transmiten a los endpoints RPC de Solana para obtener datos on-chain. La dirección pública de su billetera ya es visible públicamente en la cadena de bloques de Solana. No se envía ningún dato específico del usuario a servidores de MidMightBit Games (no tenemos ninguno).</p>
-        <p>Para los usuarios de la EU y del Reino Unido, este tratamiento es necesario para la ejecución del servicio a petición suya (GDPR, artículo 49(1)(b)).</p>
+        <p>Para los usuarios de la EU y del Reino Unido, este tratamiento es necesario para la ejecución del servicio a petición suya (RGPD, artículo 49(1)(b)).</p>
 
         <h2>13. Sus Derechos</h2>
 
@@ -1411,7 +1439,7 @@
             <li>Accediendo a Ajustes de Android &gt; Aplicaciones &gt; JapaMalaSol &gt; Borrar datos para eliminar todos los datos locales</li>
             <li>Desinstalando la Aplicación</li>
         </ol>
-        <p>Esto satisface el derecho de supresión conforme al artículo 17 del GDPR, al GDPR del Reino Unido y a la Australian Privacy Act.</p>
+        <p>Esto satisface el derecho de supresión conforme al artículo 17 del RGPD, al RGPD del Reino Unido y a la Australian Privacy Act.</p>
 
         <h3>Derecho de Acceso</h3>
         <p>Todos los datos almacenados por la Aplicación son visibles dentro de la propia Aplicación (historial de meditación, configuración de la aplicación y estado de la conexión de billetera). También puede contactarnos para solicitar un resumen de cualquier dato asociado a la dirección de su billetera.</p>
@@ -1498,7 +1526,7 @@
 
         <h2>1. Pangkalahatang-ideya</h2>
         <p>Ang JapaMalaSol ("ang App") ay inilathala ng MidMightBit Games, na nakabase sa Melbourne, VIC, Australia. Ang App ay isang kasangkapan para sa mantra meditation para sa Solana Seeker device. Nagbibigay ito ng digital na Japa Mala (pambilang ng butil ng panalangin), isang aklatan ng tradisyonal na mantra ng Hindu, mga pang-araw-araw na sipi ng karunungan, at isang home screen widget.</p>
-        <p>Ang JapaMalaSol ay itinayo na may privacy bilang pangunahing prinsipyo. Hindi kami nangongolekta ng personal na datos, hindi kami gumagamit ng analytics o mga serbisyo ng pagsubaybay, hindi kami nag-iimbak ng datos sa cloud, at hindi kami naghahain ng mga patalastas. Ang lahat ng datos ay nananatili sa iyong device.</p>
+        <p>Ang JapaMalaSol ay itinayo na may privacy bilang pangunahing prinsipyo. Hindi kami nangongolekta ng personal na datos, hindi kami gumagawa ng profile tungkol sa iyo, at hindi kami naghahain ng mga patalastas. Ang tanging datos na natatanggap namin ay hindi nagpapakilala, pinagsama-samang analytics ng paggamit na walang taglay na personal na datos (tingnan ang Seksyon 4A). Ang lahat ng datos ng iyong pagsasanay ay nananatili sa iyong device.</p>
 
         <h2>2. Legal na Batayan para sa Pagproseso ng Datos</h2>
         <p>Sa ilalim ng EU General Data Protection Regulation (GDPR) at ng UK GDPR, ang legal na batayan para sa pagproseso ng iyong pampublikong wallet address (kung pipiliin mong ikonekta ang isang wallet) ay <strong>lehitimong interes</strong> (Artikulo 6(1)(f)) &mdash; partikular, ang lehitimong interes sa pagbibigay ng pagpapatunay ng SGT na kusa mong pinipiling gamitin sa pamamagitan ng pagkonekta ng iyong wallet. Ang pagprosesong ito ay minimal, inaasahan ng gumagamit, at proporsyonal.</p>
@@ -1536,7 +1564,7 @@
             <li>Personal na impormasyon (pangalan, email, address)</li>
             <li>Datos ng lokasyon</li>
             <li>Mga identifier ng device</li>
-            <li>Analytics ng paggamit o telemetry</li>
+            <li>Analytics ng paggamit o telemetry na nagpapakilala sa personal na pagkakakilanlan (nangongolekta lamang kami ng hindi nagpapakilalang pinagsama-samang bilang &mdash; tingnan ang Seksyon 4A)</li>
             <li>Mga ulat ng crash</li>
             <li>Mga identifier sa pag-aanunsyo</li>
             <li>Kasaysayan ng pag-browse</li>
@@ -1545,6 +1573,10 @@
             <li>Mga detalye ng payment card o impormasyon sa bangko</li>
             <li>Mga cookie o katulad na teknolohiya ng pagsubaybay</li>
         </ul>
+
+        <h2>4A. Hindi Nagpapakilalang Analytics ng Paggamit</h2>
+        <p>Ang JapaMalaSol ay nagpapadala ng hindi nagpapakilala, pinagsama-samang mga kaganapan ng paggamit sa aming sariling serbisyo ng analytics na nangangalaga sa privacy &mdash; isang Cloudflare Worker na may D1 database na aming pinapatakbo. Ang bawat kaganapan ay nagtatala lamang ng pangalan ng kaganapan (halimbawa, "binuksan ang app" o "natapos ang isang round ng 108 butil"), ang petsa, at isang tinatayang bansa at lungsod na hinahango ng Cloudflare sa network edge nito mula sa koneksyon.</p>
+        <p>Ang iyong IP address ay hindi kailanman nila-log o iniimbak namin. Walang identifier ng user o device, walang wallet address, walang kasaysayan ng mantra o meditation, at walang nilalaman ng iyong pagsasanay ang kailanman ipinapadala. Tanging pinagsama-samang bilang lamang &mdash; kung ilang beses naganap ang bawat kaganapan, bawat bansa, bawat araw &mdash; ang pinananatili. Dahil ang datos na ito ay hindi nagpapakilala at pinagsama-sama, ito ay hindi personal na datos sa ilalim ng GDPR Recital 26 at katumbas na mga batas, at walang kinakailangang pahintulot. Wala kaming ginagamit na third-party na analytics SDK at walang advertising tracker.</p>
 
         <h2>5. Koneksyon ng Wallet (Opsyonal)</h2>
         <p>Sinusuportahan ng JapaMalaSol ang opsyonal na koneksyon ng wallet sa pamamagitan ng Sign In With Solana (SIWS) gamit ang Solana Mobile Wallet Adapter (MWA). Ang koneksyon ng wallet ay nagbibigay-daan sa:</p>
@@ -1565,12 +1597,12 @@
         <p>Hindi kinokolekta o iniimbak ng App ang iyong IP address. Gayunpaman, kapag ang App ay gumagawa ng mga kahilingan sa network sa mga Solana RPC endpoint, <strong>ang iyong IP address ay ipinapadala sa mga serbisyong iyon</strong> bilang bahagi ng karaniwang internet protocol. Ang MidMightBit Games ay walang access sa anumang log o datos na kinokolekta ng mga third-party na RPC provider.</p>
 
         <h2>8. Pag-iimbak at Seguridad ng Datos</h2>
-        <p>Ang lahat ng datos ay iniimbak nang lokal sa iyong device. Walang datos na ipinapadala sa anumang server na pag-aari o pinatatakbo ng MidMightBit Games. Kabilang sa mga hakbang sa seguridad ang:</p>
+        <p>Ang iyong datos ng pagsasanay at wallet address ay iniimbak nang lokal sa iyong device. Ang tanging datos na ipinapadala sa isang server na aming pinapatakbo ay ang hindi nagpapakilala, pinagsama-samang analytics ng paggamit na inilarawan sa Seksyon 4A, na walang taglay na personal na datos. Kabilang sa mga hakbang sa seguridad ang:</p>
         <ul>
             <li>Ang pampublikong wallet address ay naka-encrypt gamit ang Android EncryptedSharedPreferences (AES-256)</li>
             <li>Ang mga encryption key ay sinisiguro ng Android Keystore</li>
             <li>Ipinatutupad ang HTTPS para sa lahat ng koneksyon sa network</li>
-            <li>Walang cloud storage, walang server-side na database, walang remote backup</li>
+            <li>Walang cloud storage ng iyong personal o datos ng pagsasanay, walang server-side na database ng personal na datos, walang remote backup</li>
             <li>Ang <strong>allowBackup</strong> ay nakatakda sa <strong>false</strong> sa manifest ng App upang mapigilan ang pagsasama ng datos ng wallet sa mga backup ng device</li>
         </ul>
 
@@ -1700,7 +1732,7 @@
 
         <h2>1. Aperçu</h2>
         <p>JapaMalaSol (« l'Application ») est publiée par MidMightBit Games, établie à Melbourne, VIC, Australie. L'Application est un outil de méditation par mantras pour l'appareil Solana Seeker. Elle fournit un Japa Mala numérique (compteur de perles de prière), une bibliothèque de mantras hindous traditionnels, des citations de sagesse quotidiennes et un widget pour l'écran d'accueil.</p>
-        <p>JapaMalaSol est conçue avec la confidentialité comme principe fondamental. Nous ne collectons aucune donnée personnelle, nous n'utilisons aucun service d'analyse ou de suivi, nous ne stockons aucune donnée dans le cloud et nous ne diffusons aucune publicité. Toutes les données restent sur votre appareil.</p>
+        <p>JapaMalaSol est conçue avec la confidentialité comme principe fondamental. Nous ne collectons aucune donnée personnelle, nous n'établissons aucun profil vous concernant et nous ne diffusons aucune publicité. Les seules données que nous recevons sont des analyses d'utilisation anonymes et agrégées qui ne contiennent aucune donnée personnelle (voir la Section 4A). Toutes vos données de pratique restent sur votre appareil.</p>
 
         <h2>2. Base Légale du Traitement des Données</h2>
         <p>En vertu du Règlement général sur la protection des données de l'EU (RGPD) et du RGPD britannique, la base légale du traitement de l'adresse publique de votre portefeuille (si vous choisissez de connecter un portefeuille) est l'<strong>intérêt légitime</strong> (article 6, paragraphe 1, point f)) &mdash; plus précisément, l'intérêt légitime à fournir la vérification SGT à laquelle vous adhérez volontairement en connectant votre portefeuille. Ce traitement est minimal, attendu par l'utilisateur et proportionné.</p>
@@ -1738,7 +1770,7 @@
             <li>Informations personnelles (nom, e-mail, adresse)</li>
             <li>Données de localisation</li>
             <li>Identifiants d'appareil</li>
-            <li>Analyses d'utilisation ou télémétrie</li>
+            <li>Analyses d'utilisation ou télémétrie permettant de vous identifier personnellement (nous ne collectons que des décomptes agrégés anonymes &mdash; voir la Section 4A)</li>
             <li>Rapports de plantage</li>
             <li>Identifiants publicitaires</li>
             <li>Historique de navigation</li>
@@ -1747,6 +1779,10 @@
             <li>Coordonnées de carte de paiement ou informations bancaires</li>
             <li>Cookies ou technologies de suivi similaires</li>
         </ul>
+
+        <h2>4A. Analyses d'Utilisation Anonymes</h2>
+        <p>JapaMalaSol envoie des événements d'utilisation anonymes et agrégés à notre propre service d'analyse respectueux de la vie privée &mdash; un Cloudflare Worker doté d'une base de données D1 que nous exploitons. Chaque événement n'enregistre que le nom de l'événement (par exemple, « application ouverte » ou « tour de 108 perles terminé »), la date, ainsi qu'un pays et une ville approximatifs que Cloudflare déduit de la connexion à la périphérie de son réseau.</p>
+        <p>Votre adresse IP n'est jamais journalisée ni stockée par nos soins. Aucun identifiant d'utilisateur ou d'appareil, aucune adresse de portefeuille, aucun historique de mantras ou de méditation et aucun contenu de votre pratique ne sont jamais transmis. Seuls les décomptes agrégés &mdash; le nombre de fois où chaque événement s'est produit, par pays et par jour &mdash; sont conservés. Ces données étant anonymes et agrégées, elles ne constituent pas des données personnelles au sens du considérant 26 du RGPD et des lois équivalentes, et aucun consentement n'est requis. Nous n'utilisons aucun SDK d'analyse tiers ni aucun traqueur publicitaire.</p>
 
         <h2>5. Connexion du Portefeuille (Facultative)</h2>
         <p>JapaMalaSol prend en charge la connexion facultative d'un portefeuille via Sign In With Solana (SIWS) en utilisant le Solana Mobile Wallet Adapter (MWA). La connexion du portefeuille permet :</p>
@@ -1767,12 +1803,12 @@
         <p>L'Application ne collecte ni ne stocke votre adresse IP. Toutefois, lorsque l'Application effectue des requêtes réseau vers des points de terminaison RPC Solana, <strong>votre adresse IP est transmise à ces services</strong> dans le cadre du protocole Internet standard. MidMightBit Games n'a accès à aucun journal ni à aucune donnée collectés par des fournisseurs RPC tiers.</p>
 
         <h2>8. Stockage et Sécurité des Données</h2>
-        <p>Toutes les données sont stockées localement sur votre appareil. Aucune donnée n'est transmise à un serveur détenu ou exploité par MidMightBit Games. Les mesures de sécurité comprennent :</p>
+        <p>Vos données de pratique et l'adresse de votre portefeuille sont stockées localement sur votre appareil. Les seules données transmises à un serveur que nous exploitons sont les analyses d'utilisation anonymes et agrégées décrites à la Section 4A, qui ne contiennent aucune donnée personnelle. Les mesures de sécurité comprennent :</p>
         <ul>
             <li>Adresse publique du portefeuille chiffrée avec Android EncryptedSharedPreferences (AES-256)</li>
             <li>Clés de chiffrement sécurisées par l'Android Keystore</li>
             <li>HTTPS imposé pour toutes les connexions réseau</li>
-            <li>Aucun stockage cloud, aucune base de données côté serveur, aucune sauvegarde distante</li>
+            <li>Aucun stockage cloud de vos données personnelles ou de pratique, aucune base de données côté serveur de données personnelles, aucune sauvegarde distante</li>
             <li><strong>allowBackup</strong> est défini sur <strong>false</strong> dans le manifeste de l'Application afin d'empêcher l'inclusion des données de portefeuille dans les sauvegardes de l'appareil</li>
         </ul>
 
@@ -1902,7 +1938,7 @@
 
         <h2>1. अवलोकन</h2>
         <p>JapaMalaSol ("ऐप") MidMightBit Games द्वारा प्रकाशित किया गया है, जो मेलबर्न, VIC, ऑस्ट्रेलिया में स्थित है। ऐप Solana Seeker डिवाइस के लिए एक मंत्र ध्यान उपकरण है। यह एक डिजिटल जप माला (प्रार्थना मनका गणक), पारंपरिक हिंदू मंत्रों की एक लाइब्रेरी, दैनिक ज्ञान-वचन, और एक होम स्क्रीन विजेट प्रदान करता है।</p>
-        <p>JapaMalaSol को गोपनीयता को एक मूल सिद्धांत मानकर बनाया गया है। हम व्यक्तिगत डेटा एकत्र नहीं करते, हम एनालिटिक्स या ट्रैकिंग सेवाओं का उपयोग नहीं करते, हम क्लाउड में डेटा संग्रहीत नहीं करते, और हम विज्ञापन नहीं दिखाते। सारा डेटा आपके डिवाइस पर ही रहता है।</p>
+        <p>JapaMalaSol को गोपनीयता को एक मूल सिद्धांत मानकर बनाया गया है। हम व्यक्तिगत डेटा एकत्र नहीं करते, हम आपकी कोई प्रोफ़ाइल नहीं बनाते, और हम विज्ञापन नहीं दिखाते। हमें केवल गुमनाम, समग्र उपयोग एनालिटिक्स प्राप्त होते हैं जिनमें कोई व्यक्तिगत डेटा नहीं होता (अनुभाग 4A देखें)। आपके अभ्यास का सारा डेटा आपके डिवाइस पर ही रहता है।</p>
 
         <h2>2. डेटा प्रसंस्करण का कानूनी आधार</h2>
         <p>EU सामान्य डेटा संरक्षण विनियमन (GDPR) और UK GDPR के अंतर्गत, आपके वॉलेट के सार्वजनिक पते के प्रसंस्करण का कानूनी आधार (यदि आप वॉलेट कनेक्ट करना चुनते हैं) <strong>वैध हित</strong> (अनुच्छेद 6(1)(f)) है &mdash; विशेष रूप से, SGT सत्यापन प्रदान करने का वैध हित, जिसमें आप अपना वॉलेट कनेक्ट करके स्वेच्छा से शामिल होते हैं। यह प्रसंस्करण न्यूनतम, उपयोगकर्ता द्वारा अपेक्षित, और आनुपातिक है।</p>
@@ -1940,7 +1976,7 @@
             <li>व्यक्तिगत जानकारी (नाम, ईमेल, पता)</li>
             <li>स्थान संबंधी डेटा</li>
             <li>डिवाइस पहचानकर्ता</li>
-            <li>उपयोग एनालिटिक्स या टेलीमेट्री</li>
+            <li>व्यक्तिगत रूप से पहचान योग्य उपयोग एनालिटिक्स या टेलीमेट्री (हम केवल गुमनाम समग्र गणनाएँ एकत्र करते हैं &mdash; अनुभाग 4A देखें)</li>
             <li>क्रैश रिपोर्ट</li>
             <li>विज्ञापन पहचानकर्ता</li>
             <li>ब्राउज़िंग इतिहास</li>
@@ -1949,6 +1985,10 @@
             <li>भुगतान कार्ड विवरण या बैंक जानकारी</li>
             <li>कुकीज़ या समान ट्रैकिंग तकनीकें</li>
         </ul>
+
+        <h2>4A. गुमनाम उपयोग एनालिटिक्स</h2>
+        <p>JapaMalaSol हमारी अपनी गोपनीयता-संरक्षी एनालिटिक्स सेवा को गुमनाम, समग्र उपयोग इवेंट भेजता है &mdash; एक Cloudflare Worker जिसमें एक D1 डेटाबेस है, जिसे हम संचालित करते हैं। प्रत्येक इवेंट केवल इवेंट का नाम (उदाहरण के लिए, "ऐप खोला गया" या "108 मनकों का एक चक्र पूरा हुआ"), तिथि, और एक अनुमानित देश व शहर दर्ज करता है, जिसे Cloudflare कनेक्शन से अपने नेटवर्क एज पर व्युत्पन्न करता है।</p>
+        <p>आपका IP पता हमारे द्वारा कभी लॉग या संग्रहीत नहीं किया जाता। कोई उपयोगकर्ता या डिवाइस पहचानकर्ता, कोई वॉलेट पता, कोई मंत्र या ध्यान इतिहास, और आपके अभ्यास की कोई सामग्री कभी प्रेषित नहीं की जाती। केवल समग्र गणनाएँ &mdash; प्रत्येक इवेंट प्रति देश, प्रति दिन कितनी बार घटित हुआ &mdash; ही रखी जाती हैं। चूँकि यह डेटा गुमनाम और समग्र है, यह GDPR रिसाइटल 26 और समतुल्य कानूनों के अंतर्गत व्यक्तिगत डेटा नहीं है, और किसी सहमति की आवश्यकता नहीं है। हम किसी तृतीय-पक्ष एनालिटिक्स SDK और किसी विज्ञापन ट्रैकर का उपयोग नहीं करते।</p>
 
         <h2>5. वॉलेट कनेक्शन (वैकल्पिक)</h2>
         <p>JapaMalaSol, Solana Mobile Wallet Adapter (MWA) का उपयोग करते हुए Sign In With Solana (SIWS) के माध्यम से वैकल्पिक वॉलेट कनेक्शन का समर्थन करता है। वॉलेट कनेक्शन निम्नलिखित सक्षम करता है:</p>
@@ -1969,12 +2009,12 @@
         <p>ऐप आपका IP पता एकत्र या संग्रहीत नहीं करता। हालाँकि, जब ऐप Solana RPC एंडपॉइंट्स को नेटवर्क अनुरोध करता है, तो मानक इंटरनेट प्रोटोकॉल के भाग के रूप में <strong>आपका IP पता उन सेवाओं को प्रेषित होता है</strong>। तृतीय-पक्ष RPC प्रदाताओं द्वारा एकत्रित किसी भी लॉग या डेटा तक MidMightBit Games की कोई पहुँच नहीं है।</p>
 
         <h2>8. डेटा संग्रहण और सुरक्षा</h2>
-        <p>सारा डेटा आपके डिवाइस पर स्थानीय रूप से संग्रहीत होता है। MidMightBit Games के स्वामित्व या संचालन वाले किसी भी सर्वर पर कोई डेटा प्रेषित नहीं किया जाता। सुरक्षा उपायों में शामिल हैं:</p>
+        <p>आपके अभ्यास का डेटा और वॉलेट पता आपके डिवाइस पर स्थानीय रूप से संग्रहीत होते हैं। हमारे द्वारा संचालित किसी सर्वर पर प्रेषित किया जाने वाला एकमात्र डेटा अनुभाग 4A में वर्णित गुमनाम, समग्र उपयोग एनालिटिक्स है, जिसमें कोई व्यक्तिगत डेटा नहीं होता। सुरक्षा उपायों में शामिल हैं:</p>
         <ul>
             <li>वॉलेट का सार्वजनिक पता Android EncryptedSharedPreferences (AES-256) से एन्क्रिप्ट किया गया</li>
             <li>एन्क्रिप्शन कुंजियाँ Android Keystore द्वारा सुरक्षित</li>
             <li>सभी नेटवर्क कनेक्शनों के लिए HTTPS लागू</li>
-            <li>कोई क्लाउड स्टोरेज नहीं, कोई सर्वर-साइड डेटाबेस नहीं, कोई रिमोट बैकअप नहीं</li>
+            <li>आपके व्यक्तिगत या अभ्यास डेटा का कोई क्लाउड स्टोरेज नहीं, व्यक्तिगत डेटा का कोई सर्वर-साइड डेटाबेस नहीं, कोई रिमोट बैकअप नहीं</li>
             <li>वॉलेट डेटा को डिवाइस बैकअप में शामिल होने से रोकने के लिए ऐप मैनिफ़ेस्ट में <strong>allowBackup</strong> को <strong>false</strong> पर सेट किया गया है</li>
         </ul>
 
@@ -2104,7 +2144,7 @@
 
         <h2>1. Áttekintés</h2>
         <p>A JapaMalaSolt („az Alkalmazás") a MidMightBit Games adja ki, amelynek székhelye Melbourne, VIC, Ausztrália. Az Alkalmazás egy mantrameditációs eszköz a Solana Seeker készülékhez. Digitális Japa Malát (imafüzér-számlálót), hagyományos hindu mantrákból álló könyvtárat, napi bölcsességidézeteket és kezdőképernyő-widgetet biztosít.</p>
-        <p>A JapaMalaSol alapelvként épül az adatvédelemre. Nem gyűjtünk személyes adatokat, nem használunk analitikai vagy nyomkövető szolgáltatásokat, nem tárolunk adatokat a felhőben, és nem jelenítünk meg hirdetéseket. Minden adat az Ön készülékén marad.</p>
+        <p>A JapaMalaSol alapelvként épül az adatvédelemre. Nem gyűjtünk személyes adatokat, nem építünk Önről profilt, és nem jelenítünk meg hirdetéseket. Az egyetlen adat, amelyet fogadunk, az anonim, összesített használati analitika, amely nem tartalmaz személyes adatot (lásd a 4A. szakaszt). A gyakorlásával kapcsolatos minden adat az Ön készülékén marad.</p>
 
         <h2>2. Az adatkezelés jogalapja</h2>
         <p>Az EU általános adatvédelmi rendelete (GDPR) és az Egyesült Királyság GDPR-ja értelmében a tárcája nyilvános címének kezelésére (amennyiben Ön tárca csatlakoztatása mellett dönt) vonatkozó jogalap a <strong>jogos érdek</strong> (6. cikk (1) bekezdés f) pont) &mdash; konkrétan az SGT-ellenőrzés biztosításához fűződő jogos érdek, amelyhez Ön a tárcája csatlakoztatásával önkéntesen csatlakozik. Ez az adatkezelés minimális mértékű, a felhasználó számára elvárt és arányos.</p>
@@ -2142,7 +2182,7 @@
             <li>Személyes információk (név, e-mail, cím)</li>
             <li>Helyadatok</li>
             <li>Készülékazonosítók</li>
-            <li>Használati analitika vagy telemetria</li>
+            <li>Személyazonosításra alkalmas használati analitika vagy telemetria (kizárólag anonim, összesített számadatokat gyűjtünk &mdash; lásd a 4A. szakaszt)</li>
             <li>Összeomlási jelentések</li>
             <li>Hirdetési azonosítók</li>
             <li>Böngészési előzmények</li>
@@ -2151,6 +2191,10 @@
             <li>Bankkártyaadatok vagy banki információk</li>
             <li>Sütik vagy hasonló nyomkövető technológiák</li>
         </ul>
+
+        <h2>4A. Anonim használati analitika</h2>
+        <p>A JapaMalaSol anonim, összesített használati eseményeket küld a saját, adatvédelmet tiszteletben tartó analitikai szolgáltatásunkba &mdash; egy általunk üzemeltetett Cloudflare Workerbe, amelyhez D1 adatbázis tartozik. Minden esemény kizárólag az esemény nevét (például „alkalmazás megnyitva" vagy „egy 108 gyöngyös kör befejezve"), a dátumot, valamint egy hozzávetőleges országot és várost rögzít, amelyet a Cloudflare a hálózata peremén, a kapcsolatból származtat.</p>
+        <p>Az Ön IP-címét soha nem naplózzuk és nem tároljuk. Semmilyen felhasználó- vagy készülékazonosító, semmilyen tárcacím, semmilyen mantra- vagy meditációs előzmény, és a gyakorlásának semmilyen tartalma nem kerül továbbításra. Kizárólag összesített számadatokat &mdash; azt, hogy az egyes események hányszor fordultak elő, országonként és naponként &mdash; őrzünk meg. Mivel ezek az adatok anonimak és összesítettek, a GDPR (26) preambulumbekezdése és az azzal egyenértékű jogszabályok értelmében nem minősülnek személyes adatnak, és nincs szükség hozzájárulásra. Nem használunk harmadik féltől származó analitikai SDK-kat és hirdetési nyomkövetőket.</p>
 
         <h2>5. Tárcacsatlakoztatás (opcionális)</h2>
         <p>A JapaMalaSol támogatja az opcionális tárcacsatlakoztatást a Sign In With Solana (SIWS) megoldáson keresztül, a Solana Mobile Wallet Adapter (MWA) használatával. A tárcacsatlakoztatás az alábbiakat teszi lehetővé:</p>
@@ -2171,12 +2215,12 @@
         <p>Az Alkalmazás nem gyűjti és nem tárolja az Ön IP-címét. Amikor azonban az Alkalmazás hálózati kéréseket küld a Solana RPC végpontoknak, <strong>az Ön IP-címe továbbításra kerül ezekhez a szolgáltatásokhoz</strong> a szabványos internetprotokoll részeként. A MidMightBit Games nem fér hozzá a harmadik fél RPC-szolgáltatók által gyűjtött semmilyen naplóhoz vagy adathoz.</p>
 
         <h2>8. Adattárolás és biztonság</h2>
-        <p>Minden adat helyben, az Ön készülékén kerül tárolásra. Semmilyen adat nem kerül továbbításra a MidMightBit Games tulajdonában lévő vagy általa üzemeltetett szerverre. A biztonsági intézkedések közé tartozik:</p>
+        <p>A gyakorlásával kapcsolatos adatai és a tárcacíme helyben, az Ön készülékén kerülnek tárolásra. Az egyetlen adat, amely egy általunk üzemeltetett szerverre továbbításra kerül, a 4A. szakaszban leírt anonim, összesített használati analitika, amely nem tartalmaz személyes adatot. A biztonsági intézkedések közé tartozik:</p>
         <ul>
             <li>A tárca nyilvános címe Android EncryptedSharedPreferences segítségével titkosítva (AES-256)</li>
             <li>A titkosítási kulcsokat az Android Keystore védi</li>
             <li>HTTPS kikényszerítve minden hálózati kapcsolatnál</li>
-            <li>Nincs felhőalapú tárolás, nincsenek szerveroldali adatbázisok, nincsenek távoli biztonsági mentések</li>
+            <li>Nincs felhőalapú tárolása a személyes vagy gyakorlási adatainak, nincs szerveroldali személyesadat-adatbázis, nincsenek távoli biztonsági mentések</li>
             <li>Az <strong>allowBackup</strong> beállítás értéke <strong>false</strong> az Alkalmazás manifest fájljában, hogy megakadályozza a tárcaadatok bekerülését a készülék biztonsági mentéseibe</li>
         </ul>
 
@@ -2306,7 +2350,7 @@
 
         <h2>1. Ikhtisar</h2>
         <p>JapaMalaSol ("Aplikasi") diterbitkan oleh MidMightBit Games, yang berkedudukan di Melbourne, VIC, Australia. Aplikasi ini adalah alat meditasi mantra untuk perangkat Solana Seeker. Aplikasi menyediakan Japa Mala digital (penghitung butir doa), pustaka mantra Hindu tradisional, kutipan kebijaksanaan harian, dan widget layar beranda.</p>
-        <p>JapaMalaSol dibangun dengan privasi sebagai prinsip utama. Kami tidak mengumpulkan data pribadi, kami tidak menggunakan layanan analitik atau pelacakan, kami tidak menyimpan data di cloud, dan kami tidak menayangkan iklan. Semua data tetap berada di perangkat Anda.</p>
+        <p>JapaMalaSol dibangun dengan privasi sebagai prinsip utama. Kami tidak mengumpulkan data pribadi, kami tidak membangun profil tentang Anda, dan kami tidak menayangkan iklan. Satu-satunya data yang kami terima adalah analitik penggunaan yang anonim dan agregat yang tidak mengandung data pribadi (lihat Bagian 4A). Semua data praktik Anda tetap berada di perangkat Anda.</p>
 
         <h2>2. Dasar Hukum Pemrosesan Data</h2>
         <p>Berdasarkan General Data Protection Regulation (GDPR) EU dan UK GDPR, dasar hukum untuk memproses alamat publik dompet Anda (jika Anda memilih untuk menghubungkan dompet) adalah <strong>kepentingan yang sah</strong> (Pasal 6(1)(f)) &mdash; khususnya, kepentingan yang sah dalam menyediakan verifikasi SGT yang Anda ikuti secara sukarela dengan menghubungkan dompet Anda. Pemrosesan ini bersifat minimal, dapat diperkirakan oleh pengguna, dan proporsional.</p>
@@ -2344,7 +2388,7 @@
             <li>Informasi pribadi (nama, email, alamat)</li>
             <li>Data lokasi</li>
             <li>Pengenal perangkat</li>
-            <li>Analitik penggunaan atau telemetri</li>
+            <li>Analitik penggunaan atau telemetri yang dapat mengidentifikasi pribadi (kami hanya mengumpulkan hitungan agregat anonim &mdash; lihat Bagian 4A)</li>
             <li>Laporan kerusakan (crash report)</li>
             <li>Pengenal periklanan</li>
             <li>Riwayat penjelajahan</li>
@@ -2353,6 +2397,10 @@
             <li>Detail kartu pembayaran atau informasi bank</li>
             <li>Cookie atau teknologi pelacakan serupa</li>
         </ul>
+
+        <h2>4A. Analitik Penggunaan Anonim</h2>
+        <p>JapaMalaSol mengirimkan peristiwa penggunaan yang anonim dan agregat ke layanan analitik kami sendiri yang menjaga privasi &mdash; sebuah Cloudflare Worker dengan basis data D1 yang kami operasikan. Setiap peristiwa hanya mencatat nama peristiwa (misalnya, "aplikasi dibuka" atau "satu putaran 108 butir selesai"), tanggal, serta perkiraan negara dan kota yang diturunkan Cloudflare di edge jaringannya dari koneksi.</p>
+        <p>Alamat IP Anda tidak pernah kami catat atau simpan. Tidak ada pengenal pengguna atau perangkat, tidak ada alamat dompet, tidak ada riwayat mantra atau meditasi, dan tidak ada konten praktik Anda yang pernah dikirimkan. Hanya hitungan agregat &mdash; berapa kali setiap peristiwa terjadi, per negara, per hari &mdash; yang disimpan. Karena data ini anonim dan agregat, data ini bukan data pribadi berdasarkan GDPR Resital 26 dan undang-undang setara, dan tidak diperlukan persetujuan. Kami tidak menggunakan SDK analitik pihak ketiga maupun pelacak iklan.</p>
 
         <h2>5. Koneksi Dompet (Opsional)</h2>
         <p>JapaMalaSol mendukung koneksi dompet opsional melalui Sign In With Solana (SIWS) menggunakan Solana Mobile Wallet Adapter (MWA). Koneksi dompet memungkinkan:</p>
@@ -2373,12 +2421,12 @@
         <p>Aplikasi tidak mengumpulkan atau menyimpan alamat IP Anda. Namun, ketika Aplikasi membuat permintaan jaringan ke endpoint RPC Solana, <strong>alamat IP Anda dikirimkan ke layanan tersebut</strong> sebagai bagian dari protokol internet standar. MidMightBit Games tidak memiliki akses ke log atau data apa pun yang dikumpulkan oleh penyedia RPC pihak ketiga.</p>
 
         <h2>8. Penyimpanan dan Keamanan Data</h2>
-        <p>Semua data disimpan secara lokal di perangkat Anda. Tidak ada data yang dikirimkan ke server mana pun yang dimiliki atau dioperasikan oleh MidMightBit Games. Langkah-langkah keamanan meliputi:</p>
+        <p>Data praktik dan alamat dompet Anda disimpan secara lokal di perangkat Anda. Satu-satunya data yang dikirimkan ke server yang kami operasikan adalah analitik penggunaan yang anonim dan agregat sebagaimana dijelaskan dalam Bagian 4A, yang tidak mengandung data pribadi. Langkah-langkah keamanan meliputi:</p>
         <ul>
             <li>Alamat publik dompet dienkripsi dengan Android EncryptedSharedPreferences (AES-256)</li>
             <li>Kunci enkripsi diamankan oleh Android Keystore</li>
             <li>HTTPS diwajibkan untuk semua koneksi jaringan</li>
-            <li>Tidak ada penyimpanan cloud, tidak ada basis data sisi server, tidak ada cadangan jarak jauh</li>
+            <li>Tidak ada penyimpanan cloud atas data pribadi atau praktik Anda, tidak ada basis data sisi server berisi data pribadi, tidak ada cadangan jarak jauh</li>
             <li><strong>allowBackup</strong> disetel ke <strong>false</strong> dalam manifes Aplikasi untuk mencegah data dompet disertakan dalam cadangan perangkat</li>
         </ul>
 
@@ -2508,7 +2556,7 @@
 
         <h2>1. Panoramica</h2>
         <p>JapaMalaSol ("l'App") è pubblicata da MidMightBit Games, con sede a Melbourne, VIC, Australia. L'App è uno strumento di meditazione con mantra per il dispositivo Solana Seeker. Fornisce un Japa Mala digitale (contatore di grani da preghiera), una raccolta di mantra induisti tradizionali, citazioni di saggezza quotidiane e un widget per la schermata iniziale.</p>
-        <p>JapaMalaSol è realizzata con la privacy come principio fondamentale. Non raccogliamo dati personali, non utilizziamo servizi di analisi o tracciamento, non conserviamo dati nel cloud e non pubblichiamo annunci pubblicitari. Tutti i dati rimangono sul dispositivo dell'utente.</p>
+        <p>JapaMalaSol è realizzata con la privacy come principio fondamentale. Non raccogliamo dati personali, non creiamo un profilo dell'utente e non pubblichiamo annunci pubblicitari. Gli unici dati che riceviamo sono analisi di utilizzo anonime e aggregate che non contengono alcun dato personale (vedere la Sezione 4A). Tutti i dati della pratica dell'utente rimangono sul dispositivo.</p>
 
         <h2>2. Base Giuridica del Trattamento dei Dati</h2>
         <p>Ai sensi del Regolamento generale sulla protezione dei dati dell'EU (GDPR) e del UK GDPR, la base giuridica per il trattamento dell'indirizzo pubblico del wallet (qualora l'utente scelga di connettere un wallet) è il <strong>legittimo interesse</strong> (articolo 6, paragrafo 1, lettera f)) &mdash; nello specifico, il legittimo interesse a fornire la verifica SGT alla quale l'utente aderisce volontariamente connettendo il proprio wallet. Tale trattamento è minimo, prevedibile per l'utente e proporzionato.</p>
@@ -2546,7 +2594,7 @@
             <li>Informazioni personali (nome, e-mail, indirizzo)</li>
             <li>Dati di posizione</li>
             <li>Identificativi del dispositivo</li>
-            <li>Analisi di utilizzo o telemetria</li>
+            <li>Analisi di utilizzo o telemetria che consentano di identificare personalmente l'utente (raccogliamo solo conteggi aggregati anonimi &mdash; vedere la Sezione 4A)</li>
             <li>Segnalazioni di arresto anomalo</li>
             <li>Identificativi pubblicitari</li>
             <li>Cronologia di navigazione</li>
@@ -2555,6 +2603,10 @@
             <li>Dati di carte di pagamento o informazioni bancarie</li>
             <li>Cookie o tecnologie di tracciamento analoghe</li>
         </ul>
+
+        <h2>4A. Analisi di Utilizzo Anonime</h2>
+        <p>JapaMalaSol invia eventi di utilizzo anonimi e aggregati al nostro servizio di analisi rispettoso della privacy &mdash; un Cloudflare Worker con un database D1 da noi gestito. Ogni evento registra unicamente il nome dell'evento (ad esempio, "app aperta" o "giro di 108 grani completato"), la data e un Paese e una città approssimativi che Cloudflare ricava dalla connessione al perimetro della propria rete.</p>
+        <p>L'indirizzo IP dell'utente non viene mai registrato né memorizzato da noi. Non vengono mai trasmessi alcun identificativo dell'utente o del dispositivo, alcun indirizzo del wallet, alcuna cronologia di mantra o di meditazione né alcun contenuto della pratica dell'utente. Solo i conteggi aggregati &mdash; quante volte si è verificato ciascun evento, per Paese e per giorno &mdash; vengono conservati. Poiché tali dati sono anonimi e aggregati, non costituiscono dati personali ai sensi del considerando 26 del GDPR e di leggi equivalenti, e non è richiesto alcun consenso. Non utilizziamo alcun SDK di analisi di terze parti né alcun tracciatore pubblicitario.</p>
 
         <h2>5. Connessione del Wallet (Facoltativa)</h2>
         <p>JapaMalaSol supporta la connessione facoltativa del wallet tramite Sign In With Solana (SIWS) mediante il Solana Mobile Wallet Adapter (MWA). La connessione del wallet consente:</p>
@@ -2575,12 +2627,12 @@
         <p>L'App non raccoglie né memorizza l'indirizzo IP dell'utente. Tuttavia, quando l'App effettua richieste di rete verso gli endpoint RPC di Solana, <strong>l'indirizzo IP dell'utente viene trasmesso a tali servizi</strong> nell'ambito del normale protocollo internet. MidMightBit Games non ha alcun accesso ai log o ai dati raccolti dai fornitori RPC terzi.</p>
 
         <h2>8. Conservazione e Sicurezza dei Dati</h2>
-        <p>Tutti i dati sono memorizzati localmente sul dispositivo dell'utente. Nessun dato viene trasmesso ad alcun server di proprietà di MidMightBit Games o da essa gestito. Le misure di sicurezza comprendono:</p>
+        <p>I dati della pratica dell'utente e l'indirizzo del wallet sono memorizzati localmente sul dispositivo. Gli unici dati trasmessi a un server da noi gestito sono le analisi di utilizzo anonime e aggregate descritte nella Sezione 4A, che non contengono alcun dato personale. Le misure di sicurezza comprendono:</p>
         <ul>
             <li>Indirizzo pubblico del wallet cifrato con Android EncryptedSharedPreferences (AES-256)</li>
             <li>Chiavi di cifratura protette dall'Android Keystore</li>
             <li>HTTPS imposto per tutte le connessioni di rete</li>
-            <li>Nessuna archiviazione nel cloud, nessun database lato server, nessun backup remoto</li>
+            <li>Nessuna archiviazione nel cloud dei dati personali o di pratica dell'utente, nessun database lato server di dati personali, nessun backup remoto</li>
             <li><strong>allowBackup</strong> è impostato su <strong>false</strong> nel manifest dell'App, per impedire che i dati del wallet siano inclusi nei backup del dispositivo</li>
         </ul>
 
@@ -2710,7 +2762,7 @@
 
         <h2>1. 概要</h2>
         <p>JapaMalaSol（以下「本アプリ」といいます。）は、オーストラリア・ビクトリア州メルボルンに拠点を置く MidMightBit Games が公開しています。本アプリは、Solana Seeker デバイス向けのマントラ瞑想ツールです。本アプリは、デジタルのジャパ・マーラ（数珠カウンター）、伝統的なヒンドゥー教マントラのライブラリ、日々の智慧の言葉、およびホーム画面ウィジェットを提供します。</p>
-        <p>JapaMalaSol は、プライバシーを中核的な原則として構築されています。当社は、個人データを収集せず、アナリティクスやトラッキングサービスを使用せず、クラウドにデータを保存せず、広告も配信しません。すべてのデータはお客様のデバイス上に留まります。</p>
+        <p>JapaMalaSol は、プライバシーを中核的な原則として構築されています。当社は、個人データを収集せず、お客様のプロファイルを作成せず、広告も配信しません。当社が受け取るのは、個人データを一切含まない匿名かつ集計された利用状況の分析データのみです（第4A条をご参照ください）。お客様の実践データはすべて、お客様のデバイス上に留まります。</p>
 
         <h2>2. データ処理の法的根拠</h2>
         <p>EU 一般データ保護規則（GDPR）および UK GDPR に基づき、お客様の公開ウォレットアドレス（ウォレットを接続することを選択された場合）を処理する法的根拠は<strong>正当な利益</strong>（第6条(1)(f)）であり、具体的には、お客様がウォレットを接続することにより任意に選択された SGT 検証を提供するという正当な利益に基づきます。当該処理は最小限であり、利用者にとって予見可能かつ相当なものです。</p>
@@ -2748,7 +2800,7 @@
             <li>個人情報（氏名、メールアドレス、住所）</li>
             <li>位置情報</li>
             <li>デバイス識別子</li>
-            <li>利用状況の分析データまたはテレメトリ</li>
+            <li>個人を特定できる利用状況の分析データまたはテレメトリ（当社が収集するのは匿名の集計値のみです &mdash; 第4A条をご参照ください）</li>
             <li>クラッシュレポート</li>
             <li>広告識別子</li>
             <li>閲覧履歴</li>
@@ -2757,6 +2809,10 @@
             <li>クレジットカード情報または銀行情報</li>
             <li>クッキーその他類似のトラッキング技術</li>
         </ul>
+
+        <h2>4A. 匿名の利用状況分析</h2>
+        <p>JapaMalaSol は、当社が運営するプライバシー保護型の分析サービス &mdash; D1 データベースを備えた Cloudflare Worker &mdash; に対し、匿名かつ集計された利用イベントを送信します。各イベントに記録されるのは、イベント名（例えば「アプリを開いた」または「108珠の一巡が完了した」）、日付、および Cloudflare が接続情報からネットワークエッジで導出するおおよその国および都市のみです。</p>
+        <p>お客様の IP アドレスが当社によって記録または保存されることは一切ありません。ユーザーまたはデバイスの識別子、ウォレットアドレス、マントラまたは瞑想の履歴、およびお客様の実践の内容が送信されることは一切ありません。保持されるのは集計値 &mdash; 各イベントが国別・日別に何回発生したか &mdash; のみです。このデータは匿名かつ集計されたものであるため、GDPR 前文第26項および同等の法令上、個人データには該当せず、同意を必要としません。当社は、第三者のアナリティクス SDK も広告トラッカーも一切使用しません。</p>
 
         <h2>5. ウォレット接続（任意）</h2>
         <p>JapaMalaSol は、Solana Mobile Wallet Adapter（MWA）を用いた Sign In With Solana（SIWS）による任意のウォレット接続に対応しています。ウォレット接続により、以下が可能になります。</p>
@@ -2777,12 +2833,12 @@
         <p>本アプリは、お客様の IP アドレスを収集または保存しません。ただし、本アプリが Solana RPC エンドポイントに対してネットワーク通信を行う際には、標準的なインターネットプロトコルの一部として<strong>お客様の IP アドレスがそれらのサービスに送信されます</strong>。MidMightBit Games は、第三者の RPC プロバイダーが収集するログまたはデータにアクセスすることはできません。</p>
 
         <h2>8. データの保存とセキュリティ</h2>
-        <p>すべてのデータはお客様のデバイス上にローカルに保存されます。MidMightBit Games が所有または運営するサーバーにデータが送信されることはありません。セキュリティ対策には以下が含まれます。</p>
+        <p>お客様の実践データおよびウォレットアドレスは、お客様のデバイス上にローカルに保存されます。当社が運営するサーバーに送信されるデータは、第4A条に記載する匿名かつ集計された利用状況の分析データのみであり、これには個人データは一切含まれません。セキュリティ対策には以下が含まれます。</p>
         <ul>
             <li>公開ウォレットアドレスは Android EncryptedSharedPreferences（AES-256）により暗号化されます</li>
             <li>暗号鍵は Android Keystore により保護されます</li>
             <li>すべてのネットワーク接続について HTTPS を強制します</li>
-            <li>クラウドストレージ、サーバーサイドデータベース、リモートバックアップはいずれも使用しません</li>
+            <li>お客様の個人データまたは実践データのクラウドストレージ、個人データのサーバーサイドデータベース、リモートバックアップはいずれも使用しません</li>
             <li>ウォレットデータがデバイスのバックアップに含まれることを防ぐため、アプリのマニフェストにおいて <strong>allowBackup</strong> を <strong>false</strong> に設定しています</li>
         </ul>
 
@@ -2912,7 +2968,7 @@
 
         <h2>1. 개요</h2>
         <p>JapaMalaSol("본 앱")은 호주 Melbourne, VIC에 소재한 MidMightBit Games가 배포합니다. 본 앱은 Solana Seeker 기기용 만트라 명상 도구입니다. 본 앱은 디지털 자파 말라(염주 계수기), 전통 힌두 만트라 라이브러리, 일일 지혜 문구 및 홈 화면 위젯을 제공합니다.</p>
-        <p>JapaMalaSol은 프라이버시를 핵심 원칙으로 삼아 구축되었습니다. 당사는 개인정보를 수집하지 않고, 분석 또는 추적 서비스를 사용하지 않으며, 데이터를 클라우드에 저장하지 않고, 광고를 게재하지 않습니다. 모든 데이터는 귀하의 기기에만 남아 있습니다.</p>
+        <p>JapaMalaSol은 프라이버시를 핵심 원칙으로 삼아 구축되었습니다. 당사는 개인정보를 수집하지 않고, 귀하에 대한 프로필을 작성하지 않으며, 광고를 게재하지 않습니다. 당사가 수신하는 유일한 데이터는 어떠한 개인정보도 포함하지 않는 익명의 집합적 이용 분석 데이터입니다(제4A조 참조). 귀하의 모든 수행 데이터는 귀하의 기기에 남아 있습니다.</p>
 
         <h2>2. 데이터 처리의 법적 근거</h2>
         <p>EU 일반개인정보보호법(GDPR) 및 영국 GDPR에 따라, 귀하가 지갑을 연결하기로 선택한 경우 귀하의 지갑 공개 주소를 처리하는 법적 근거는 <strong>정당한 이익</strong>(제6조 제1항 (f)호)이며, 구체적으로는 귀하가 지갑을 연결함으로써 자발적으로 선택한 SGT 검증을 제공하는 데 있는 정당한 이익입니다. 이러한 처리는 최소한에 그치고, 이용자가 예상할 수 있으며, 비례적입니다.</p>
@@ -2950,7 +3006,7 @@
             <li>개인정보(이름, 이메일, 주소)</li>
             <li>위치 데이터</li>
             <li>기기 식별자</li>
-            <li>이용 분석 또는 텔레메트리</li>
+            <li>개인 식별이 가능한 이용 분석 또는 텔레메트리(당사는 익명의 집합적 집계만을 수집합니다 &mdash; 제4A조 참조)</li>
             <li>충돌 보고서</li>
             <li>광고 식별자</li>
             <li>검색 기록</li>
@@ -2959,6 +3015,10 @@
             <li>결제 카드 정보 또는 은행 정보</li>
             <li>쿠키 또는 이와 유사한 추적 기술</li>
         </ul>
+
+        <h2>4A. 익명 이용 분석</h2>
+        <p>JapaMalaSol은 익명의 집합적 이용 이벤트를 프라이버시를 보호하는 당사 자체 분석 서비스로 전송합니다 &mdash; 이는 당사가 운영하는 D1 데이터베이스를 갖춘 Cloudflare Worker입니다. 각 이벤트는 이벤트 이름(예: "앱 열림" 또는 "108염주 한 바퀴 완료"), 날짜, 그리고 Cloudflare가 네트워크 엣지에서 연결로부터 도출한 대략적인 국가 및 도시만을 기록합니다.</p>
+        <p>귀하의 IP 주소는 당사에 의해 절대 기록되거나 저장되지 않습니다. 이용자 또는 기기 식별자, 지갑 주소, 만트라 또는 명상 이력, 그리고 귀하의 수행 내용은 일체 전송되지 않습니다. 오직 집계된 수치 &mdash; 각 이벤트가 국가별, 일자별로 몇 번 발생하였는지 &mdash; 만이 보유됩니다. 이 데이터는 익명이자 집합적이므로 GDPR 전문 제26항(Recital 26) 및 이에 상응하는 법률상 개인정보에 해당하지 않으며, 별도의 동의가 필요하지 않습니다. 당사는 제3자 분석 SDK 및 광고 추적기를 사용하지 않습니다.</p>
 
         <h2>5. 지갑 연결(선택 사항)</h2>
         <p>JapaMalaSol은 Solana Mobile Wallet Adapter(MWA)를 이용한 Sign In With Solana(SIWS)를 통하여 선택적 지갑 연결을 지원합니다. 지갑 연결은 다음을 가능하게 합니다.</p>
@@ -2979,12 +3039,12 @@
         <p>본 앱은 귀하의 IP 주소를 수집하거나 저장하지 않습니다. 다만 본 앱이 Solana RPC 엔드포인트로 네트워크 요청을 수행할 때, 표준 인터넷 프로토콜의 일부로서 <strong>귀하의 IP 주소가 해당 서비스로 전송됩니다</strong>. MidMightBit Games는 제3자 RPC 제공자가 수집하는 어떠한 로그나 데이터에도 접근할 수 없습니다.</p>
 
         <h2>8. 데이터 저장 및 보안</h2>
-        <p>모든 데이터는 귀하의 기기에 로컬로 저장됩니다. 어떠한 데이터도 MidMightBit Games가 소유하거나 운영하는 서버로 전송되지 않습니다. 보안 조치는 다음을 포함합니다.</p>
+        <p>귀하의 수행 데이터와 지갑 주소는 귀하의 기기에 로컬로 저장됩니다. 당사가 운영하는 서버로 전송되는 유일한 데이터는 제4A조에 설명된, 어떠한 개인정보도 포함하지 않는 익명의 집합적 이용 분석 데이터입니다. 보안 조치는 다음을 포함합니다.</p>
         <ul>
             <li>Android EncryptedSharedPreferences(AES-256)로 암호화된 지갑 공개 주소</li>
             <li>Android Keystore로 보호되는 암호화 키</li>
             <li>모든 네트워크 연결에 대한 HTTPS 강제</li>
-            <li>클라우드 저장소 없음, 서버 측 데이터베이스 없음, 원격 백업 없음</li>
+            <li>귀하의 개인정보 또는 수행 데이터의 클라우드 저장소 없음, 개인정보의 서버 측 데이터베이스 없음, 원격 백업 없음</li>
             <li>지갑 데이터가 기기 백업에 포함되지 않도록 앱 매니페스트에서 <strong>allowBackup</strong>이 <strong>false</strong>로 설정됨</li>
         </ul>
 
@@ -3114,10 +3174,10 @@
 
         <h2>1. Overzicht</h2>
         <p>JapaMalaSol ("de App") wordt uitgegeven door MidMightBit Games, gevestigd in Melbourne, VIC, Australia. De App is een mantrameditatiehulpmiddel voor het Solana Seeker-apparaat. De App biedt een digitale Japa Mala (gebedskralenteller), een bibliotheek van traditionele hindoeïstische mantra's, dagelijkse wijsheidscitaten en een widget voor het startscherm.</p>
-        <p>JapaMalaSol is gebouwd met privacy als kernbeginsel. Wij verzamelen geen persoonsgegevens, wij gebruiken geen analyse- of trackingdiensten, wij slaan geen gegevens op in de cloud en wij tonen geen advertenties. Alle gegevens blijven op uw apparaat.</p>
+        <p>JapaMalaSol is gebouwd met privacy als kernbeginsel. Wij verzamelen geen persoonsgegevens, wij stellen geen profiel van u samen en wij tonen geen advertenties. De enige gegevens die wij ontvangen, zijn anonieme, geaggregeerde gebruiksanalyses die geen persoonsgegevens bevatten (zie Sectie 4A). Al uw meditatiegegevens blijven op uw apparaat.</p>
 
         <h2>2. Rechtsgrondslag voor gegevensverwerking</h2>
-        <p>Op grond van de EU General Data Protection Regulation (GDPR) en de UK GDPR is de rechtsgrondslag voor de verwerking van uw openbare walletadres (indien u ervoor kiest een wallet te verbinden) het <strong>gerechtvaardigd belang</strong> (artikel 6, lid 1, onder f) &mdash; specifiek het gerechtvaardigd belang bij het aanbieden van SGT-verificatie waarvoor u vrijwillig kiest door uw wallet te verbinden. Deze verwerking is minimaal, verwacht door de gebruiker en evenredig.</p>
+        <p>Op grond van de EU General Data Protection Regulation (AVG) en de UK AVG is de rechtsgrondslag voor de verwerking van uw openbare walletadres (indien u ervoor kiest een wallet te verbinden) het <strong>gerechtvaardigd belang</strong> (artikel 6, lid 1, onder f) &mdash; specifiek het gerechtvaardigd belang bij het aanbieden van SGT-verificatie waarvoor u vrijwillig kiest door uw wallet te verbinden. Deze verwerking is minimaal, verwacht door de gebruiker en evenredig.</p>
         <p>Op grond van de Australian Privacy Act 1988 en de Australian Privacy Principles (APPs) wordt het openbare walletadres verzameld in overeenstemming met APP 3 (verzameling van gevraagde persoonlijke informatie) voor het primaire doel van on-chainidentiteitsverificatie en toegang tot functies.</p>
 
         <h2>3. Gegevens die wij lokaal opslaan</h2>
@@ -3152,7 +3212,7 @@
             <li>Persoonlijke informatie (naam, e-mailadres, adres)</li>
             <li>Locatiegegevens</li>
             <li>Apparaat-identificatoren</li>
-            <li>Gebruiksanalyses of telemetrie</li>
+            <li>Tot een persoon herleidbare gebruiksanalyses of telemetrie (wij verzamelen uitsluitend anonieme geaggregeerde aantallen &mdash; zie Sectie 4A)</li>
             <li>Crashrapporten</li>
             <li>Advertentie-identificatoren</li>
             <li>Browsegeschiedenis</li>
@@ -3161,6 +3221,10 @@
             <li>Betaalkaartgegevens of bankgegevens</li>
             <li>Cookies of vergelijkbare trackingtechnologieën</li>
         </ul>
+
+        <h2>4A. Anonieme gebruiksanalyses</h2>
+        <p>JapaMalaSol verzendt anonieme, geaggregeerde gebruiksgebeurtenissen naar onze eigen privacyvriendelijke analysedienst &mdash; een Cloudflare Worker met een D1-database die wij zelf beheren. Elke gebeurtenis registreert uitsluitend de naam van de gebeurtenis (bijvoorbeeld "app geopend" of "een ronde van 108 kralen voltooid"), de datum en een globaal land en een globale stad die Cloudflare aan de rand van zijn netwerk uit de verbinding afleidt.</p>
+        <p>Uw IP-adres wordt door ons nooit gelogd of opgeslagen. Er worden nooit een gebruikers- of apparaat-identificator, een walletadres, mantra- of meditatiegeschiedenis of enige inhoud van uw beoefening verzonden. Er worden uitsluitend geaggregeerde aantallen bewaard &mdash; hoe vaak elke gebeurtenis heeft plaatsgevonden, per land, per dag. Omdat deze gegevens anoniem en geaggregeerd zijn, vormen zij geen persoonsgegevens onder AVG overweging 26 en gelijkwaardige wetgeving, en is er geen toestemming vereist. Wij gebruiken geen analyse-SDK's van derden en geen advertentietrackers.</p>
 
         <h2>5. Walletverbinding (optioneel)</h2>
         <p>JapaMalaSol ondersteunt een optionele walletverbinding via Sign In With Solana (SIWS) met gebruik van de Solana Mobile Wallet Adapter (MWA). Walletverbinding maakt het volgende mogelijk:</p>
@@ -3181,12 +3245,12 @@
         <p>De App verzamelt of bewaart uw IP-adres niet. Wanneer de App echter netwerkverzoeken doet naar Solana RPC-endpoints, <strong>wordt uw IP-adres naar die diensten verzonden</strong> als onderdeel van het standaard internetprotocol. MidMightBit Games heeft geen toegang tot logbestanden of gegevens die door externe RPC-aanbieders worden verzameld.</p>
 
         <h2>8. Gegevensopslag en beveiliging</h2>
-        <p>Alle gegevens worden lokaal op uw apparaat opgeslagen. Er worden geen gegevens verzonden naar enige server die eigendom is van of wordt beheerd door MidMightBit Games. De beveiligingsmaatregelen omvatten:</p>
+        <p>Uw meditatiegegevens en walletadres worden lokaal op uw apparaat opgeslagen. De enige gegevens die worden verzonden naar een server die wij beheren, zijn de anonieme, geaggregeerde gebruiksanalyses beschreven in Sectie 4A, die geen persoonsgegevens bevatten. De beveiligingsmaatregelen omvatten:</p>
         <ul>
             <li>Openbaar walletadres versleuteld met Android EncryptedSharedPreferences (AES-256)</li>
             <li>Versleutelingssleutels beveiligd door de Android Keystore</li>
             <li>HTTPS afgedwongen voor alle netwerkverbindingen</li>
-            <li>Geen cloudopslag, geen serverzijdige databases, geen back-ups op afstand</li>
+            <li>Geen cloudopslag van uw persoonsgegevens of meditatiegegevens, geen serverzijdige database met persoonsgegevens, geen back-ups op afstand</li>
             <li><strong>allowBackup</strong> is in het App-manifest ingesteld op <strong>false</strong> om te voorkomen dat walletgegevens worden opgenomen in apparaatback-ups</li>
         </ul>
 
@@ -3218,7 +3282,7 @@
 
         <h2>12. Grensoverschrijdende gegevensoverdracht</h2>
         <p>Bij RPC-oproepen worden uw openbare walletadres en IP-adres naar Solana RPC-endpoints verzonden om on-chaingegevens op te halen. Uw openbare walletadres is al openbaar zichtbaar op de Solana-blockchain. Er worden geen gebruikersspecifieke gegevens naar servers van MidMightBit Games verzonden (die hebben wij niet).</p>
-        <p>Voor gebruikers in de EU/het VK is deze verwerking noodzakelijk voor de uitvoering van de dienst op uw verzoek (GDPR artikel 49, lid 1, onder b).</p>
+        <p>Voor gebruikers in de EU/het VK is deze verwerking noodzakelijk voor de uitvoering van de dienst op uw verzoek (AVG artikel 49, lid 1, onder b).</p>
 
         <h2>13. Uw rechten</h2>
 
@@ -3229,7 +3293,7 @@
             <li>Naar Android Instellingen &gt; Apps &gt; JapaMalaSol &gt; Gegevens wissen te gaan om alle lokale gegevens te verwijderen</li>
             <li>De App te verwijderen</li>
         </ol>
-        <p>Hiermee wordt voldaan aan het recht op gegevenswissing onder GDPR artikel 17, de UK GDPR en de Australian Privacy Act.</p>
+        <p>Hiermee wordt voldaan aan het recht op gegevenswissing onder AVG artikel 17, de UK AVG en de Australian Privacy Act.</p>
 
         <h3>Recht op inzage</h3>
         <p>Alle gegevens die door de App worden opgeslagen, zijn zichtbaar binnen de App zelf (meditatiegeschiedenis, app-instellingen en status van de walletverbinding). U kunt ook contact met ons opnemen om een overzicht op te vragen van eventuele gegevens die aan uw walletadres zijn gekoppeld.</p>
@@ -3316,7 +3380,7 @@
 
         <h2>1. Informacje ogólne</h2>
         <p>JapaMalaSol („Aplikacja") jest wydawana przez MidMightBit Games z siedzibą w Melbourne, VIC, Australia. Aplikacja jest narzędziem do medytacji z mantrami przeznaczonym na urządzenie Solana Seeker. Udostępnia cyfrową Japa Malę (licznik paciorków modlitewnych), bibliotekę tradycyjnych hinduskich mantr, codzienne cytaty mądrości oraz widżet na ekran główny.</p>
-        <p>JapaMalaSol został zbudowany z prywatnością jako zasadą nadrzędną. Nie zbieramy danych osobowych, nie korzystamy z usług analitycznych ani śledzących, nie przechowujemy danych w chmurze i nie wyświetlamy reklam. Wszystkie dane pozostają na Twoim urządzeniu.</p>
+        <p>JapaMalaSol został zbudowany z prywatnością jako zasadą nadrzędną. Nie zbieramy danych osobowych, nie tworzymy Twojego profilu i nie wyświetlamy reklam. Jedyne dane, które otrzymujemy, to anonimowa, zbiorcza analityka użytkowania, która nie zawiera żadnych danych osobowych (zob. sekcja 4A). Wszystkie dane dotyczące Twojej praktyki pozostają na Twoim urządzeniu.</p>
 
         <h2>2. Podstawa prawna przetwarzania danych</h2>
         <p>Zgodnie z unijnym Ogólnym rozporządzeniem o ochronie danych (GDPR) oraz UK GDPR podstawą prawną przetwarzania publicznego adresu Twojego portfela (jeśli zdecydujesz się połączyć portfel) jest <strong>prawnie uzasadniony interes</strong> (art. 6 ust. 1 lit. f) &mdash; a konkretnie prawnie uzasadniony interes polegający na zapewnieniu weryfikacji SGT, na którą dobrowolnie się decydujesz, łącząc swój portfel. Przetwarzanie to jest minimalne, oczekiwane przez użytkownika i proporcjonalne.</p>
@@ -3354,7 +3418,7 @@
             <li>Dane osobowe (imię i nazwisko, e-mail, adres)</li>
             <li>Dane o lokalizacji</li>
             <li>Identyfikatory urządzeń</li>
-            <li>Analityka użytkowania lub telemetria</li>
+            <li>Analityka użytkowania lub telemetria umożliwiająca identyfikację osoby (zbieramy wyłącznie anonimowe dane zbiorcze &mdash; zob. sekcja 4A)</li>
             <li>Raporty o awariach</li>
             <li>Identyfikatory reklamowe</li>
             <li>Historia przeglądania</li>
@@ -3363,6 +3427,10 @@
             <li>Dane kart płatniczych lub informacje bankowe</li>
             <li>Pliki cookie lub podobne technologie śledzące</li>
         </ul>
+
+        <h2>4A. Anonimowa analityka użytkowania</h2>
+        <p>JapaMalaSol wysyła anonimowe, zbiorcze zdarzenia dotyczące użytkowania do naszej własnej, chroniącej prywatność usługi analitycznej &mdash; obsługiwanego przez nas Cloudflare Worker z bazą danych D1. Każde zdarzenie rejestruje wyłącznie nazwę zdarzenia (na przykład „otwarcie aplikacji" lub „ukończenie okrążenia 108 paciorków"), datę oraz przybliżony kraj i miasto, które Cloudflare wyprowadza na brzegu swojej sieci na podstawie połączenia.</p>
+        <p>Twój adres IP nigdy nie jest przez nas rejestrowany ani przechowywany. Nigdy nie są przesyłane żadne identyfikatory użytkownika ani urządzenia, żaden adres portfela, żadna historia mantr ani medytacji, ani żadna treść Twojej praktyki. Przechowywane są wyłącznie zbiorcze zliczenia &mdash; ile razy wystąpiło każde zdarzenie, w podziale na kraj i na dzień. Ponieważ dane te są anonimowe i zbiorcze, nie stanowią danych osobowych w rozumieniu motywu 26 GDPR ani równoważnych przepisów, i nie jest wymagana żadna zgoda. Nie korzystamy z żadnych zewnętrznych pakietów SDK do analityki ani z żadnych reklamowych mechanizmów śledzących.</p>
 
         <h2>5. Połączenie portfela (opcjonalne)</h2>
         <p>JapaMalaSol obsługuje opcjonalne połączenie portfela za pośrednictwem Sign In With Solana (SIWS) przy użyciu Solana Mobile Wallet Adapter (MWA). Połączenie portfela umożliwia:</p>
@@ -3383,12 +3451,12 @@
         <p>Aplikacja nie zbiera ani nie przechowuje Twojego adresu IP. Jednak gdy Aplikacja wykonuje żądania sieciowe do punktów końcowych RPC Solana, <strong>Twój adres IP jest przesyłany do tych usług</strong> w ramach standardowego protokołu internetowego. MidMightBit Games nie ma dostępu do żadnych dzienników ani danych gromadzonych przez zewnętrznych dostawców RPC.</p>
 
         <h2>8. Przechowywanie i bezpieczeństwo danych</h2>
-        <p>Wszystkie dane są przechowywane lokalnie na Twoim urządzeniu. Żadne dane nie są przesyłane na jakikolwiek serwer należący do MidMightBit Games lub przez nią obsługiwany. Środki bezpieczeństwa obejmują:</p>
+        <p>Dane dotyczące Twojej praktyki oraz adres portfela są przechowywane lokalnie na Twoim urządzeniu. Jedynymi danymi przesyłanymi na serwer przez nas obsługiwany jest anonimowa, zbiorcza analityka użytkowania opisana w sekcji 4A, która nie zawiera żadnych danych osobowych. Środki bezpieczeństwa obejmują:</p>
         <ul>
             <li>Publiczny adres portfela zaszyfrowany za pomocą Android EncryptedSharedPreferences (AES-256)</li>
             <li>Klucze szyfrujące zabezpieczone przez Android Keystore</li>
             <li>HTTPS wymuszony dla wszystkich połączeń sieciowych</li>
-            <li>Brak przechowywania w chmurze, brak baz danych po stronie serwera, brak zdalnych kopii zapasowych</li>
+            <li>Brak przechowywania w chmurze Twoich danych osobowych lub danych praktyki, brak bazy danych osobowych po stronie serwera, brak zdalnych kopii zapasowych</li>
             <li><strong>allowBackup</strong> jest ustawione na <strong>false</strong> w manifeście Aplikacji, aby zapobiec włączeniu danych portfela do kopii zapasowych urządzenia</li>
         </ul>
 
@@ -3518,7 +3586,7 @@
 
         <h2>1. Visão Geral</h2>
         <p>O JapaMalaSol ("o Aplicativo") é publicado pela MidMightBit Games, sediada em Melbourne, VIC, Australia. O Aplicativo é uma ferramenta de meditação com mantras para o dispositivo Solana Seeker. Ele oferece um Japa Mala digital (contador de contas de oração), uma biblioteca de mantras hindus tradicionais, citações diárias de sabedoria e um widget para a tela inicial.</p>
-        <p>O JapaMalaSol foi construído tendo a privacidade como princípio fundamental. Não coletamos dados pessoais, não utilizamos serviços de análise ou rastreamento, não armazenamos dados na nuvem e não veiculamos anúncios. Todos os dados permanecem no seu dispositivo.</p>
+        <p>O JapaMalaSol foi construído tendo a privacidade como princípio fundamental. Não coletamos dados pessoais, não traçamos um perfil sobre você e não veiculamos anúncios. Os únicos dados que recebemos são análises de uso anônimas e agregadas que não contêm dados pessoais (consulte a Seção 4A). Todos os seus dados de prática permanecem no seu dispositivo.</p>
 
         <h2>2. Base Legal para o Tratamento de Dados</h2>
         <p>Sob o Regulamento Geral de Proteção de Dados da UE (GDPR) e o UK GDPR, a base legal para o tratamento do endereço público da sua carteira (caso você opte por conectar uma carteira) é o <strong>legítimo interesse</strong> (Artigo 6(1)(f)) &mdash; especificamente, o legítimo interesse em fornecer a verificação de SGT pela qual você opta voluntariamente ao conectar sua carteira. Esse tratamento é mínimo, esperado pelo usuário e proporcional.</p>
@@ -3556,7 +3624,7 @@
             <li>Informações pessoais (nome, e-mail, endereço)</li>
             <li>Dados de localização</li>
             <li>Identificadores de dispositivo</li>
-            <li>Análises de uso ou telemetria</li>
+            <li>Análises de uso ou telemetria pessoalmente identificáveis (coletamos apenas contagens agregadas anônimas &mdash; consulte a Seção 4A)</li>
             <li>Relatórios de falhas</li>
             <li>Identificadores de publicidade</li>
             <li>Histórico de navegação</li>
@@ -3565,6 +3633,10 @@
             <li>Dados de cartão de pagamento ou informações bancárias</li>
             <li>Cookies ou tecnologias de rastreamento semelhantes</li>
         </ul>
+
+        <h2>4A. Análises de Uso Anônimas</h2>
+        <p>O JapaMalaSol envia eventos de uso anônimos e agregados ao nosso próprio serviço de análise que preserva a privacidade &mdash; um Cloudflare Worker com um banco de dados D1 que operamos. Cada evento registra apenas o nome do evento (por exemplo, "aplicativo aberto" ou "rodada de 108 contas concluída"), a data e um país e uma cidade aproximados que o Cloudflare deriva na borda de sua rede a partir da conexão.</p>
+        <p>O seu endereço IP nunca é registrado nem armazenado por nós. Nenhum identificador de usuário ou de dispositivo, nenhum endereço de carteira, nenhum histórico de mantras ou de meditação e nenhum conteúdo da sua prática é jamais transmitido. Apenas contagens agregadas &mdash; quantas vezes cada evento ocorreu, por país, por dia &mdash; são retidas. Como esses dados são anônimos e agregados, não constituem dados pessoais nos termos do Considerando 26 do GDPR e de leis equivalentes, e nenhum consentimento é necessário. Não utilizamos nenhum SDK de análise de terceiros nem rastreadores de publicidade.</p>
 
         <h2>5. Conexão de Carteira (Opcional)</h2>
         <p>O JapaMalaSol oferece suporte à conexão opcional de carteira por meio do Sign In With Solana (SIWS), usando o Solana Mobile Wallet Adapter (MWA). A conexão de carteira possibilita:</p>
@@ -3585,12 +3657,12 @@
         <p>O Aplicativo não coleta nem armazena o seu endereço IP. No entanto, quando o Aplicativo realiza requisições de rede a endpoints RPC da Solana, <strong>o seu endereço IP é transmitido a esses serviços</strong> como parte do protocolo padrão da internet. A MidMightBit Games não tem acesso a quaisquer registros ou dados coletados por provedores de RPC terceiros.</p>
 
         <h2>8. Armazenamento e Segurança dos Dados</h2>
-        <p>Todos os dados são armazenados localmente no seu dispositivo. Nenhum dado é transmitido a qualquer servidor de propriedade ou operado pela MidMightBit Games. As medidas de segurança incluem:</p>
+        <p>Os seus dados de prática e o endereço da sua carteira são armazenados localmente no seu dispositivo. Os únicos dados transmitidos a um servidor que operamos são as análises de uso anônimas e agregadas descritas na Seção 4A, que não contêm dados pessoais. As medidas de segurança incluem:</p>
         <ul>
             <li>Endereço público da carteira criptografado com o Android EncryptedSharedPreferences (AES-256)</li>
             <li>Chaves de criptografia protegidas pelo Android Keystore</li>
             <li>HTTPS imposto para todas as conexões de rede</li>
-            <li>Sem armazenamento em nuvem, sem bancos de dados no servidor, sem backups remotos</li>
+            <li>Sem armazenamento em nuvem dos seus dados pessoais ou de prática, sem banco de dados de dados pessoais no servidor, sem backups remotos</li>
             <li><strong>allowBackup</strong> está definido como <strong>false</strong> no manifesto do Aplicativo para impedir que os dados da carteira sejam incluídos em backups do dispositivo</li>
         </ul>
 
@@ -3720,7 +3792,7 @@
 
         <h2>1. Prezentare generală</h2>
         <p>JapaMalaSol („Aplicația”) este publicată de MidMightBit Games, cu sediul în Melbourne, VIC, Australia. Aplicația este un instrument de meditație cu mantre pentru dispozitivul Solana Seeker. Aceasta oferă o Japa Mala digitală (contor de mărgele de rugăciune), o bibliotecă de mantre hinduse tradiționale, citate de înțelepciune zilnice și un widget pentru ecranul principal.</p>
-        <p>JapaMalaSol este construită având confidențialitatea drept principiu fundamental. Nu colectăm date cu caracter personal, nu utilizăm servicii de analiză sau de urmărire, nu stocăm date în cloud și nu afișăm reclame. Toate datele rămân pe dispozitivul dumneavoastră.</p>
+        <p>JapaMalaSol este construită având confidențialitatea drept principiu fundamental. Nu colectăm date cu caracter personal, nu vă creăm un profil și nu afișăm reclame. Singurele date pe care le primim sunt analize de utilizare anonime și agregate, care nu conțin date cu caracter personal (consultați Secțiunea 4A). Toate datele dumneavoastră de practică rămân pe dispozitivul dumneavoastră.</p>
 
         <h2>2. Temeiul juridic al prelucrării datelor</h2>
         <p>În temeiul Regulamentului general privind protecția datelor al UE (GDPR) și al UK GDPR, temeiul juridic pentru prelucrarea adresei publice a portofelului dumneavoastră (dacă alegeți să conectați un portofel) este <strong>interesul legitim</strong> (articolul 6 alineatul (1) litera (f)) &mdash; mai exact, interesul legitim de a furniza verificarea SGT la care optați în mod voluntar prin conectarea portofelului. Această prelucrare este minimă, previzibilă pentru utilizator și proporțională.</p>
@@ -3758,7 +3830,7 @@
             <li>Informații cu caracter personal (nume, e-mail, adresă)</li>
             <li>Date de localizare</li>
             <li>Identificatori de dispozitiv</li>
-            <li>Analize de utilizare sau telemetrie</li>
+            <li>Analize de utilizare sau telemetrie care permit identificarea personală (colectăm doar numărători agregate anonime &mdash; consultați Secțiunea 4A)</li>
             <li>Rapoarte de eroare</li>
             <li>Identificatori de publicitate</li>
             <li>Istoricul de navigare</li>
@@ -3767,6 +3839,10 @@
             <li>Date ale cardurilor de plată sau informații bancare</li>
             <li>Cookie-uri sau tehnologii similare de urmărire</li>
         </ul>
+
+        <h2>4A. Analize de utilizare anonime</h2>
+        <p>JapaMalaSol trimite evenimente de utilizare anonime și agregate către propriul nostru serviciu de analiză care protejează confidențialitatea &mdash; un Cloudflare Worker cu o bază de date D1 pe care îl operăm. Fiecare eveniment înregistrează doar numele evenimentului (de exemplu, „aplicație deschisă" sau „o rundă de 108 mărgele finalizată"), data și o țară și un oraș aproximative pe care Cloudflare le derivă la marginea rețelei sale din conexiune.</p>
+        <p>Adresa dumneavoastră IP nu este niciodată înregistrată sau stocată de noi. Niciun identificator de utilizator sau de dispozitiv, nicio adresă de portofel, niciun istoric de mantre sau de meditație și niciun conținut al practicii dumneavoastră nu este vreodată transmis. Doar numărători agregate &mdash; de câte ori a avut loc fiecare eveniment, pe țară, pe zi &mdash; sunt păstrate. Deoarece aceste date sunt anonime și agregate, ele nu constituie date cu caracter personal în temeiul Considerentului 26 din GDPR și al legilor echivalente, iar consimțământul nu este necesar. Nu utilizăm niciun SDK de analiză terță parte și niciun instrument de urmărire publicitară.</p>
 
         <h2>5. Conectarea portofelului (opțional)</h2>
         <p>JapaMalaSol acceptă conectarea opțională a portofelului prin Sign In With Solana (SIWS), folosind Solana Mobile Wallet Adapter (MWA). Conectarea portofelului permite:</p>
@@ -3787,12 +3863,12 @@
         <p>Aplicația nu colectează și nu stochează adresa dumneavoastră IP. Totuși, atunci când Aplicația efectuează solicitări de rețea către endpointuri RPC Solana, <strong>adresa dumneavoastră IP este transmisă acelor servicii</strong> ca parte a protocolului standard de internet. MidMightBit Games nu are acces la niciun jurnal sau la datele colectate de furnizorii RPC terți.</p>
 
         <h2>8. Stocarea și securitatea datelor</h2>
-        <p>Toate datele sunt stocate local pe dispozitivul dumneavoastră. Nicio dată nu este transmisă către vreun server deținut sau operat de MidMightBit Games. Măsurile de securitate includ:</p>
+        <p>Datele dumneavoastră de practică și adresa portofelului sunt stocate local pe dispozitivul dumneavoastră. Singurele date transmise către un server pe care îl operăm sunt analizele de utilizare anonime și agregate descrise în Secțiunea 4A, care nu conțin date cu caracter personal. Măsurile de securitate includ:</p>
         <ul>
             <li>Adresa publică a portofelului criptată cu Android EncryptedSharedPreferences (AES-256)</li>
             <li>Chei de criptare securizate de Android Keystore</li>
             <li>HTTPS impus pentru toate conexiunile de rețea</li>
-            <li>Fără stocare în cloud, fără baze de date pe server, fără copii de rezervă la distanță</li>
+            <li>Fără stocare în cloud a datelor dumneavoastră personale sau de practică, fără baze de date cu caracter personal pe server, fără copii de rezervă la distanță</li>
             <li><strong>allowBackup</strong> este setat pe <strong>false</strong> în manifestul Aplicației, pentru a împiedica includerea datelor portofelului în copiile de rezervă ale dispozitivului</li>
         </ul>
 
@@ -3922,7 +3998,7 @@
 
         <h2>1. Общие положения</h2>
         <p>JapaMalaSol («Приложение») издаётся MidMightBit Games, базирующейся в Melbourne, VIC, Australia. Приложение представляет собой инструмент для медитации с мантрами для устройства Solana Seeker. Оно предоставляет цифровую Джапа-малу (счётчик молитвенных бусин), библиотеку традиционных индуистских мантр, ежедневные цитаты мудрости и виджет на главном экране.</p>
-        <p>JapaMalaSol создано с конфиденциальностью в качестве основополагающего принципа. Мы не собираем персональные данные, не используем сервисы аналитики или отслеживания, не храним данные в облаке и не показываем рекламу. Все данные остаются на вашем устройстве.</p>
+        <p>JapaMalaSol создано с конфиденциальностью в качестве основополагающего принципа. Мы не собираем персональные данные, не составляем ваш профиль и не показываем рекламу. Единственные данные, которые мы получаем, &mdash; это анонимная агрегированная аналитика использования, не содержащая персональных данных (см. Раздел 4A). Все данные вашей практики остаются на вашем устройстве.</p>
 
         <h2>2. Правовое основание обработки данных</h2>
         <p>Согласно Общему регламенту ЕС по защите данных (GDPR) и UK GDPR, правовым основанием для обработки публичного адреса вашего кошелька (если вы решите подключить кошелёк) является <strong>законный интерес</strong> (статья 6(1)(f)) &mdash; в частности, законный интерес в предоставлении проверки SGT, на которую вы добровольно соглашаетесь, подключая свой кошелёк. Эта обработка минимальна, ожидаема пользователем и соразмерна.</p>
@@ -3960,7 +4036,7 @@
             <li>Персональную информацию (имя, электронная почта, адрес)</li>
             <li>Данные о местоположении</li>
             <li>Идентификаторы устройства</li>
-            <li>Аналитику использования или телеметрию</li>
+            <li>Аналитику использования или телеметрию, позволяющую идентифицировать личность (мы собираем только анонимные агрегированные счётчики &mdash; см. Раздел 4A)</li>
             <li>Отчёты о сбоях</li>
             <li>Рекламные идентификаторы</li>
             <li>Историю посещений</li>
@@ -3969,6 +4045,10 @@
             <li>Данные платёжных карт или банковскую информацию</li>
             <li>Файлы cookie или аналогичные технологии отслеживания</li>
         </ul>
+
+        <h2>4A. Анонимная аналитика использования</h2>
+        <p>JapaMalaSol отправляет анонимные агрегированные события использования в наш собственный сервис аналитики, сохраняющий конфиденциальность, &mdash; Cloudflare Worker с базой данных D1, которым управляем мы. Каждое событие фиксирует только название события (например, «приложение открыто» или «завершён круг из 108 бусин»), дату и приблизительную страну и город, которые Cloudflare определяет на границе своей сети на основе соединения.</p>
+        <p>Ваш IP-адрес никогда не записывается и не хранится нами. Никакой идентификатор пользователя или устройства, никакой адрес кошелька, никакая история мантр или медитаций и никакое содержимое вашей практики никогда не передаются. Хранятся только агрегированные счётчики &mdash; сколько раз произошло каждое событие, по каждой стране и за каждый день &mdash; без каких-либо иных данных. Поскольку эти данные анонимны и агрегированы, они не являются персональными данными согласно пункту 26 преамбулы GDPR и аналогичным законам, и согласие не требуется. Мы не используем сторонних SDK аналитики и рекламных трекеров.</p>
 
         <h2>5. Подключение кошелька (опционально)</h2>
         <p>JapaMalaSol поддерживает опциональное подключение кошелька через Sign In With Solana (SIWS) с использованием Solana Mobile Wallet Adapter (MWA). Подключение кошелька обеспечивает:</p>
@@ -3989,12 +4069,12 @@
         <p>Приложение не собирает и не хранит ваш IP-адрес. Однако, когда Приложение выполняет сетевые запросы к RPC-эндпоинтам Solana, <strong>ваш IP-адрес передаётся этим сервисам</strong> в рамках стандартного интернет-протокола. MidMightBit Games не имеет доступа к каким-либо журналам или данным, собираемым сторонними RPC-провайдерами.</p>
 
         <h2>8. Хранение и безопасность данных</h2>
-        <p>Все данные хранятся локально на вашем устройстве. Никакие данные не передаются на какой-либо сервер, принадлежащий MidMightBit Games или управляемый ею. Меры безопасности включают:</p>
+        <p>Данные вашей практики и адрес кошелька хранятся локально на вашем устройстве. Единственные данные, передаваемые на управляемый нами сервер, &mdash; это анонимная агрегированная аналитика использования, описанная в Разделе 4A, которая не содержит персональных данных. Меры безопасности включают:</p>
         <ul>
             <li>Публичный адрес кошелька зашифрован с помощью Android EncryptedSharedPreferences (AES-256)</li>
             <li>Ключи шифрования защищены Android Keystore</li>
             <li>HTTPS принудительно применяется для всех сетевых соединений</li>
-            <li>Отсутствие облачного хранилища, серверных баз данных и удалённых резервных копий</li>
+            <li>Отсутствие облачного хранения ваших персональных данных или данных практики, отсутствие серверной базы персональных данных, отсутствие удалённых резервных копий</li>
             <li><strong>allowBackup</strong> установлен в <strong>false</strong> в манифесте Приложения, чтобы предотвратить включение данных кошелька в резервные копии устройства</li>
         </ul>
 
@@ -4124,7 +4204,7 @@
 
         <h2>1. Översikt</h2>
         <p>JapaMalaSol ("Appen") ges ut av MidMightBit Games, med säte i Melbourne, VIC, Australia. Appen är ett mantrameditationsverktyg för enheten Solana Seeker. Den tillhandahåller en digital japamala (räknare för bönepärlor), ett bibliotek med traditionella hinduiska mantran, dagliga visdomscitat och en widget för hemskärmen.</p>
-        <p>JapaMalaSol är byggd med integritet som en grundläggande princip. Vi samlar inte in personuppgifter, vi använder inte analys- eller spårningstjänster, vi lagrar inga data i molnet och vi visar inga annonser. All data stannar på din enhet.</p>
+        <p>JapaMalaSol är byggd med integritet som en grundläggande princip. Vi samlar inte in personuppgifter, vi skapar ingen profil av dig och vi visar inga annonser. De enda data vi tar emot är anonym, aggregerad användningsanalys som inte innehåller några personuppgifter (se avsnitt 4A). All din meditationsdata stannar på din enhet.</p>
 
         <h2>2. Rättslig grund för databehandling</h2>
         <p>Enligt EU:s allmänna dataskyddsförordning (GDPR) och brittiska GDPR är den rättsliga grunden för behandlingen av din publika plånboksadress (om du väljer att ansluta en plånbok) <strong>berättigat intresse</strong> (artikel 6.1 f) &mdash; närmare bestämt det berättigade intresset av att tillhandahålla SGT-verifiering som du frivilligt väljer genom att ansluta din plånbok. Denna behandling är minimal, förväntad av användaren och proportionerlig.</p>
@@ -4162,7 +4242,7 @@
             <li>Personuppgifter (namn, e-post, adress)</li>
             <li>Platsdata</li>
             <li>Enhetsidentifierare</li>
-            <li>Användningsanalys eller telemetri</li>
+            <li>Personligt identifierbar användningsanalys eller telemetri (vi samlar endast in anonyma aggregerade antal &mdash; se avsnitt 4A)</li>
             <li>Kraschrapporter</li>
             <li>Annonsidentifierare</li>
             <li>Webbhistorik</li>
@@ -4171,6 +4251,10 @@
             <li>Betalkortsuppgifter eller bankinformation</li>
             <li>Cookies eller liknande spårningstekniker</li>
         </ul>
+
+        <h2>4A. Anonym användningsanalys</h2>
+        <p>JapaMalaSol skickar anonyma, aggregerade användningshändelser till vår egen integritetsbevarande analystjänst &mdash; en Cloudflare Worker med en D1-databas som vi själva driver. Varje händelse registrerar endast händelsens namn (till exempel "appen öppnad" eller "en runda med 108 pärlor slutförd"), datumet samt ett ungefärligt land och en ungefärlig stad som Cloudflare härleder från anslutningen vid kanten av sitt nätverk.</p>
+        <p>Din IP-adress loggas eller lagras aldrig av oss. Ingen användar- eller enhetsidentifierare, ingen plånboksadress, ingen mantra- eller meditationshistorik och inget innehåll från din utövning överförs någonsin. Endast aggregerade antal bevaras &mdash; hur många gånger varje händelse inträffat, per land, per dag. Eftersom dessa data är anonyma och aggregerade utgör de inte personuppgifter enligt GDPR skäl 26 och motsvarande lagar, och inget samtycke krävs. Vi använder inga tredjeparts analys-SDK:er och inga annonsspårare.</p>
 
         <h2>5. Plånboksanslutning (valfritt)</h2>
         <p>JapaMalaSol stöder valfri plånboksanslutning via Sign In With Solana (SIWS) med hjälp av Solana Mobile Wallet Adapter (MWA). Plånboksanslutning möjliggör:</p>
@@ -4191,12 +4275,12 @@
         <p>Appen samlar inte in eller lagrar din IP-adress. När Appen gör nätverksförfrågningar till Solana RPC-slutpunkter <strong>överförs dock din IP-adress till dessa tjänster</strong> som en del av standardiserade internetprotokoll. MidMightBit Games har ingen åtkomst till loggar eller data som samlas in av tredjeparts RPC-leverantörer.</p>
 
         <h2>8. Datalagring och säkerhet</h2>
-        <p>All data lagras lokalt på din enhet. Inga data överförs till någon server som ägs eller drivs av MidMightBit Games. Säkerhetsåtgärderna omfattar:</p>
+        <p>Din meditationsdata och plånboksadress lagras lokalt på din enhet. De enda data som överförs till en server som vi driver är den anonyma, aggregerade användningsanalys som beskrivs i avsnitt 4A, som inte innehåller några personuppgifter. Säkerhetsåtgärderna omfattar:</p>
         <ul>
             <li>Publik plånboksadress krypterad med Android EncryptedSharedPreferences (AES-256)</li>
             <li>Krypteringsnycklar skyddade av Android Keystore</li>
             <li>HTTPS krävs för alla nätverksanslutningar</li>
-            <li>Ingen molnlagring, inga databaser på serversidan, inga fjärrsäkerhetskopior</li>
+            <li>Ingen molnlagring av dina personuppgifter eller meditationsdata, ingen databas med personuppgifter på serversidan, inga fjärrsäkerhetskopior</li>
             <li><strong>allowBackup</strong> är inställd på <strong>false</strong> i Appens manifest för att förhindra att plånboksdata inkluderas i säkerhetskopior av enheten</li>
         </ul>
 
@@ -4326,7 +4410,7 @@
 
         <h2>1. ภาพรวม</h2>
         <p>JapaMalaSol ("แอป") เผยแพร่โดย MidMightBit Games ซึ่งตั้งอยู่ที่ Melbourne, VIC, Australia แอปนี้เป็นเครื่องมือสำหรับการทำสมาธิด้วยมนตร์สำหรับอุปกรณ์ Solana Seeker โดยให้บริการ Japa Mala แบบดิจิทัล (เครื่องนับลูกประคำ) คลังมนตร์ฮินดูดั้งเดิม ข้อคิดแห่งปัญญาประจำวัน และวิดเจ็ตบนหน้าจอหลัก</p>
-        <p>JapaMalaSol สร้างขึ้นโดยยึดความเป็นส่วนตัวเป็นหลักการสำคัญ เราไม่เก็บรวบรวมข้อมูลส่วนบุคคล เราไม่ใช้บริการวิเคราะห์หรือติดตามพฤติกรรม เราไม่จัดเก็บข้อมูลบนคลาวด์ และเราไม่แสดงโฆษณา ข้อมูลทั้งหมดยังคงอยู่ในเครื่องของท่าน</p>
+        <p>JapaMalaSol สร้างขึ้นโดยยึดความเป็นส่วนตัวเป็นหลักการสำคัญ เราไม่เก็บรวบรวมข้อมูลส่วนบุคคล เราไม่สร้างโปรไฟล์เกี่ยวกับตัวท่าน และเราไม่แสดงโฆษณา ข้อมูลเดียวที่เราได้รับคือข้อมูลวิเคราะห์การใช้งานแบบไม่ระบุตัวตนและแบบรวมซึ่งไม่มีข้อมูลส่วนบุคคลใด ๆ (ดูข้อ 4A) ข้อมูลการฝึกปฏิบัติทั้งหมดของท่านยังคงอยู่ในเครื่องของท่าน</p>
 
         <h2>2. ฐานทางกฎหมายในการประมวลผลข้อมูล</h2>
         <p>ภายใต้ EU General Data Protection Regulation (GDPR) และ UK GDPR ฐานทางกฎหมายในการประมวลผลที่อยู่กระเป๋าเงินสาธารณะของท่าน (หากท่านเลือกที่จะเชื่อมต่อกระเป๋าเงิน) คือ<strong>ประโยชน์อันชอบธรรม</strong> (มาตรา 6(1)(f)) &mdash; โดยเฉพาะอย่างยิ่ง ประโยชน์อันชอบธรรมในการให้บริการยืนยัน SGT ซึ่งท่านสมัครใจเลือกเข้าร่วมโดยการเชื่อมต่อกระเป๋าเงินของท่าน การประมวลผลนี้มีขอบเขตน้อยที่สุด เป็นสิ่งที่ผู้ใช้คาดหมายได้ และได้สัดส่วน</p>
@@ -4364,7 +4448,7 @@
             <li>ข้อมูลส่วนบุคคล (ชื่อ อีเมล ที่อยู่)</li>
             <li>ข้อมูลตำแหน่งที่ตั้ง</li>
             <li>ตัวระบุอุปกรณ์</li>
-            <li>ข้อมูลวิเคราะห์การใช้งานหรือข้อมูลระยะไกล</li>
+            <li>ข้อมูลวิเคราะห์การใช้งานหรือข้อมูลระยะไกลที่ระบุตัวบุคคลได้ (เราเก็บรวบรวมเพียงจำนวนนับแบบรวมที่ไม่ระบุตัวตนเท่านั้น &mdash; ดูข้อ 4A)</li>
             <li>รายงานข้อขัดข้อง</li>
             <li>ตัวระบุเพื่อการโฆษณา</li>
             <li>ประวัติการเรียกดูเว็บ</li>
@@ -4373,6 +4457,10 @@
             <li>รายละเอียดบัตรชำระเงินหรือข้อมูลธนาคาร</li>
             <li>คุกกี้หรือเทคโนโลยีติดตามที่คล้ายคลึงกัน</li>
         </ul>
+
+        <h2>4A. การวิเคราะห์การใช้งานแบบไม่ระบุตัวตน</h2>
+        <p>JapaMalaSol ส่งเหตุการณ์การใช้งานแบบไม่ระบุตัวตนและแบบรวมไปยังบริการวิเคราะห์ที่รักษาความเป็นส่วนตัวของเราเอง &mdash; ซึ่งเป็น Cloudflare Worker พร้อมฐานข้อมูล D1 ที่เราดำเนินการเอง แต่ละเหตุการณ์บันทึกเพียงชื่อเหตุการณ์ (ตัวอย่างเช่น "เปิดแอป" หรือ "ทำครบหนึ่งรอบ 108 ลูกประคำ") วันที่ และประเทศกับเมืองโดยประมาณที่ Cloudflare คำนวณได้จากการเชื่อมต่อ ณ ขอบเครือข่ายของตน</p>
+        <p>ที่อยู่ IP ของท่านจะไม่ถูกเราบันทึกหรือจัดเก็บไว้เลย ไม่มีการส่งตัวระบุผู้ใช้หรืออุปกรณ์ ไม่มีที่อยู่กระเป๋าเงิน ไม่มีประวัติมนตร์หรือการทำสมาธิ และไม่มีเนื้อหาการฝึกปฏิบัติของท่านถูกส่งออกไป มีเพียงจำนวนนับแบบรวม &mdash; ว่าแต่ละเหตุการณ์เกิดขึ้นกี่ครั้ง ต่อประเทศ ต่อวัน &mdash; เท่านั้นที่ถูกเก็บรักษาไว้ เนื่องจากข้อมูลนี้ไม่ระบุตัวตนและเป็นข้อมูลแบบรวม จึงไม่ถือเป็นข้อมูลส่วนบุคคลตามอารัมภบทที่ 26 (Recital 26) ของ GDPR และกฎหมายที่เทียบเท่า และไม่จำเป็นต้องได้รับความยินยอม เราไม่ใช้ SDK วิเคราะห์ข้อมูลของบุคคลภายนอกและไม่มีตัวติดตามเพื่อการโฆษณา</p>
 
         <h2>5. การเชื่อมต่อกระเป๋าเงิน (ตามความสมัครใจ)</h2>
         <p>JapaMalaSol รองรับการเชื่อมต่อกระเป๋าเงินตามความสมัครใจผ่าน Sign In With Solana (SIWS) โดยใช้ Solana Mobile Wallet Adapter (MWA) การเชื่อมต่อกระเป๋าเงินช่วยให้สามารถ:</p>
@@ -4393,12 +4481,12 @@
         <p>แอปไม่เก็บรวบรวมหรือจัดเก็บที่อยู่ IP ของท่าน อย่างไรก็ตาม เมื่อแอปส่งคำขอผ่านเครือข่ายไปยัง Solana RPC endpoint <strong>ที่อยู่ IP ของท่านจะถูกส่งไปยังบริการเหล่านั้น</strong> ตามมาตรฐานของโปรโตคอลอินเทอร์เน็ต MidMightBit Games ไม่มีสิทธิเข้าถึงบันทึกหรือข้อมูลใด ๆ ที่ผู้ให้บริการ RPC ซึ่งเป็นบุคคลภายนอกเก็บรวบรวมไว้</p>
 
         <h2>8. การจัดเก็บข้อมูลและความปลอดภัย</h2>
-        <p>ข้อมูลทั้งหมดถูกจัดเก็บไว้ในเครื่องของท่าน ไม่มีข้อมูลใดถูกส่งไปยังเซิร์ฟเวอร์ที่ MidMightBit Games เป็นเจ้าของหรือดำเนินการ มาตรการรักษาความปลอดภัยประกอบด้วย:</p>
+        <p>ข้อมูลการฝึกปฏิบัติและที่อยู่กระเป๋าเงินของท่านถูกจัดเก็บไว้ในเครื่องของท่าน ข้อมูลเดียวที่ถูกส่งไปยังเซิร์ฟเวอร์ที่เราดำเนินการคือข้อมูลวิเคราะห์การใช้งานแบบไม่ระบุตัวตนและแบบรวมตามที่อธิบายไว้ในข้อ 4A ซึ่งไม่มีข้อมูลส่วนบุคคลใด ๆ มาตรการรักษาความปลอดภัยประกอบด้วย:</p>
         <ul>
             <li>ที่อยู่กระเป๋าเงินสาธารณะเข้ารหัสด้วย Android EncryptedSharedPreferences (AES-256)</li>
             <li>กุญแจเข้ารหัสได้รับการป้องกันโดย Android Keystore</li>
             <li>บังคับใช้ HTTPS สำหรับการเชื่อมต่อเครือข่ายทั้งหมด</li>
-            <li>ไม่มีการจัดเก็บบนคลาวด์ ไม่มีฐานข้อมูลฝั่งเซิร์ฟเวอร์ ไม่มีการสำรองข้อมูลระยะไกล</li>
+            <li>ไม่มีการจัดเก็บข้อมูลส่วนบุคคลหรือข้อมูลการฝึกปฏิบัติของท่านบนคลาวด์ ไม่มีฐานข้อมูลส่วนบุคคลฝั่งเซิร์ฟเวอร์ ไม่มีการสำรองข้อมูลระยะไกล</li>
             <li><strong>allowBackup</strong> ถูกตั้งค่าเป็น <strong>false</strong> ในไฟล์ manifest ของแอป เพื่อป้องกันไม่ให้ข้อมูลกระเป๋าเงินถูกรวมอยู่ในการสำรองข้อมูลของอุปกรณ์</li>
         </ul>
 
@@ -4528,7 +4616,7 @@
 
         <h2>1. Genel Bakış</h2>
         <p>JapaMalaSol ("Uygulama"), Melbourne, VIC, Australia merkezli MidMightBit Games tarafından yayımlanmaktadır. Uygulama, Solana Seeker cihazı için bir mantra meditasyon aracıdır. Dijital bir Japa Mala (dua boncuğu sayacı), geleneksel Hindu mantralarından oluşan bir kütüphane, günlük hikmet sözleri ve bir ana ekran widget'ı sunar.</p>
-        <p>JapaMalaSol, gizlilik temel bir ilke olarak benimsenerek geliştirilmiştir. Kişisel veri toplamıyoruz, analiz veya izleme hizmetleri kullanmıyoruz, verileri bulutta saklamıyoruz ve reklam göstermiyoruz. Tüm veriler cihazınızda kalır.</p>
+        <p>JapaMalaSol, gizlilik temel bir ilke olarak benimsenerek geliştirilmiştir. Kişisel veri toplamıyoruz, sizin hakkınızda bir profil oluşturmuyoruz ve reklam göstermiyoruz. Aldığımız tek veri, hiçbir kişisel veri içermeyen anonim, toplu kullanım analizleridir (bkz. Bölüm 4A). Pratik verilerinizin tamamı cihazınızda kalır.</p>
 
         <h2>2. Veri İşlemenin Hukuki Dayanağı</h2>
         <p>AB Genel Veri Koruma Tüzüğü (GDPR) ve UK GDPR uyarınca, (bir cüzdan bağlamayı tercih etmeniz hâlinde) açık cüzdan adresinizin işlenmesinin hukuki dayanağı <strong>meşru menfaat</strong>tir (Madde 6(1)(f)) &mdash; özellikle de, cüzdanınızı bağlayarak gönüllü olarak dahil olduğunuz SGT doğrulamasının sağlanmasındaki meşru menfaat. Bu işleme faaliyeti asgari düzeydedir, kullanıcı tarafından beklenmektedir ve ölçülüdür.</p>
@@ -4566,7 +4654,7 @@
             <li>Kişisel bilgiler (ad, e-posta, adres)</li>
             <li>Konum verileri</li>
             <li>Cihaz tanımlayıcıları</li>
-            <li>Kullanım analizleri veya telemetri</li>
+            <li>Kişisel olarak tanımlanabilir kullanım analizleri veya telemetri (yalnızca anonim toplu sayımlar topluyoruz &mdash; bkz. Bölüm 4A)</li>
             <li>Çökme raporları</li>
             <li>Reklam tanımlayıcıları</li>
             <li>Tarama geçmişi</li>
@@ -4575,6 +4663,10 @@
             <li>Ödeme kartı bilgileri veya banka bilgileri</li>
             <li>Çerezler veya benzeri izleme teknolojileri</li>
         </ul>
+
+        <h2>4A. Anonim Kullanım Analizleri</h2>
+        <p>JapaMalaSol, kendi gizliliği koruyan analiz hizmetimize &mdash; işlettiğimiz, D1 veritabanına sahip bir Cloudflare Worker'a &mdash; anonim, toplu kullanım olayları gönderir. Her olay yalnızca olayın adını (örneğin, "uygulama açıldı" veya "108 boncukluk bir tur tamamlandı"), tarihi ve Cloudflare'ın bağlantıdan ağ kenarında türettiği yaklaşık bir ülke ve şehir bilgisini kaydeder.</p>
+        <p>IP adresiniz tarafımızca asla günlüğe kaydedilmez veya saklanmaz. Hiçbir kullanıcı veya cihaz tanımlayıcısı, hiçbir cüzdan adresi, hiçbir mantra veya meditasyon geçmişi ve pratiğinizin hiçbir içeriği asla iletilmez. Yalnızca toplu sayımlar &mdash; her olayın ülke başına, gün başına kaç kez gerçekleştiği &mdash; saklanır. Bu veriler anonim ve toplu olduğundan, GDPR Gerekçe 26 ve eşdeğer yasalar uyarınca kişisel veri değildir ve rıza gerekmez. Hiçbir üçüncü taraf analiz SDK'sı ve hiçbir reklam izleyicisi kullanmıyoruz.</p>
 
         <h2>5. Cüzdan Bağlantısı (İsteğe Bağlı)</h2>
         <p>JapaMalaSol, Solana Mobile Wallet Adapter (MWA) kullanılarak Sign In With Solana (SIWS) aracılığıyla isteğe bağlı cüzdan bağlantısını destekler. Cüzdan bağlantısı şunları mümkün kılar:</p>
@@ -4595,12 +4687,12 @@
         <p>Uygulama IP adresinizi toplamaz veya saklamaz. Ancak Uygulama, Solana RPC uç noktalarına ağ istekleri yaptığında, standart internet protokolünün bir parçası olarak <strong>IP adresiniz bu hizmetlere iletilir</strong>. MidMightBit Games'in, üçüncü taraf RPC sağlayıcıları tarafından toplanan hiçbir günlüğe veya veriye erişimi yoktur.</p>
 
         <h2>8. Veri Depolama ve Güvenlik</h2>
-        <p>Tüm veriler cihazınızda yerel olarak saklanır. MidMightBit Games'e ait olan veya onun tarafından işletilen hiçbir sunucuya veri iletilmez. Güvenlik önlemleri şunları içerir:</p>
+        <p>Pratik verileriniz ve cüzdan adresiniz cihazınızda yerel olarak saklanır. İşlettiğimiz bir sunucuya iletilen tek veri, Bölüm 4A'da açıklanan ve hiçbir kişisel veri içermeyen anonim, toplu kullanım analizleridir. Güvenlik önlemleri şunları içerir:</p>
         <ul>
             <li>Açık cüzdan adresi Android EncryptedSharedPreferences ile şifrelenir (AES-256)</li>
             <li>Şifreleme anahtarları Android Keystore tarafından güvence altına alınır</li>
             <li>Tüm ağ bağlantıları için HTTPS zorunlu kılınmıştır</li>
-            <li>Bulut depolama yok, sunucu tarafı veritabanı yok, uzak yedekleme yok</li>
+            <li>Kişisel verilerinizin veya pratik verilerinizin bulut depolaması yok, kişisel verilerin sunucu tarafı veritabanı yok, uzak yedekleme yok</li>
             <li>Cüzdan verilerinin cihaz yedeklemelerine dahil edilmesini önlemek için Uygulama bildiriminde (manifest) <strong>allowBackup</strong> değeri <strong>false</strong> olarak ayarlanmıştır</li>
         </ul>
 
@@ -4730,7 +4822,7 @@
 
         <h2>1. Загальний огляд</h2>
         <p>JapaMalaSol («Застосунок») опубліковано компанією MidMightBit Games, що базується в Melbourne, VIC, Australia. Застосунок є інструментом для медитації з мантрами для пристрою Solana Seeker. Він надає цифрову джапа-малу (лічильник молитовних намистин), бібліотеку традиційних індуїстських мантр, щоденні цитати мудрості та віджет на головний екран.</p>
-        <p>JapaMalaSol побудовано на принципі конфіденційності як основоположному. Ми не збираємо персональних даних, не використовуємо аналітичних сервісів чи сервісів відстеження, не зберігаємо дані в хмарі та не показуємо рекламу. Усі дані залишаються на вашому пристрої.</p>
+        <p>JapaMalaSol побудовано на принципі конфіденційності як основоположному. Ми не збираємо персональних даних, не формуємо ваш профіль і не показуємо рекламу. Єдині дані, які ми отримуємо, &mdash; це анонімна агрегована аналітика використання, що не містить персональних даних (див. Розділ 4A). Усі дані вашої практики залишаються на вашому пристрої.</p>
 
         <h2>2. Правова підстава для обробки даних</h2>
         <p>Згідно з General Data Protection Regulation (GDPR) ЄС та UK GDPR, правовою підставою для обробки публічної адреси вашого гаманця (якщо ви вирішите підключити гаманець) є <strong>законний інтерес</strong> (стаття 6(1)(f)) &mdash; а саме законний інтерес у наданні верифікації SGT, до якої ви добровільно приєднуєтеся, підключаючи свій гаманець. Така обробка є мінімальною, очікуваною користувачем і пропорційною.</p>
@@ -4768,7 +4860,7 @@
             <li>Персональну інформацію (ім'я, електронну пошту, адресу)</li>
             <li>Дані про місцезнаходження</li>
             <li>Ідентифікатори пристрою</li>
-            <li>Аналітику використання або телеметрію</li>
+            <li>Аналітику використання або телеметрію, що дозволяє ідентифікувати особу (ми збираємо лише анонімні агреговані лічильники &mdash; див. Розділ 4A)</li>
             <li>Звіти про збої</li>
             <li>Рекламні ідентифікатори</li>
             <li>Історію перегляду</li>
@@ -4777,6 +4869,10 @@
             <li>Дані платіжних карток або банківську інформацію</li>
             <li>Файли cookie чи подібні технології відстеження</li>
         </ul>
+
+        <h2>4A. Анонімна аналітика використання</h2>
+        <p>JapaMalaSol надсилає анонімні агреговані події використання до нашого власного сервісу аналітики, що зберігає конфіденційність, &mdash; Cloudflare Worker із базою даних D1, якою керуємо ми. Кожна подія фіксує лише назву події (наприклад, «застосунок відкрито» або «завершено круг зі 108 намистин»), дату та приблизну країну й місто, які Cloudflare визначає на межі своєї мережі на основі з'єднання.</p>
+        <p>Ваша IP-адреса ніколи не записується і не зберігається нами. Жоден ідентифікатор користувача чи пристрою, жодна адреса гаманця, жодна історія мантр чи медитацій і жоден вміст вашої практики ніколи не передаються. Зберігаються лише агреговані лічильники &mdash; скільки разів відбулася кожна подія, за кожною країною та за кожен день &mdash; без жодних інших даних. Оскільки ці дані є анонімними та агрегованими, вони не є персональними даними згідно з пунктом 26 преамбули GDPR та аналогічними законами, і згода не потрібна. Ми не використовуємо жодних сторонніх SDK аналітики та жодних рекламних трекерів.</p>
 
         <h2>5. Підключення гаманця (необов'язково)</h2>
         <p>JapaMalaSol підтримує необов'язкове підключення гаманця через Sign In With Solana (SIWS) з використанням Solana Mobile Wallet Adapter (MWA). Підключення гаманця забезпечує:</p>
@@ -4797,12 +4893,12 @@
         <p>Застосунок не збирає і не зберігає вашу IP-адресу. Проте, коли Застосунок надсилає мережеві запити до кінцевих точок Solana RPC, <strong>ваша IP-адреса передається цим сервісам</strong> як частина стандартного інтернет-протоколу. MidMightBit Games не має доступу до жодних журналів чи даних, що збираються сторонніми провайдерами RPC.</p>
 
         <h2>8. Зберігання даних і безпека</h2>
-        <p>Усі дані зберігаються локально на вашому пристрої. Жодні дані не передаються на будь-який сервер, що належить MidMightBit Games або керується нею. Заходи безпеки включають:</p>
+        <p>Дані вашої практики та адреса гаманця зберігаються локально на вашому пристрої. Єдині дані, що передаються на сервер, яким ми керуємо, &mdash; це анонімна агрегована аналітика використання, описана в Розділі 4A, яка не містить персональних даних. Заходи безпеки включають:</p>
         <ul>
             <li>Публічна адреса гаманця зашифрована за допомогою Android EncryptedSharedPreferences (AES-256)</li>
             <li>Ключі шифрування захищено Android Keystore</li>
             <li>HTTPS обов'язковий для всіх мережевих з'єднань</li>
-            <li>Жодного хмарного сховища, жодних серверних баз даних, жодних віддалених резервних копій</li>
+            <li>Жодного хмарного зберігання ваших персональних даних чи даних практики, жодної серверної бази персональних даних, жодних віддалених резервних копій</li>
             <li><strong>allowBackup</strong> має значення <strong>false</strong> у маніфесті Застосунку, щоб запобігти включенню даних гаманця до резервних копій пристрою</li>
         </ul>
 
@@ -4932,7 +5028,7 @@
 
         <h2>1. جائزہ</h2>
         <p>JapaMalaSol ("ایپ") MidMightBit Games کی شائع کردہ ہے، جو Melbourne, VIC, Australia میں واقع ہے۔ ایپ Solana Seeker ڈیوائس کے لیے ایک منتر مراقبہ آلہ ہے۔ یہ ایک ڈیجیٹل جپ مالا (تسبیح کے دانوں کا شمار کنندہ)، روایتی ہندو منتروں کی لائبریری، روزانہ کے حکمت بھرے اقتباسات، اور ایک ہوم اسکرین ویجٹ فراہم کرتی ہے۔</p>
-        <p>JapaMalaSol کو پرائیویسی کو ایک بنیادی اصول کے طور پر رکھتے ہوئے بنایا گیا ہے۔ ہم ذاتی ڈیٹا جمع نہیں کرتے، ہم اینالیٹکس یا ٹریکنگ سروسز استعمال نہیں کرتے، ہم ڈیٹا کو کلاؤڈ میں محفوظ نہیں کرتے، اور ہم اشتہارات پیش نہیں کرتے۔ تمام ڈیٹا آپ کے ڈیوائس پر ہی رہتا ہے۔</p>
+        <p>JapaMalaSol کو پرائیویسی کو ایک بنیادی اصول کے طور پر رکھتے ہوئے بنایا گیا ہے۔ ہم ذاتی ڈیٹا جمع نہیں کرتے، ہم آپ کی کوئی پروفائل نہیں بناتے، اور ہم اشتہارات پیش نہیں کرتے۔ ہمیں صرف وہی ڈیٹا موصول ہوتا ہے جو گمنام، مجموعی استعمال کے اینالیٹکس پر مشتمل ہوتا ہے اور جس میں کوئی ذاتی ڈیٹا نہیں ہوتا (سیکشن 4A دیکھیں)۔ آپ کی مشق کا تمام ڈیٹا آپ کے ڈیوائس پر ہی رہتا ہے۔</p>
 
         <h2>2. ڈیٹا پروسیسنگ کی قانونی بنیاد</h2>
         <p>EU General Data Protection Regulation (GDPR) اور UK GDPR کے تحت، آپ کے والیٹ کے عوامی پتے کی پروسیسنگ (اگر آپ والیٹ منسلک کرنے کا انتخاب کرتے ہیں) کی قانونی بنیاد <strong>جائز مفاد</strong> (Article 6(1)(f)) ہے &mdash; خاص طور پر، SGT کی تصدیق فراہم کرنے کا جائز مفاد جس میں آپ اپنا والیٹ منسلک کر کے رضاکارانہ طور پر شامل ہوتے ہیں۔ یہ پروسیسنگ کم سے کم، صارف کے لیے متوقع، اور متناسب ہے۔</p>
@@ -4970,7 +5066,7 @@
             <li>ذاتی معلومات (نام، ای میل، پتہ)</li>
             <li>مقام کا ڈیٹا</li>
             <li>ڈیوائس شناخت کنندگان</li>
-            <li>استعمال کے اینالیٹکس یا ٹیلی میٹری</li>
+            <li>ذاتی طور پر قابلِ شناخت استعمال کے اینالیٹکس یا ٹیلی میٹری (ہم صرف گمنام مجموعی گنتیاں جمع کرتے ہیں &mdash; سیکشن 4A دیکھیں)</li>
             <li>کریش رپورٹس</li>
             <li>اشتہاری شناخت کنندگان</li>
             <li>براؤزنگ کا تاریخچہ</li>
@@ -4979,6 +5075,10 @@
             <li>ادائیگی کارڈ کی تفصیلات یا بینک کی معلومات</li>
             <li>کوکیز یا اسی طرح کی ٹریکنگ ٹیکنالوجیز</li>
         </ul>
+
+        <h2>4A. گمنام استعمال کے اینالیٹکس</h2>
+        <p>JapaMalaSol گمنام، مجموعی استعمال کے واقعات ہماری اپنی پرائیویسی کا تحفظ کرنے والی اینالیٹکس سروس کو بھیجتی ہے &mdash; جو ایک Cloudflare Worker ہے جس کے ساتھ ایک D1 ڈیٹابیس ہے جسے ہم خود چلاتے ہیں۔ ہر واقعہ صرف واقعے کا نام (مثال کے طور پر، "ایپ کھولی گئی" یا "108 دانوں کا ایک دور مکمل ہوا")، تاریخ، اور ایک تخمینی ملک اور شہر ریکارڈ کرتا ہے جسے Cloudflare اپنی نیٹ ورک ایج پر کنکشن سے اخذ کرتی ہے۔</p>
+        <p>ہم آپ کا IP پتہ کبھی لاگ یا محفوظ نہیں کرتے۔ کوئی صارف یا ڈیوائس شناخت کنندہ، کوئی والیٹ پتہ، کوئی منتر یا مراقبہ کا تاریخچہ، اور آپ کی مشق کا کوئی مواد کبھی منتقل نہیں کیا جاتا۔ صرف مجموعی گنتیاں &mdash; ہر واقعہ کتنی بار پیش آیا، فی ملک، فی دن &mdash; برقرار رکھی جاتی ہیں۔ چونکہ یہ ڈیٹا گمنام اور مجموعی ہے، اس لیے یہ GDPR Recital 26 اور مساوی قوانین کے تحت ذاتی ڈیٹا نہیں ہے، اور کسی رضامندی کی ضرورت نہیں۔ ہم کوئی فریق ثالث اینالیٹکس SDKs اور کوئی اشتہاری ٹریکرز استعمال نہیں کرتے۔</p>
 
         <h2>5. والیٹ کنکشن (اختیاری)</h2>
         <p>JapaMalaSol، Solana Mobile Wallet Adapter (MWA) کا استعمال کرتے ہوئے Sign In With Solana (SIWS) کے ذریعے اختیاری والیٹ کنکشن کی حمایت کرتی ہے۔ والیٹ کنکشن یہ ممکن بناتا ہے:</p>
@@ -4999,12 +5099,12 @@
         <p>ایپ آپ کا IP پتہ جمع یا محفوظ نہیں کرتی۔ تاہم، جب ایپ Solana RPC اینڈ پوائنٹس کو نیٹ ورک درخواستیں کرتی ہے، تو <strong>آپ کا IP پتہ ان خدمات کو منتقل کیا جاتا ہے</strong> جو معیاری انٹرنیٹ پروٹوکول کا حصہ ہے۔ MidMightBit Games کو فریق ثالث RPC فراہم کنندگان کی جانب سے جمع کیے گئے کسی بھی لاگ یا ڈیٹا تک کوئی رسائی نہیں ہے۔</p>
 
         <h2>8. ڈیٹا کا ذخیرہ اور سیکیورٹی</h2>
-        <p>تمام ڈیٹا آپ کے ڈیوائس پر مقامی طور پر محفوظ کیا جاتا ہے۔ MidMightBit Games کی ملکیت یا زیرِ انتظام کسی سرور کو کوئی ڈیٹا منتقل نہیں کیا جاتا۔ سیکیورٹی اقدامات میں شامل ہیں:</p>
+        <p>آپ کی مشق کا ڈیٹا اور والیٹ کا پتہ آپ کے ڈیوائس پر مقامی طور پر محفوظ کیے جاتے ہیں۔ صرف وہی ڈیٹا کسی ایسے سرور کو منتقل کیا جاتا ہے جسے ہم چلاتے ہیں، جو سیکشن 4A میں بیان کردہ گمنام، مجموعی استعمال کے اینالیٹکس ہیں، جن میں کوئی ذاتی ڈیٹا نہیں ہوتا۔ سیکیورٹی اقدامات میں شامل ہیں:</p>
         <ul>
             <li>والیٹ کا عوامی پتہ Android EncryptedSharedPreferences (AES-256) کے ساتھ خفیہ کیا گیا</li>
             <li>خفیہ کاری کی کیز Android Keystore کے ذریعے محفوظ</li>
             <li>تمام نیٹ ورک کنکشنز کے لیے HTTPS نافذ</li>
-            <li>کوئی کلاؤڈ اسٹوریج نہیں، کوئی سرور سائیڈ ڈیٹابیس نہیں، کوئی ریموٹ بیک اپ نہیں</li>
+            <li>آپ کے ذاتی یا مشق کے ڈیٹا کی کوئی کلاؤڈ اسٹوریج نہیں، ذاتی ڈیٹا کا کوئی سرور سائیڈ ڈیٹابیس نہیں، کوئی ریموٹ بیک اپ نہیں</li>
             <li>ایپ کے مینی فیسٹ میں <strong>allowBackup</strong> کو <strong>false</strong> پر مقرر کیا گیا ہے تاکہ والیٹ ڈیٹا کو ڈیوائس بیک اپ میں شامل ہونے سے روکا جا سکے</li>
         </ul>
 
@@ -5134,7 +5234,7 @@
 
         <h2>1. Tổng quan</h2>
         <p>JapaMalaSol ("Ứng dụng") được phát hành bởi MidMightBit Games, có trụ sở tại Melbourne, VIC, Australia. Ứng dụng là một công cụ thiền mantra dành cho thiết bị Solana Seeker. Ứng dụng cung cấp một chuỗi Japa Mala kỹ thuật số (bộ đếm hạt cầu nguyện), một thư viện các mantra truyền thống của Ấn Độ giáo, các trích dẫn minh triết hằng ngày, và một widget trên màn hình chính.</p>
-        <p>JapaMalaSol được xây dựng với quyền riêng tư là nguyên tắc cốt lõi. Chúng tôi không thu thập dữ liệu cá nhân, không sử dụng dịch vụ phân tích hay theo dõi, không lưu trữ dữ liệu trên đám mây, và không hiển thị quảng cáo. Toàn bộ dữ liệu vẫn nằm trên thiết bị của bạn.</p>
+        <p>JapaMalaSol được xây dựng với quyền riêng tư là nguyên tắc cốt lõi. Chúng tôi không thu thập dữ liệu cá nhân, không xây dựng hồ sơ về bạn, và không hiển thị quảng cáo. Dữ liệu duy nhất mà chúng tôi nhận được là dữ liệu phân tích sử dụng ẩn danh, tổng hợp không chứa dữ liệu cá nhân nào (xem Mục 4A). Toàn bộ dữ liệu luyện tập của bạn vẫn nằm trên thiết bị của bạn.</p>
 
         <h2>2. Cơ sở Pháp lý cho việc Xử lý Dữ liệu</h2>
         <p>Theo Quy định Bảo vệ Dữ liệu Chung của EU (GDPR) và UK GDPR, cơ sở pháp lý để xử lý địa chỉ ví công khai của bạn (nếu bạn chọn kết nối ví) là <strong>lợi ích hợp pháp</strong> (Điều 6(1)(f)) &mdash; cụ thể là lợi ích hợp pháp trong việc cung cấp dịch vụ xác minh SGT mà bạn tự nguyện chọn tham gia bằng cách kết nối ví của mình. Việc xử lý này là tối thiểu, nằm trong dự liệu của người dùng và tương xứng.</p>
@@ -5172,7 +5272,7 @@
             <li>Thông tin cá nhân (tên, email, địa chỉ)</li>
             <li>Dữ liệu vị trí</li>
             <li>Định danh thiết bị</li>
-            <li>Phân tích sử dụng hoặc dữ liệu đo từ xa</li>
+            <li>Phân tích sử dụng hoặc dữ liệu đo từ xa có thể nhận dạng cá nhân (chúng tôi chỉ thu thập số liệu tổng hợp ẩn danh &mdash; xem Mục 4A)</li>
             <li>Báo cáo sự cố</li>
             <li>Định danh quảng cáo</li>
             <li>Lịch sử duyệt web</li>
@@ -5181,6 +5281,10 @@
             <li>Thông tin thẻ thanh toán hoặc thông tin ngân hàng</li>
             <li>Cookie hoặc các công nghệ theo dõi tương tự</li>
         </ul>
+
+        <h2>4A. Phân tích Sử dụng Ẩn danh</h2>
+        <p>JapaMalaSol gửi các sự kiện sử dụng ẩn danh, tổng hợp tới dịch vụ phân tích bảo vệ quyền riêng tư của riêng chúng tôi &mdash; một Cloudflare Worker cùng cơ sở dữ liệu D1 do chúng tôi vận hành. Mỗi sự kiện chỉ ghi lại tên sự kiện (ví dụ: "đã mở ứng dụng" hoặc "đã hoàn thành một vòng 108 hạt"), ngày, cùng quốc gia và thành phố ước lượng mà Cloudflare suy ra từ kết nối tại biên mạng của họ.</p>
+        <p>Địa chỉ IP của bạn không bao giờ được chúng tôi ghi nhật ký hay lưu trữ. Không có định danh người dùng hay thiết bị, không có địa chỉ ví, không có lịch sử mantra hay thiền, và không có nội dung nào về việc luyện tập của bạn được truyền đi. Chỉ các số liệu tổng hợp &mdash; mỗi sự kiện xảy ra bao nhiêu lần, theo từng quốc gia, theo từng ngày &mdash; được lưu giữ. Vì dữ liệu này là ẩn danh và tổng hợp, nó không phải là dữ liệu cá nhân theo Lời nói đầu (Recital) 26 của GDPR và các luật tương đương, và không cần sự đồng ý. Chúng tôi không sử dụng SDK phân tích của bên thứ ba và không có trình theo dõi quảng cáo.</p>
 
         <h2>5. Kết nối Ví (Tùy chọn)</h2>
         <p>JapaMalaSol hỗ trợ kết nối ví tùy chọn thông qua Sign In With Solana (SIWS) bằng Solana Mobile Wallet Adapter (MWA). Kết nối ví cho phép:</p>
@@ -5201,12 +5305,12 @@
         <p>Ứng dụng không thu thập hoặc lưu trữ địa chỉ IP của bạn. Tuy nhiên, khi Ứng dụng thực hiện các yêu cầu mạng tới các điểm cuối RPC của Solana, <strong>địa chỉ IP của bạn được truyền tới các dịch vụ đó</strong> như một phần của giao thức internet tiêu chuẩn. MidMightBit Games không có quyền truy cập vào bất kỳ nhật ký hay dữ liệu nào do các nhà cung cấp RPC bên thứ ba thu thập.</p>
 
         <h2>8. Lưu trữ Dữ liệu và Bảo mật</h2>
-        <p>Toàn bộ dữ liệu được lưu trữ cục bộ trên thiết bị của bạn. Không có dữ liệu nào được truyền tới bất kỳ máy chủ nào do MidMightBit Games sở hữu hoặc vận hành. Các biện pháp bảo mật bao gồm:</p>
+        <p>Dữ liệu luyện tập và địa chỉ ví của bạn được lưu trữ cục bộ trên thiết bị của bạn. Dữ liệu duy nhất được truyền tới máy chủ do chúng tôi vận hành là dữ liệu phân tích sử dụng ẩn danh, tổng hợp được mô tả tại Mục 4A, vốn không chứa dữ liệu cá nhân nào. Các biện pháp bảo mật bao gồm:</p>
         <ul>
             <li>Địa chỉ ví công khai được mã hóa bằng Android EncryptedSharedPreferences (AES-256)</li>
             <li>Khóa mã hóa được bảo vệ bởi Android Keystore</li>
             <li>HTTPS được bắt buộc cho mọi kết nối mạng</li>
-            <li>Không lưu trữ đám mây, không cơ sở dữ liệu phía máy chủ, không sao lưu từ xa</li>
+            <li>Không lưu trữ đám mây đối với dữ liệu cá nhân hoặc dữ liệu luyện tập của bạn, không cơ sở dữ liệu cá nhân phía máy chủ, không sao lưu từ xa</li>
             <li><strong>allowBackup</strong> được đặt thành <strong>false</strong> trong tệp manifest của Ứng dụng để ngăn dữ liệu ví bị đưa vào các bản sao lưu thiết bị</li>
         </ul>
 
@@ -5336,7 +5440,7 @@
 
         <h2>1. 概述</h2>
         <p>JapaMalaSol（“本应用”）由总部位于 Melbourne, VIC, Australia 的 MidMightBit Games 发行。本应用是一款面向 Solana Seeker 设备的曼特拉（mantra）冥想工具，提供数字 Japa Mala（念珠计数器）、传统印度教曼特拉库、每日智慧箴言以及主屏幕小组件。</p>
-        <p>JapaMalaSol 以隐私为核心原则构建。我们不收集个人数据，不使用分析或跟踪服务，不在云端存储数据，也不投放广告。所有数据均保留在您的设备上。</p>
+        <p>JapaMalaSol 以隐私为核心原则构建。我们不收集个人数据，不为您建立用户画像，也不投放广告。我们唯一接收的数据是不含任何个人数据的匿名汇总使用分析（参见第 4A 节）。您的所有修行数据均保留在您的设备上。</p>
 
         <h2>2. 数据处理的法律依据</h2>
         <p>根据欧盟《通用数据保护条例》（GDPR）和英国 GDPR，处理您的钱包公开地址（如果您选择连接钱包）的法律依据是<strong>正当利益</strong>（第 6(1)(f) 条）&mdash; 具体而言，即提供您通过连接钱包自愿选择加入的 SGT 验证这一正当利益。该处理是最小化的、用户可预期的且合乎比例的。</p>
@@ -5374,7 +5478,7 @@
             <li>个人信息（姓名、电子邮箱、地址）</li>
             <li>位置数据</li>
             <li>设备标识符</li>
-            <li>使用分析或遥测数据</li>
+            <li>可识别个人身份的使用分析或遥测数据（我们仅收集匿名汇总计数 &mdash; 参见第 4A 节）</li>
             <li>崩溃报告</li>
             <li>广告标识符</li>
             <li>浏览历史</li>
@@ -5383,6 +5487,10 @@
             <li>支付卡详情或银行信息</li>
             <li>Cookie 或类似的跟踪技术</li>
         </ul>
+
+        <h2>4A. 匿名使用分析</h2>
+        <p>JapaMalaSol 会将匿名的汇总使用事件发送至我们自有的、注重隐私保护的分析服务 &mdash; 一个由我们运营的、配有 D1 数据库的 Cloudflare Worker。每个事件仅记录事件名称（例如“打开应用”或“完成一轮 108 颗念珠”）、日期，以及 Cloudflare 在其网络边缘根据连接推导出的大致国家和城市。</p>
+        <p>我们绝不会记录或存储您的 IP 地址。绝不会传输任何用户或设备标识符、钱包地址、曼特拉或冥想历史，以及您修行的任何内容。我们仅保留汇总计数 &mdash; 即每个事件按国家、按天发生的次数。由于这些数据是匿名且汇总的，依据 GDPR 前言第 26 条及同等法律，其不属于个人数据，且无需征得同意。我们不使用任何第三方分析 SDK，也不使用任何广告跟踪器。</p>
 
         <h2>5. 钱包连接（可选）</h2>
         <p>JapaMalaSol 支持通过 Sign In With Solana (SIWS)、使用 Solana Mobile Wallet Adapter (MWA) 进行可选的钱包连接。钱包连接可实现：</p>
@@ -5403,12 +5511,12 @@
         <p>本应用不收集或存储您的 IP 地址。但是，当本应用向 Solana RPC 端点发起网络请求时，作为标准互联网协议的一部分，<strong>您的 IP 地址会被传输至这些服务</strong>。MidMightBit Games 无权访问第三方 RPC 提供商所收集的任何日志或数据。</p>
 
         <h2>8. 数据存储与安全</h2>
-        <p>所有数据均存储在您设备的本地。不会向 MidMightBit Games 拥有或运营的任何服务器传输任何数据。安全措施包括：</p>
+        <p>您的修行数据和钱包地址均存储在您设备的本地。传输至我们所运营服务器的唯一数据，是第 4A 节所述的匿名汇总使用分析，其中不含任何个人数据。安全措施包括：</p>
         <ul>
             <li>钱包公开地址使用 Android EncryptedSharedPreferences（AES-256）加密</li>
             <li>加密密钥由 Android Keystore 保护</li>
             <li>对所有网络连接强制使用 HTTPS</li>
-            <li>无云端存储、无服务器端数据库、无远程备份</li>
+            <li>不对您的个人或修行数据进行云端存储、无个人数据的服务器端数据库、无远程备份</li>
             <li>应用清单中的 <strong>allowBackup</strong> 设置为 <strong>false</strong>，以防止钱包数据被纳入设备备份</li>
         </ul>
 
@@ -5538,7 +5646,7 @@
 
         <h2>1. 概述</h2>
         <p>JapaMalaSol（下稱「本應用程式」）由設於 Melbourne, VIC, Australia 的 MidMightBit Games 發行。本應用程式是一款供 Solana Seeker 裝置使用的真言（mantra）冥想工具，提供數位 Japa Mala（念珠計數器）、傳統印度教真言庫、每日智慧語錄，以及主畫面小工具。</p>
-        <p>JapaMalaSol 以隱私為核心原則所打造。我們不蒐集個人資料、不使用分析或追蹤服務、不將資料儲存於雲端，也不投放廣告。所有資料皆保留在您的裝置上。</p>
+        <p>JapaMalaSol 以隱私為核心原則所打造。我們不蒐集個人資料、不對您進行剖析，也不投放廣告。我們唯一接收的資料，是不含任何個人資料的匿名彙總使用分析（請參閱第 4A 節）。您的所有修行資料皆保留在您的裝置上。</p>
 
         <h2>2. 資料處理之法律依據</h2>
         <p>依歐盟一般資料保護規則（GDPR）及 UK GDPR，處理您錢包公開位址（若您選擇連接錢包）之法律依據為<strong>正當利益</strong>（第 6(1)(f) 條）&mdash; 具體而言，即在您自願透過連接錢包選擇加入之情形下，提供 SGT 驗證之正當利益。此項處理具最小化、為使用者所預期且合乎比例。</p>
@@ -5576,7 +5684,7 @@
             <li>個人資訊（姓名、電子郵件、地址）</li>
             <li>位置資料</li>
             <li>裝置識別碼</li>
-            <li>使用行為分析或遙測資料</li>
+            <li>可識別個人身分的使用行為分析或遙測資料（我們僅蒐集匿名彙總計數 &mdash; 請參閱第 4A 節）</li>
             <li>當機報告</li>
             <li>廣告識別碼</li>
             <li>瀏覽紀錄</li>
@@ -5585,6 +5693,10 @@
             <li>支付卡資料或銀行資訊</li>
             <li>Cookie 或類似追蹤技術</li>
         </ul>
+
+        <h2>4A. 匿名使用分析</h2>
+        <p>JapaMalaSol 會將匿名的彙總使用事件傳送至我們自有、著重隱私保護的分析服務 &mdash; 一個由我們營運、配有 D1 資料庫的 Cloudflare Worker。每個事件僅記錄事件名稱（例如「開啟應用程式」或「完成一輪 108 顆念珠」）、日期，以及 Cloudflare 於其網路邊緣根據連線推導出的大致國家與城市。</p>
+        <p>我們絕不會記錄或儲存您的 IP 位址。絕不會傳輸任何使用者或裝置識別碼、錢包位址、真言或冥想紀錄，以及您修行的任何內容。我們僅保留彙總計數 &mdash; 即每個事件依國家、依日發生的次數。由於此等資料為匿名且經彙總，依 GDPR 前言第 26 點及同等法律，其不屬於個人資料，且無需取得同意。我們不使用任何第三方分析 SDK，也不使用任何廣告追蹤器。</p>
 
         <h2>5. 錢包連線（選用）</h2>
         <p>JapaMalaSol 支援選用之錢包連線，透過 Sign In With Solana（SIWS）並使用 Solana Mobile Wallet Adapter（MWA）進行。錢包連線可啟用：</p>
@@ -5605,12 +5717,12 @@
         <p>本應用程式不會蒐集或儲存您的 IP 位址。惟當本應用程式向 Solana RPC 端點發出網路請求時，依標準網際網路協定，<strong>您的 IP 位址會傳送至該等服務</strong>。MidMightBit Games 無法存取第三方 RPC 提供者所蒐集之任何日誌或資料。</p>
 
         <h2>8. 資料儲存與安全性</h2>
-        <p>所有資料皆儲存於您裝置本機。不會有任何資料傳輸至 MidMightBit Games 所擁有或營運之伺服器。安全措施包括：</p>
+        <p>您的修行資料與錢包位址皆儲存於您裝置本機。傳輸至我們所營運伺服器的唯一資料，為第 4A 節所述之匿名彙總使用分析，其中不含任何個人資料。安全措施包括：</p>
         <ul>
             <li>錢包公開位址以 Android EncryptedSharedPreferences（AES-256）加密</li>
             <li>加密金鑰由 Android Keystore 保護</li>
             <li>所有網路連線強制使用 HTTPS</li>
-            <li>無雲端儲存、無伺服器端資料庫、無遠端備份</li>
+            <li>不對您的個人或修行資料進行雲端儲存、無個人資料之伺服器端資料庫、無遠端備份</li>
             <li>本應用程式資訊清單中之 <strong>allowBackup</strong> 已設定為 <strong>false</strong>，以防止錢包資料被納入裝置備份</li>
         </ul>
 
