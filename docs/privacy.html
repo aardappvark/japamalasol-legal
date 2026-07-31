@@ -161,7 +161,7 @@
             <li>Encryption keys secured by the Android Keystore</li>
             <li>HTTPS enforced for all network connections</li>
             <li>No cloud storage of your personal or practice data, no server-side database of personal data, no remote backups</li>
-            <li><strong>allowBackup</strong> is set to <strong>false</strong> in the App manifest to prevent wallet data from being included in device backups</li>
+            <li>Device backup (Android Auto Backup) is enabled, but the wallet data is <strong>explicitly excluded</strong> by the App's backup rules &mdash; your wallet address is never included in any backup. Only non-sensitive data (ordinary preferences and your one-time Pro unlock flag) may be backed up, so a paid unlock can survive a reinstall</li>
         </ul>
 
         <h2>9. No Accounts Created</h2>
@@ -367,7 +367,7 @@
             <li>تأمين مفاتيح التشفير بواسطة Android Keystore</li>
             <li>فرض HTTPS على جميع اتصالات الشبكة</li>
             <li>لا تخزين سحابي لبياناتك الشخصية أو بيانات ممارستك، ولا قاعدة بيانات على جانب الخادم للبيانات الشخصية، ولا نسخ احتياطية عن بُعد</li>
-            <li>تم ضبط <strong>allowBackup</strong> على <strong>false</strong> في بيان التطبيق لمنع إدراج بيانات المحفظة في النسخ الاحتياطية للجهاز</li>
+            <li>النسخ الاحتياطي للجهاز (Android Auto Backup) مُفعَّل، لكن بيانات المحفظة <strong>مستبعَدة صراحةً</strong> بموجب قواعد النسخ الاحتياطي للتطبيق &mdash; فلا يُدرَج عنوان محفظتك أبدًا في أي نسخة احتياطية. ولا يجوز نسخ سوى البيانات غير الحساسة احتياطيًا (التفضيلات العادية وعلامة فتح Pro لمرة واحدة)، بحيث يمكن أن يبقى الفتح المدفوع بعد إعادة التثبيت</li>
         </ul>
 
         <h2>9. لا يتم إنشاء حسابات</h2>
@@ -573,7 +573,7 @@
             <li>Android Keystore দ্বারা সুরক্ষিত এনক্রিপশন কী</li>
             <li>সমস্ত নেটওয়ার্ক সংযোগের জন্য HTTPS বাধ্যতামূলক</li>
             <li>আপনার ব্যক্তিগত বা অনুশীলনের ডেটার কোনো ক্লাউড স্টোরেজ নেই, ব্যক্তিগত তথ্যের কোনো সার্ভার-সাইড ডেটাবেস নেই, কোনো দূরবর্তী ব্যাকআপ নেই</li>
-            <li>ডিভাইস ব্যাকআপে ওয়ালেট ডেটা অন্তর্ভুক্ত হওয়া রোধ করতে অ্যাপ ম্যানিফেস্টে <strong>allowBackup</strong> <strong>false</strong>-এ সেট করা আছে</li>
+            <li>ডিভাইস ব্যাকআপ (Android Auto Backup) সক্ষম, তবে ওয়ালেট ডেটা অ্যাপের ব্যাকআপ নিয়ম দ্বারা <strong>স্পষ্টভাবে বাদ দেওয়া</strong> হয় &mdash; আপনার ওয়ালেট ঠিকানা কোনো ব্যাকআপে কখনো অন্তর্ভুক্ত হয় না। কেবল অ-সংবেদনশীল ডেটা (সাধারণ পছন্দসমূহ এবং আপনার একবারের Pro আনলক ফ্ল্যাগ) ব্যাকআপ হতে পারে, যাতে পুনরায় ইনস্টলের পরেও অর্থ প্রদত্ত আনলক টিকে থাকে</li>
         </ul>
 
         <h2>9. কোনো অ্যাকাউন্ট তৈরি হয় না</h2>
@@ -779,7 +779,7 @@
             <li>Šifrovací klíče zabezpečené úložištěm Android Keystore</li>
             <li>Vynucené HTTPS pro všechna síťová připojení</li>
             <li>Žádné cloudové úložiště vašich osobních dat ani dat o praxi, žádná serverová databáze osobních údajů, žádné vzdálené zálohy</li>
-            <li><strong>allowBackup</strong> je v manifestu aplikace nastaveno na <strong>false</strong>, aby se zabránilo zahrnutí dat peněženky do záloh zařízení</li>
+            <li>Zálohování zařízení (Android Auto Backup) je zapnuto, avšak data peněženky jsou pravidly zálohování aplikace <strong>výslovně vyloučena</strong> &mdash; adresa vaší peněženky není nikdy zahrnuta do žádné zálohy. Zálohována mohou být pouze necitlivá data (běžné předvolby a váš příznak jednorázového odemčení verze Pro), takže placené odemčení může přežít přeinstalaci</li>
         </ul>
 
         <h2>9. Nevytvářejí se žádné účty</h2>
@@ -985,7 +985,7 @@
             <li>Verschlüsselungsschlüssel durch den Android Keystore gesichert</li>
             <li>HTTPS für alle Netzwerkverbindungen erzwungen</li>
             <li>Kein Cloud-Speicher Ihrer personenbezogenen Daten oder Meditationsdaten, keine serverseitige Datenbank personenbezogener Daten, keine Remote-Backups</li>
-            <li><strong>allowBackup</strong> ist im App-Manifest auf <strong>false</strong> gesetzt, um zu verhindern, dass Wallet-Daten in Gerätesicherungen einbezogen werden</li>
+            <li>Die Gerätesicherung (Android Auto Backup) ist aktiviert, aber die Wallet-Daten werden durch die Sicherungsregeln der App <strong>ausdrücklich ausgeschlossen</strong> &mdash; Ihre Wallet-Adresse wird niemals in eine Sicherung einbezogen. Nur nicht sensible Daten (gewöhnliche Einstellungen und Ihr einmaliger Pro-Freischaltungsstatus) können gesichert werden, sodass eine bezahlte Freischaltung eine Neuinstallation überdauern kann</li>
         </ul>
 
         <h2>9. Keine Kontoerstellung</h2>
@@ -1191,7 +1191,7 @@
             <li>Τα κλειδιά κρυπτογράφησης προστατεύονται από το Android Keystore</li>
             <li>Επιβάλλεται HTTPS για όλες τις συνδέσεις δικτύου</li>
             <li>Καμία αποθήκευση των προσωπικών δεδομένων ή των δεδομένων πρακτικής σας στο cloud, καμία βάση προσωπικών δεδομένων σε διακομιστή, κανένα απομακρυσμένο αντίγραφο ασφαλείας</li>
-            <li>Η παράμετρος <strong>allowBackup</strong> έχει οριστεί σε <strong>false</strong> στο manifest της Εφαρμογής, ώστε να αποτρέπεται η συμπερίληψη των δεδομένων πορτοφολιού στα αντίγραφα ασφαλείας της συσκευής</li>
+            <li>Το αντίγραφο ασφαλείας της συσκευής (Android Auto Backup) είναι ενεργοποιημένο, ωστόσο τα δεδομένα πορτοφολιού <strong>εξαιρούνται ρητά</strong> από τους κανόνες αντιγράφων ασφαλείας της Εφαρμογής &mdash; η διεύθυνση του πορτοφολιού σας δεν περιλαμβάνεται ποτέ σε κανένα αντίγραφο ασφαλείας. Μόνο μη ευαίσθητα δεδομένα (συνήθεις προτιμήσεις και η ένδειξη εφάπαξ ξεκλειδώματος Pro σας) ενδέχεται να συμπεριληφθούν σε αντίγραφο ασφαλείας, ώστε ένα πληρωμένο ξεκλείδωμα να μπορεί να επιβιώσει μιας επανεγκατάστασης</li>
         </ul>
 
         <h2>9. Δεν Δημιουργούνται Λογαριασμοί</h2>
@@ -1397,7 +1397,7 @@
             <li>Claves de cifrado protegidas por el Android Keystore</li>
             <li>HTTPS obligatorio para todas las conexiones de red</li>
             <li>Sin almacenamiento en la nube de sus datos personales o de práctica, sin base de datos en servidor de datos personales, sin copias de seguridad remotas</li>
-            <li><strong>allowBackup</strong> está establecido en <strong>false</strong> en el manifiesto de la Aplicación para evitar que los datos de la billetera se incluyan en las copias de seguridad del dispositivo</li>
+            <li>La copia de seguridad del dispositivo (Android Auto Backup) está habilitada, pero los datos de la billetera quedan <strong>expresamente excluidos</strong> por las reglas de copia de seguridad de la Aplicación &mdash; su dirección de billetera nunca se incluye en ninguna copia de seguridad. Solo pueden respaldarse datos no sensibles (las preferencias ordinarias y su indicador de desbloqueo único de Pro), de modo que un desbloqueo de pago puede sobrevivir a una reinstalación</li>
         </ul>
 
         <h2>9. No se Crean Cuentas</h2>
@@ -1603,7 +1603,7 @@
             <li>Ang mga encryption key ay sinisiguro ng Android Keystore</li>
             <li>Ipinatutupad ang HTTPS para sa lahat ng koneksyon sa network</li>
             <li>Walang cloud storage ng iyong personal o datos ng pagsasanay, walang server-side na database ng personal na datos, walang remote backup</li>
-            <li>Ang <strong>allowBackup</strong> ay nakatakda sa <strong>false</strong> sa manifest ng App upang mapigilan ang pagsasama ng datos ng wallet sa mga backup ng device</li>
+            <li>Ang backup ng device (Android Auto Backup) ay pinagana, ngunit ang datos ng wallet ay <strong>hayagang ibinubukod</strong> ng mga panuntunan sa backup ng App &mdash; ang iyong wallet address ay hindi kailanman isinasama sa anumang backup. Tanging hindi sensitibong datos lamang (mga karaniwang kagustuhan at ang iyong isang-beses na Pro unlock flag) ang maaaring i-backup, kaya ang isang bayad na pag-unlock ay maaaring manatili pagkatapos ng muling pag-install</li>
         </ul>
 
         <h2>9. Walang Nilikhang Account</h2>
@@ -1809,7 +1809,7 @@
             <li>Clés de chiffrement sécurisées par l'Android Keystore</li>
             <li>HTTPS imposé pour toutes les connexions réseau</li>
             <li>Aucun stockage cloud de vos données personnelles ou de pratique, aucune base de données côté serveur de données personnelles, aucune sauvegarde distante</li>
-            <li><strong>allowBackup</strong> est défini sur <strong>false</strong> dans le manifeste de l'Application afin d'empêcher l'inclusion des données de portefeuille dans les sauvegardes de l'appareil</li>
+            <li>La sauvegarde de l'appareil (Android Auto Backup) est activée, mais les données de portefeuille sont <strong>explicitement exclues</strong> par les règles de sauvegarde de l'Application &mdash; l'adresse de votre portefeuille n'est jamais incluse dans aucune sauvegarde. Seules des données non sensibles (les préférences ordinaires et votre indicateur de déblocage unique de Pro) peuvent être sauvegardées, de sorte qu'un déblocage payant peut survivre à une réinstallation</li>
         </ul>
 
         <h2>9. Aucun Compte Créé</h2>
@@ -2015,7 +2015,7 @@
             <li>एन्क्रिप्शन कुंजियाँ Android Keystore द्वारा सुरक्षित</li>
             <li>सभी नेटवर्क कनेक्शनों के लिए HTTPS लागू</li>
             <li>आपके व्यक्तिगत या अभ्यास डेटा का कोई क्लाउड स्टोरेज नहीं, व्यक्तिगत डेटा का कोई सर्वर-साइड डेटाबेस नहीं, कोई रिमोट बैकअप नहीं</li>
-            <li>वॉलेट डेटा को डिवाइस बैकअप में शामिल होने से रोकने के लिए ऐप मैनिफ़ेस्ट में <strong>allowBackup</strong> को <strong>false</strong> पर सेट किया गया है</li>
+            <li>डिवाइस बैकअप (Android Auto Backup) सक्षम है, किंतु वॉलेट डेटा को ऐप के बैकअप नियमों द्वारा <strong>स्पष्ट रूप से अपवर्जित</strong> किया गया है &mdash; आपका वॉलेट पता किसी भी बैकअप में कभी शामिल नहीं होता। केवल गैर-संवेदनशील डेटा (सामान्य प्राथमिकताएँ और आपका एकबारगी Pro अनलॉक फ़्लैग) ही बैकअप हो सकता है, ताकि पुनः इंस्टॉल के बाद भी सशुल्क अनलॉक बना रहे</li>
         </ul>
 
         <h2>9. कोई खाता नहीं बनाया जाता</h2>
@@ -2221,7 +2221,7 @@
             <li>A titkosítási kulcsokat az Android Keystore védi</li>
             <li>HTTPS kikényszerítve minden hálózati kapcsolatnál</li>
             <li>Nincs felhőalapú tárolása a személyes vagy gyakorlási adatainak, nincs szerveroldali személyesadat-adatbázis, nincsenek távoli biztonsági mentések</li>
-            <li>Az <strong>allowBackup</strong> beállítás értéke <strong>false</strong> az Alkalmazás manifest fájljában, hogy megakadályozza a tárcaadatok bekerülését a készülék biztonsági mentéseibe</li>
+            <li>A készülék biztonsági mentése (Android Auto Backup) engedélyezve van, de a tárcaadatokat az Alkalmazás biztonsági mentési szabályai <strong>kifejezetten kizárják</strong> &mdash; a tárcacíme soha nem kerül bele egyetlen biztonsági mentésbe sem. Csak a nem érzékeny adatok (szokásos beállítások és az egyszeri Pro-feloldási jelző) menthetők, így egy kifizetett feloldás túlélheti az újratelepítést</li>
         </ul>
 
         <h2>9. Nem jön létre felhasználói fiók</h2>
@@ -2427,7 +2427,7 @@
             <li>Kunci enkripsi diamankan oleh Android Keystore</li>
             <li>HTTPS diwajibkan untuk semua koneksi jaringan</li>
             <li>Tidak ada penyimpanan cloud atas data pribadi atau praktik Anda, tidak ada basis data sisi server berisi data pribadi, tidak ada cadangan jarak jauh</li>
-            <li><strong>allowBackup</strong> disetel ke <strong>false</strong> dalam manifes Aplikasi untuk mencegah data dompet disertakan dalam cadangan perangkat</li>
+            <li>Cadangan perangkat (Android Auto Backup) diaktifkan, tetapi data dompet <strong>secara eksplisit dikecualikan</strong> oleh aturan pencadangan Aplikasi &mdash; alamat dompet Anda tidak pernah disertakan dalam cadangan apa pun. Hanya data non-sensitif (preferensi biasa dan tanda (flag) pembukaan Pro satu kali Anda) yang dapat dicadangkan, sehingga pembukaan berbayar dapat bertahan setelah pemasangan ulang</li>
         </ul>
 
         <h2>9. Tidak Ada Akun yang Dibuat</h2>
@@ -2633,7 +2633,7 @@
             <li>Chiavi di cifratura protette dall'Android Keystore</li>
             <li>HTTPS imposto per tutte le connessioni di rete</li>
             <li>Nessuna archiviazione nel cloud dei dati personali o di pratica dell'utente, nessun database lato server di dati personali, nessun backup remoto</li>
-            <li><strong>allowBackup</strong> è impostato su <strong>false</strong> nel manifest dell'App, per impedire che i dati del wallet siano inclusi nei backup del dispositivo</li>
+            <li>Il backup del dispositivo (Android Auto Backup) è abilitato, ma i dati del wallet sono <strong>esplicitamente esclusi</strong> dalle regole di backup dell'App &mdash; l'indirizzo del wallet dell'utente non è mai incluso in alcun backup. Possono essere sottoposti a backup solo dati non sensibili (le normali preferenze e il flag di sblocco una tantum di Pro), così che uno sblocco a pagamento può sopravvivere a una reinstallazione</li>
         </ul>
 
         <h2>9. Nessun Account Creato</h2>
@@ -2839,7 +2839,7 @@
             <li>暗号鍵は Android Keystore により保護されます</li>
             <li>すべてのネットワーク接続について HTTPS を強制します</li>
             <li>お客様の個人データまたは実践データのクラウドストレージ、個人データのサーバーサイドデータベース、リモートバックアップはいずれも使用しません</li>
-            <li>ウォレットデータがデバイスのバックアップに含まれることを防ぐため、アプリのマニフェストにおいて <strong>allowBackup</strong> を <strong>false</strong> に設定しています</li>
+            <li>デバイスのバックアップ（Android Auto Backup）は有効ですが、ウォレットデータは本アプリのバックアップルールにより<strong>明示的に除外</strong>されます &mdash; お客様のウォレットアドレスがバックアップに含まれることは一切ありません。バックアップの対象となり得るのは、非機微データ（通常の設定およびお客様の一回限りの Pro アンロックフラグ）のみであり、これにより有料のアンロックは再インストール後も維持されます</li>
         </ul>
 
         <h2>9. アカウントの不作成</h2>
@@ -3045,7 +3045,7 @@
             <li>Android Keystore로 보호되는 암호화 키</li>
             <li>모든 네트워크 연결에 대한 HTTPS 강제</li>
             <li>귀하의 개인정보 또는 수행 데이터의 클라우드 저장소 없음, 개인정보의 서버 측 데이터베이스 없음, 원격 백업 없음</li>
-            <li>지갑 데이터가 기기 백업에 포함되지 않도록 앱 매니페스트에서 <strong>allowBackup</strong>이 <strong>false</strong>로 설정됨</li>
+            <li>기기 백업(Android Auto Backup)은 활성화되어 있으나, 지갑 데이터는 본 앱의 백업 규칙에 의하여 <strong>명시적으로 제외됩니다</strong> &mdash; 귀하의 지갑 주소는 어떠한 백업에도 절대 포함되지 않습니다. 오직 민감하지 않은 데이터(일반 설정 및 귀하의 일회성 Pro 잠금 해제 플래그)만 백업될 수 있으므로, 결제한 잠금 해제가 재설치 후에도 유지될 수 있습니다</li>
         </ul>
 
         <h2>9. 계정 생성 없음</h2>
@@ -3251,7 +3251,7 @@
             <li>Versleutelingssleutels beveiligd door de Android Keystore</li>
             <li>HTTPS afgedwongen voor alle netwerkverbindingen</li>
             <li>Geen cloudopslag van uw persoonsgegevens of meditatiegegevens, geen serverzijdige database met persoonsgegevens, geen back-ups op afstand</li>
-            <li><strong>allowBackup</strong> is in het App-manifest ingesteld op <strong>false</strong> om te voorkomen dat walletgegevens worden opgenomen in apparaatback-ups</li>
+            <li>Apparaatback-up (Android Auto Backup) is ingeschakeld, maar de walletgegevens worden <strong>uitdrukkelijk uitgesloten</strong> door de back-upregels van de App &mdash; uw walletadres wordt nooit in enige back-up opgenomen. Alleen niet-gevoelige gegevens (gewone voorkeuren en uw eenmalige Pro-ontgrendelingsvlag) kunnen worden geback-upt, zodat een betaalde ontgrendeling een herinstallatie kan overleven</li>
         </ul>
 
         <h2>9. Geen accounts aangemaakt</h2>
@@ -3457,7 +3457,7 @@
             <li>Klucze szyfrujące zabezpieczone przez Android Keystore</li>
             <li>HTTPS wymuszony dla wszystkich połączeń sieciowych</li>
             <li>Brak przechowywania w chmurze Twoich danych osobowych lub danych praktyki, brak bazy danych osobowych po stronie serwera, brak zdalnych kopii zapasowych</li>
-            <li><strong>allowBackup</strong> jest ustawione na <strong>false</strong> w manifeście Aplikacji, aby zapobiec włączeniu danych portfela do kopii zapasowych urządzenia</li>
+            <li>Kopia zapasowa urządzenia (Android Auto Backup) jest włączona, jednak dane portfela są <strong>wyraźnie wykluczone</strong> przez reguły kopii zapasowej Aplikacji &mdash; adres Twojego portfela nigdy nie jest uwzględniany w żadnej kopii zapasowej. Kopii zapasowej mogą podlegać wyłącznie dane niewrażliwe (zwykłe preferencje oraz Twoja flaga jednorazowego odblokowania Pro), dzięki czemu opłacone odblokowanie może przetrwać ponowną instalację</li>
         </ul>
 
         <h2>9. Brak tworzenia kont</h2>
@@ -3663,7 +3663,7 @@
             <li>Chaves de criptografia protegidas pelo Android Keystore</li>
             <li>HTTPS imposto para todas as conexões de rede</li>
             <li>Sem armazenamento em nuvem dos seus dados pessoais ou de prática, sem banco de dados de dados pessoais no servidor, sem backups remotos</li>
-            <li><strong>allowBackup</strong> está definido como <strong>false</strong> no manifesto do Aplicativo para impedir que os dados da carteira sejam incluídos em backups do dispositivo</li>
+            <li>O backup do dispositivo (Android Auto Backup) está ativado, mas os dados da carteira são <strong>explicitamente excluídos</strong> pelas regras de backup do Aplicativo &mdash; o endereço da sua carteira nunca é incluído em nenhum backup. Apenas dados não sensíveis (preferências comuns e o seu sinalizador de desbloqueio único do Pro) podem ser incluídos no backup, de modo que um desbloqueio pago pode sobreviver a uma reinstalação</li>
         </ul>
 
         <h2>9. Nenhuma Conta é Criada</h2>
@@ -3869,7 +3869,7 @@
             <li>Chei de criptare securizate de Android Keystore</li>
             <li>HTTPS impus pentru toate conexiunile de rețea</li>
             <li>Fără stocare în cloud a datelor dumneavoastră personale sau de practică, fără baze de date cu caracter personal pe server, fără copii de rezervă la distanță</li>
-            <li><strong>allowBackup</strong> este setat pe <strong>false</strong> în manifestul Aplicației, pentru a împiedica includerea datelor portofelului în copiile de rezervă ale dispozitivului</li>
+            <li>Copierea de rezervă a dispozitivului (Android Auto Backup) este activată, însă datele portofelului sunt <strong>excluse în mod explicit</strong> de regulile de backup ale Aplicației &mdash; adresa portofelului dumneavoastră nu este niciodată inclusă în vreo copie de rezervă. Doar datele nesensibile (preferințele obișnuite și indicatorul dumneavoastră de deblocare unică Pro) pot fi copiate de rezervă, astfel încât o deblocare plătită poate supraviețui unei reinstalări</li>
         </ul>
 
         <h2>9. Nu se creează conturi</h2>
@@ -4075,7 +4075,7 @@
             <li>Ключи шифрования защищены Android Keystore</li>
             <li>HTTPS принудительно применяется для всех сетевых соединений</li>
             <li>Отсутствие облачного хранения ваших персональных данных или данных практики, отсутствие серверной базы персональных данных, отсутствие удалённых резервных копий</li>
-            <li><strong>allowBackup</strong> установлен в <strong>false</strong> в манифесте Приложения, чтобы предотвратить включение данных кошелька в резервные копии устройства</li>
+            <li>Резервное копирование устройства (Android Auto Backup) включено, но данные кошелька <strong>явно исключены</strong> правилами резервного копирования Приложения &mdash; адрес вашего кошелька никогда не включается ни в какие резервные копии. В резервную копию могут попасть только неконфиденциальные данные (обычные настройки и флаг вашей однократной разблокировки Pro), благодаря чему оплаченная разблокировка сохраняется после переустановки</li>
         </ul>
 
         <h2>9. Учётные записи не создаются</h2>
@@ -4281,7 +4281,7 @@
             <li>Krypteringsnycklar skyddade av Android Keystore</li>
             <li>HTTPS krävs för alla nätverksanslutningar</li>
             <li>Ingen molnlagring av dina personuppgifter eller meditationsdata, ingen databas med personuppgifter på serversidan, inga fjärrsäkerhetskopior</li>
-            <li><strong>allowBackup</strong> är inställd på <strong>false</strong> i Appens manifest för att förhindra att plånboksdata inkluderas i säkerhetskopior av enheten</li>
+            <li>Säkerhetskopiering av enheten (Android Auto Backup) är aktiverad, men plånboksdata <strong>utesluts uttryckligen</strong> av Appens säkerhetskopieringsregler &mdash; din plånboksadress inkluderas aldrig i någon säkerhetskopia. Endast icke-känsliga data (vanliga inställningar och din engångsflagga för upplåsning av Pro) kan säkerhetskopieras, så att en betald upplåsning kan överleva en ominstallation</li>
         </ul>
 
         <h2>9. Inga konton skapas</h2>
@@ -4487,7 +4487,7 @@
             <li>กุญแจเข้ารหัสได้รับการป้องกันโดย Android Keystore</li>
             <li>บังคับใช้ HTTPS สำหรับการเชื่อมต่อเครือข่ายทั้งหมด</li>
             <li>ไม่มีการจัดเก็บข้อมูลส่วนบุคคลหรือข้อมูลการฝึกปฏิบัติของท่านบนคลาวด์ ไม่มีฐานข้อมูลส่วนบุคคลฝั่งเซิร์ฟเวอร์ ไม่มีการสำรองข้อมูลระยะไกล</li>
-            <li><strong>allowBackup</strong> ถูกตั้งค่าเป็น <strong>false</strong> ในไฟล์ manifest ของแอป เพื่อป้องกันไม่ให้ข้อมูลกระเป๋าเงินถูกรวมอยู่ในการสำรองข้อมูลของอุปกรณ์</li>
+            <li>การสำรองข้อมูลของอุปกรณ์ (Android Auto Backup) ถูกเปิดใช้งาน แต่ข้อมูลกระเป๋าเงินถูก<strong>แยกออกอย่างชัดแจ้ง</strong>โดยกฎการสำรองข้อมูลของแอป &mdash; ที่อยู่กระเป๋าเงินของท่านจะไม่ถูกรวมอยู่ในการสำรองข้อมูลใด ๆ เลย มีเพียงข้อมูลที่ไม่ละเอียดอ่อน (การตั้งค่าทั่วไปและแฟล็กการปลดล็อก Pro แบบครั้งเดียวของท่าน) เท่านั้นที่อาจถูกสำรองไว้ ดังนั้นการปลดล็อกที่ชำระเงินแล้วจึงสามารถคงอยู่ได้หลังการติดตั้งใหม่</li>
         </ul>
 
         <h2>9. ไม่มีการสร้างบัญชีผู้ใช้</h2>
@@ -4693,7 +4693,7 @@
             <li>Şifreleme anahtarları Android Keystore tarafından güvence altına alınır</li>
             <li>Tüm ağ bağlantıları için HTTPS zorunlu kılınmıştır</li>
             <li>Kişisel verilerinizin veya pratik verilerinizin bulut depolaması yok, kişisel verilerin sunucu tarafı veritabanı yok, uzak yedekleme yok</li>
-            <li>Cüzdan verilerinin cihaz yedeklemelerine dahil edilmesini önlemek için Uygulama bildiriminde (manifest) <strong>allowBackup</strong> değeri <strong>false</strong> olarak ayarlanmıştır</li>
+            <li>Cihaz yedeklemesi (Android Auto Backup) etkindir, ancak cüzdan verileri Uygulamanın yedekleme kurallarıyla <strong>açıkça hariç tutulur</strong> &mdash; cüzdan adresiniz hiçbir yedeklemeye asla dahil edilmez. Yalnızca hassas olmayan veriler (sıradan tercihler ve tek seferlik Pro kilit açma bayrağınız) yedeklenebilir; böylece ücretli bir kilit açımı, yeniden yüklemeden sonra da varlığını sürdürebilir</li>
         </ul>
 
         <h2>9. Hesap Oluşturulmaması</h2>
@@ -4899,7 +4899,7 @@
             <li>Ключі шифрування захищено Android Keystore</li>
             <li>HTTPS обов'язковий для всіх мережевих з'єднань</li>
             <li>Жодного хмарного зберігання ваших персональних даних чи даних практики, жодної серверної бази персональних даних, жодних віддалених резервних копій</li>
-            <li><strong>allowBackup</strong> має значення <strong>false</strong> у маніфесті Застосунку, щоб запобігти включенню даних гаманця до резервних копій пристрою</li>
+            <li>Резервне копіювання пристрою (Android Auto Backup) увімкнено, але дані гаманця <strong>явно виключено</strong> правилами резервного копіювання Застосунку &mdash; адреса вашого гаманця ніколи не включається до жодної резервної копії. До резервної копії можуть потрапити лише неконфіденційні дані (звичайні налаштування та прапорець вашого одноразового розблокування Pro), завдяки чому оплачене розблокування зберігається після перевстановлення</li>
         </ul>
 
         <h2>9. Облікові записи не створюються</h2>
@@ -5105,7 +5105,7 @@
             <li>خفیہ کاری کی کیز Android Keystore کے ذریعے محفوظ</li>
             <li>تمام نیٹ ورک کنکشنز کے لیے HTTPS نافذ</li>
             <li>آپ کے ذاتی یا مشق کے ڈیٹا کی کوئی کلاؤڈ اسٹوریج نہیں، ذاتی ڈیٹا کا کوئی سرور سائیڈ ڈیٹابیس نہیں، کوئی ریموٹ بیک اپ نہیں</li>
-            <li>ایپ کے مینی فیسٹ میں <strong>allowBackup</strong> کو <strong>false</strong> پر مقرر کیا گیا ہے تاکہ والیٹ ڈیٹا کو ڈیوائس بیک اپ میں شامل ہونے سے روکا جا سکے</li>
+            <li>ڈیوائس بیک اپ (Android Auto Backup) فعال ہے، لیکن والیٹ ڈیٹا کو ایپ کے بیک اپ قواعد کے ذریعے <strong>صراحتاً خارج</strong> کر دیا گیا ہے &mdash; آپ کا والیٹ پتہ کبھی کسی بیک اپ میں شامل نہیں ہوتا۔ صرف غیر حساس ڈیٹا (عام ترجیحات اور آپ کا ایک بار کا Pro اَن لاک فلیگ) بیک اپ کیا جا سکتا ہے، تاکہ ادا شدہ اَن لاک دوبارہ انسٹال کے بعد بھی برقرار رہ سکے</li>
         </ul>
 
         <h2>9. کوئی اکاؤنٹ نہیں بنایا جاتا</h2>
@@ -5311,7 +5311,7 @@
             <li>Khóa mã hóa được bảo vệ bởi Android Keystore</li>
             <li>HTTPS được bắt buộc cho mọi kết nối mạng</li>
             <li>Không lưu trữ đám mây đối với dữ liệu cá nhân hoặc dữ liệu luyện tập của bạn, không cơ sở dữ liệu cá nhân phía máy chủ, không sao lưu từ xa</li>
-            <li><strong>allowBackup</strong> được đặt thành <strong>false</strong> trong tệp manifest của Ứng dụng để ngăn dữ liệu ví bị đưa vào các bản sao lưu thiết bị</li>
+            <li>Sao lưu thiết bị (Android Auto Backup) được bật, nhưng dữ liệu ví được <strong>loại trừ một cách rõ ràng</strong> bởi các quy tắc sao lưu của Ứng dụng &mdash; địa chỉ ví của bạn không bao giờ được đưa vào bất kỳ bản sao lưu nào. Chỉ dữ liệu không nhạy cảm (các tùy chọn thông thường và cờ mở khóa Pro một lần của bạn) mới có thể được sao lưu, nhờ đó một lần mở khóa đã trả phí có thể tồn tại qua việc cài đặt lại</li>
         </ul>
 
         <h2>9. Không Tạo Tài khoản</h2>
@@ -5517,7 +5517,7 @@
             <li>加密密钥由 Android Keystore 保护</li>
             <li>对所有网络连接强制使用 HTTPS</li>
             <li>不对您的个人或修行数据进行云端存储、无个人数据的服务器端数据库、无远程备份</li>
-            <li>应用清单中的 <strong>allowBackup</strong> 设置为 <strong>false</strong>，以防止钱包数据被纳入设备备份</li>
+            <li>设备备份（Android Auto Backup）已启用，但钱包数据已由本应用的备份规则<strong>明确排除</strong> &mdash; 您的钱包地址绝不会包含在任何备份中。仅有非敏感数据（普通偏好设置以及您的一次性 Pro 解锁标记）可能被备份，因此付费解锁能够在重装后得以保留</li>
         </ul>
 
         <h2>9. 不创建账户</h2>
@@ -5723,7 +5723,7 @@
             <li>加密金鑰由 Android Keystore 保護</li>
             <li>所有網路連線強制使用 HTTPS</li>
             <li>不對您的個人或修行資料進行雲端儲存、無個人資料之伺服器端資料庫、無遠端備份</li>
-            <li>本應用程式資訊清單中之 <strong>allowBackup</strong> 已設定為 <strong>false</strong>，以防止錢包資料被納入裝置備份</li>
+            <li>裝置備份（Android Auto Backup）已啟用，惟錢包資料已由本應用程式之備份規則<strong>明確排除</strong> &mdash; 您的錢包位址絕不會包含於任何備份中。僅有非敏感資料（一般偏好設定以及您的一次性 Pro 解鎖標記）可能被備份，因此付費解鎖得於重新安裝後保留</li>
         </ul>
 
         <h2>9. 不建立帳戶</h2>
