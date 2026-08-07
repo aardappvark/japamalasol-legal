@@ -19,9 +19,52 @@
         .nav { border-bottom: 1px solid #222; padding-bottom: 16px; margin-bottom: 32px; }
         .nav a { margin-right: 20px; font-size: 14px; }
         .footer { border-top: 1px solid #222; padding-top: 24px; margin-top: 48px; color: #555; font-size: 13px; }
+    
+        .lang-nav { position: sticky; top: 0; z-index: 20; background: rgba(10,10,14,0.96); backdrop-filter: blur(8px);
+                    border-bottom: 1px solid #2a2a33; padding: 10px 16px; font-size: 13px; }
+        .lang-nav .inner { max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+        .lang-nav .label { font-weight: 600; color: #777; text-transform: uppercase; letter-spacing: .06em; font-size: 11px; }
+        .lang-nav a { color: #E8A317; text-decoration: none; white-space: nowrap; }
+        .lang-nav a:hover { text-decoration: underline; }
+        article { border-top: 1px solid #2a2a33; padding-top: 24px; margin-top: 32px; }
+        article:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+        article[dir="rtl"] { direction: rtl; text-align: right; }
     </style>
 </head>
 <body>
+    <nav class="lang-nav" aria-label="Language selection">
+        <div class="inner">
+            <span class="label">Language</span>
+            <a href="#en">English</a> &middot;
+            <a href="#ar" lang="ar">العربية</a> &middot;
+            <a href="#bn" lang="bn">বাংলা</a> &middot;
+            <a href="#cs" lang="cs">Čeština</a> &middot;
+            <a href="#de" lang="de">Deutsch</a> &middot;
+            <a href="#el" lang="el">Ελληνικά</a> &middot;
+            <a href="#es" lang="es">Español</a> &middot;
+            <a href="#fil" lang="fil">Filipino</a> &middot;
+            <a href="#fr" lang="fr">Français</a> &middot;
+            <a href="#hi" lang="hi">हिन्दी</a> &middot;
+            <a href="#hu" lang="hu">Magyar</a> &middot;
+            <a href="#id" lang="id">Bahasa Indonesia</a> &middot;
+            <a href="#it" lang="it">Italiano</a> &middot;
+            <a href="#ja" lang="ja">日本語</a> &middot;
+            <a href="#ko" lang="ko">한국어</a> &middot;
+            <a href="#nl" lang="nl">Nederlands</a> &middot;
+            <a href="#pl" lang="pl">Polski</a> &middot;
+            <a href="#pt-BR" lang="pt-BR">Português (BR)</a> &middot;
+            <a href="#ro" lang="ro">Română</a> &middot;
+            <a href="#ru" lang="ru">Русский</a> &middot;
+            <a href="#sv" lang="sv">Svenska</a> &middot;
+            <a href="#th" lang="th">ไทย</a> &middot;
+            <a href="#tr" lang="tr">Türkçe</a> &middot;
+            <a href="#uk" lang="uk">Українська</a> &middot;
+            <a href="#ur" lang="ur">اردو</a> &middot;
+            <a href="#vi" lang="vi">Tiếng Việt</a> &middot;
+            <a href="#zh-CN" lang="zh-CN">简体中文</a> &middot;
+            <a href="#zh-TW" lang="zh-TW">繁體中文</a>
+        </div>
+    </nav>
     <div class="container">
         <div class="nav">
             <a href="index.html">Home</a>
@@ -33,7 +76,8 @@
             <a href="license.html">License</a>
         </div>
 
-        <h1>Japa<span>Mala</span>Sol &mdash; Copyright Notice</h1>
+        <article id="en" lang="en">
+<h1>Japa<span>Mala</span>Sol &mdash; Copyright Notice</h1>
         <p class="date">Effective: March 2026</p>
 
         <h2>Copyright</h2>
@@ -84,6 +128,1465 @@
             <li>Your physical or electronic signature</li>
         </ul>
         <p>Send all copyright-related notices to: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="ar" lang="ar" dir="rtl">
+<h1>Japa<span>Mala</span>Sol &mdash; إشعار حقوق النشر</h1>
+        <p class="date">ساري اعتبارًا من: March 2026</p>
+
+        <h2>حقوق النشر</h2>
+        <p>&copy; 2026 MidMightBit Games. جميع الحقوق محفوظة.</p>
+        <p>JapaMalaSol طوّرته ونشرته MidMightBit Games، ومقرّها ملبورن، فيكتوريا، أستراليا.</p>
+
+        <h2>المواد الاحتكارية</h2>
+        <p>العناصر التالية من JapaMalaSol هي ملكية فكرية احتكارية لـ MidMightBit Games ومحمية بموجب قوانين حقوق النشر والملكية الفكرية المعمول بها:</p>
+        <ul>
+            <li>جميع شفرات مصدر التطبيق</li>
+            <li>تصميم واجهة المستخدم (UI) والتخطيطات والعناصر المرئية</li>
+            <li>الأصول المرئية بما في ذلك الأيقونات والرسومات والصور</li>
+            <li>تنظيم مكتبة المانترات المنتقاة وطريقة عرضها</li>
+            <li>اختيار اقتباسات الحكمة اليومية وانتقاؤها</li>
+            <li>جميع النصوص الأصلية والمحتوى التحريري والتوثيق</li>
+        </ul>
+        <p>لا يجوز إعادة إنتاج أي جزء من هذه المواد الاحتكارية أو توزيعه أو تعديله أو إجراء هندسة عكسية له أو استخدامه في أي عمل مشتق دون إذن كتابي صريح من MidMightBit Games.</p>
+
+        <h2>المحتوى التقليدي</h2>
+        <p>المانترات المضمّنة في JapaMalaSol مستمدة من النصوص الروحية الهندوسية التقليدية وهي في الملك العام. أما الاختيار المحدَّد لهذه المانترات وتنظيمها ونقلها الحرفي وطريقة عرضها داخل التطبيق فهو عمل أصلي من إنتاج MidMightBit Games.</p>
+
+        <h2>إسناد العلامات التجارية</h2>
+        <p>العلامات التجارية التالية هي ملك لأصحابها المعنيين وتُستخدم في هذا التطبيق وفي توثيقه لأغراض التعريف والوصف فقط:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> علامة تجارية لـ Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> و<strong style="color: #ccc;">Saga</strong> علامتان تجاريتان لـ Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> مرتبط بجهاز Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> من تطوير Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> علامة تجارية لـ Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> و<strong style="color: #ccc;">Jetpack Compose</strong> علامتان تجاريتان لـ Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> علامة تجارية لـ Kotlin Foundation.</li>
+        </ul>
+
+        <h2>عدم الانتساب</h2>
+        <p>JapaMalaSol و MidMightBit Games غير منتسبين إلى Solana Foundation أو Solana Mobile Inc. أو Google LLC أو Kotlin Foundation أو أي منظمة دينية أو معبد أو مؤسسة روحية، وغير معتمدين أو مموّلين من أي منها.</p>
+
+        <h2>الاستخدام المسموح به</h2>
+        <p>يخضع استخدامك لـ JapaMalaSol لـ<a href="terms.html">شروط الخدمة</a>. ولا يجوز لك استخدام التطبيق إلا وفقًا لما تسمح به تلك الشروط صراحةً.</p>
+
+        <h2>DMCA &amp; المسائل المتعلقة بحقوق النشر</h2>
+        <p>إذا كنت تعتقد أن أي محتوى داخل JapaMalaSol ينتهك حقوق النشر الخاصة بك، فيُرجى التواصل معنا وتزويدنا بالمعلومات التالية:</p>
+        <ul>
+            <li>وصف للعمل المحمي بحقوق النشر الذي تدّعي أنه انتُهك</li>
+            <li>وصف لموقع المادة المُدّعى بانتهاكها داخل التطبيق</li>
+            <li>معلومات الاتصال الخاصة بك (الاسم، العنوان، البريد الإلكتروني، رقم الهاتف)</li>
+            <li>إفادة بأن لديك اعتقادًا بحسن نية بأن الاستخدام غير مصرَّح به من مالك حقوق النشر أو وكيله أو القانون</li>
+            <li>إفادة، تحت طائلة عقوبة الحنث باليمين، بأن المعلومات الواردة في إشعارك دقيقة وأنك مالك حقوق النشر أو مفوَّض بالتصرف نيابةً عن المالك</li>
+            <li>توقيعك المادي أو الإلكتروني</li>
+        </ul>
+        <p>أرسل جميع الإشعارات المتعلقة بحقوق النشر إلى: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="bn" lang="bn">
+<h1>Japa<span>Mala</span>Sol &mdash; কপিরাইট বিজ্ঞপ্তি</h1>
+        <p class="date">কার্যকর: March 2026</p>
+
+        <h2>কপিরাইট</h2>
+        <p>&copy; 2026 MidMightBit Games. সর্বস্বত্ব সংরক্ষিত।</p>
+        <p>JapaMalaSol উন্নীত ও প্রকাশ করেছে MidMightBit Games, যার অবস্থান Melbourne, VIC, Australia।</p>
+
+        <h2>মালিকানাধীন উপকরণসমূহ</h2>
+        <p>JapaMalaSol-এর নিম্নলিখিত উপাদানগুলি MidMightBit Games-এর মালিকানাধীন মেধাস্বত্ব এবং প্রযোজ্য কপিরাইট ও মেধাস্বত্ব আইন দ্বারা সুরক্ষিত:</p>
+        <ul>
+            <li>সমস্ত অ্যাপ্লিকেশন সোর্স কোড</li>
+            <li>ব্যবহারকারী ইন্টারফেস (UI) নকশা, বিন্যাস এবং দৃশ্যমান উপাদানসমূহ</li>
+            <li>আইকন, গ্রাফিক্স ও চিত্রাবলিসহ দৃশ্যমান সম্পদসমূহ</li>
+            <li>সংকলিত মন্ত্র সংগ্রহের সংগঠন ও উপস্থাপনা</li>
+            <li>দৈনিক প্রজ্ঞার উক্তির নির্বাচন ও সংকলন</li>
+            <li>সমস্ত মৌলিক লেখা, বয়ান ও ডকুমেন্টেশন</li>
+        </ul>
+        <p>MidMightBit Games-এর স্পষ্ট লিখিত অনুমতি ছাড়া এই মালিকানাধীন উপকরণের কোনো অংশ পুনরুৎপাদন, বিতরণ, পরিবর্তন, রিভার্স-ইঞ্জিনিয়ারিং বা কোনো উদ্ভূত কর্মে ব্যবহার করা যাবে না।</p>
+
+        <h2>ঐতিহ্যবাহী বিষয়বস্তু</h2>
+        <p>JapaMalaSol-এ অন্তর্ভুক্ত মন্ত্রগুলি ঐতিহ্যবাহী হিন্দু আধ্যাত্মিক গ্রন্থ থেকে গৃহীত এবং সেগুলি সর্বজনীন সম্পত্তি (পাবলিক ডোমেইন)। অ্যাপের মধ্যে এই মন্ত্রগুলির নির্দিষ্ট নির্বাচন, সংগঠন, প্রতিবর্ণীকরণ ও উপস্থাপনা MidMightBit Games-এর মৌলিক কাজ।</p>
+
+        <h2>ট্রেডমার্ক স্বীকৃতি</h2>
+        <p>নিম্নলিখিত ট্রেডমার্কগুলি তাদের নিজ নিজ মালিকের সম্পত্তি এবং এই অ্যাপ্লিকেশন ও তার ডকুমেন্টেশনে কেবলমাত্র শনাক্তকরণ ও বর্ণনামূলক উদ্দেশ্যে ব্যবহৃত হয়েছে:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> হলো Solana Foundation-এর একটি ট্রেডমার্ক।</li>
+            <li><strong style="color: #ccc;">Seeker</strong> এবং <strong style="color: #ccc;">Saga</strong> হলো Solana Mobile Inc.-এর ট্রেডমার্ক।</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> Solana Seeker ডিভাইসের সাথে সম্পর্কিত।</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> উন্নীত করেছে Solana Mobile Inc.।</li>
+            <li><strong style="color: #ccc;">Android</strong> হলো Google LLC-এর একটি ট্রেডমার্ক।</li>
+            <li><strong style="color: #ccc;">Material Design</strong> এবং <strong style="color: #ccc;">Jetpack Compose</strong> হলো Google LLC-এর ট্রেডমার্ক।</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> হলো Kotlin Foundation-এর একটি ট্রেডমার্ক।</li>
+        </ul>
+
+        <h2>কোনো সংশ্লিষ্টতা নেই</h2>
+        <p>JapaMalaSol এবং MidMightBit Games, Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation, অথবা কোনো ধর্মীয় সংগঠন, মন্দির বা আধ্যাত্মিক প্রতিষ্ঠানের সাথে সংশ্লিষ্ট নয়, তাদের দ্বারা অনুমোদিত বা পৃষ্ঠপোষকতাপ্রাপ্তও নয়।</p>
+
+        <h2>অনুমোদিত ব্যবহার</h2>
+        <p>JapaMalaSol-এর আপনার ব্যবহার <a href="terms.html">পরিষেবার শর্তাবলী</a> দ্বারা নিয়ন্ত্রিত। আপনি কেবলমাত্র সেই শর্তাবলীর অধীনে স্পষ্টভাবে অনুমোদিত উপায়েই অ্যাপ্লিকেশনটি ব্যবহার করতে পারেন।</p>
+
+        <h2>DMCA &amp; কপিরাইট সংক্রান্ত উদ্বেগ</h2>
+        <p>আপনি যদি বিশ্বাস করেন যে JapaMalaSol-এর কোনো বিষয়বস্তু আপনার কপিরাইট লঙ্ঘন করে, তবে অনুগ্রহ করে নিম্নলিখিত তথ্যসহ আমাদের সাথে যোগাযোগ করুন:</p>
+        <ul>
+            <li>আপনি যে কপিরাইটকৃত কর্মটি লঙ্ঘিত হয়েছে বলে দাবি করছেন তার একটি বিবরণ</li>
+            <li>অ্যাপ্লিকেশনের মধ্যে অভিযুক্ত লঙ্ঘনকারী উপকরণটি কোথায় অবস্থিত তার একটি বিবরণ</li>
+            <li>আপনার যোগাযোগের তথ্য (নাম, ঠিকানা, ইমেল, ফোন নম্বর)</li>
+            <li>একটি বিবৃতি যে আপনার সরল বিশ্বাস রয়েছে যে এই ব্যবহার কপিরাইট মালিক, তার এজেন্ট বা আইন দ্বারা অনুমোদিত নয়</li>
+            <li>মিথ্যা সাক্ষ্যের দণ্ডের অধীনে প্রদত্ত একটি বিবৃতি যে আপনার বিজ্ঞপ্তিতে থাকা তথ্য সঠিক এবং আপনি কপিরাইট মালিক অথবা মালিকের পক্ষে কাজ করতে অনুমোদিত</li>
+            <li>আপনার ভৌত বা ইলেকট্রনিক স্বাক্ষর</li>
+        </ul>
+        <p>কপিরাইট-সম্পর্কিত সমস্ত বিজ্ঞপ্তি পাঠান: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="cs" lang="cs">
+<h1>Japa<span>Mala</span>Sol &mdash; Oznámení o autorských právech</h1>
+        <p class="date">Účinné od: March 2026</p>
+
+        <h2>Autorská práva</h2>
+        <p>&copy; 2026 MidMightBit Games. Všechna práva vyhrazena.</p>
+        <p>Aplikaci JapaMalaSol vyvíjí a vydává společnost MidMightBit Games se sídlem v Melbourne, VIC, Austrálie.</p>
+
+        <h2>Proprietární materiály</h2>
+        <p>Následující prvky aplikace JapaMalaSol jsou proprietárním duševním vlastnictvím společnosti MidMightBit Games a jsou chráněny platnými právními předpisy o autorském právu a duševním vlastnictví:</p>
+        <ul>
+            <li>Veškerý zdrojový kód aplikace</li>
+            <li>Návrh uživatelského rozhraní (UI), rozvržení a vizuální prvky</li>
+            <li>Vizuální podklady včetně ikon, grafiky a obrazového materiálu</li>
+            <li>Uspořádání a prezentace kurátorsky sestavené knihovny manter</li>
+            <li>Výběr a kurátorství denních citátů moudrosti</li>
+            <li>Veškeré původní texty, obsah a dokumentace</li>
+        </ul>
+        <p>Žádná část těchto proprietárních materiálů nesmí být rozmnožována, šířena, upravována, podrobena zpětnému inženýrství ani použita v jakémkoli odvozeném díle bez výslovného písemného souhlasu společnosti MidMightBit Games.</p>
+
+        <h2>Tradiční obsah</h2>
+        <p>Mantry obsažené v aplikaci JapaMalaSol pocházejí z tradičních hinduistických duchovních textů a jsou volným dílem. Konkrétní výběr, uspořádání, přepis a prezentace těchto manter v rámci aplikace jsou původním dílem společnosti MidMightBit Games.</p>
+
+        <h2>Uvedení ochranných známek</h2>
+        <p>Následující ochranné známky jsou majetkem svých příslušných vlastníků a jsou v této aplikaci a její dokumentaci používány výhradně pro účely identifikace a popisu:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> je ochranná známka společnosti Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> a <strong style="color: #ccc;">Saga</strong> jsou ochranné známky společnosti Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> je spojen se zařízením Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> je vyvíjen společností Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> je ochranná známka společnosti Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> a <strong style="color: #ccc;">Jetpack Compose</strong> jsou ochranné známky společnosti Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> je ochranná známka nadace Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Žádné propojení</h2>
+        <p>JapaMalaSol ani MidMightBit Games nejsou propojeny se společnostmi Solana Foundation, Solana Mobile Inc., Google LLC, nadací Kotlin Foundation ani s jakoukoli náboženskou organizací, chrámem či duchovní institucí, ani jimi nejsou podporovány nebo sponzorovány.</p>
+
+        <h2>Povolené užití</h2>
+        <p>Vaše užívání aplikace JapaMalaSol se řídí <a href="terms.html">Podmínkami služby</a>. Aplikaci smíte užívat pouze způsobem výslovně povoleným těmito podmínkami.</p>
+
+        <h2>DMCA &amp; otázky autorských práv</h2>
+        <p>Domníváte-li se, že jakýkoli obsah v aplikaci JapaMalaSol porušuje vaše autorská práva, kontaktujte nás prosím a uveďte následující informace:</p>
+        <ul>
+            <li>Popis díla chráněného autorským právem, které bylo dle vašeho tvrzení porušeno</li>
+            <li>Popis, kde se údajně porušující materiál v aplikaci nachází</li>
+            <li>Vaše kontaktní údaje (jméno, adresa, e-mail, telefonní číslo)</li>
+            <li>Prohlášení, že jste v dobré víře přesvědčeni, že užití není povoleno vlastníkem autorských práv, jeho zástupcem ani zákonem</li>
+            <li>Prohlášení učiněné pod hrozbou trestu za křivou výpověď, že informace uvedené ve vašem oznámení jsou přesné a že jste vlastníkem autorských práv nebo jste oprávněni jednat jménem vlastníka</li>
+            <li>Váš vlastnoruční nebo elektronický podpis</li>
+        </ul>
+        <p>Veškerá oznámení týkající se autorských práv zasílejte na: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="de" lang="de">
+<h1>Japa<span>Mala</span>Sol &mdash; Urheberrechtshinweis</h1>
+        <p class="date">Gültig ab: März 2026</p>
+
+        <h2>Urheberrecht</h2>
+        <p>&copy; 2026 MidMightBit Games. Alle Rechte vorbehalten.</p>
+        <p>JapaMalaSol wird von MidMightBit Games mit Sitz in Melbourne, VIC, Australien, entwickelt und herausgegeben.</p>
+
+        <h2>Proprietäre Materialien</h2>
+        <p>Die folgenden Elemente von JapaMalaSol sind geistiges Eigentum von MidMightBit Games und durch die geltenden Urheberrechts- und Immaterialgüterrechtsgesetze geschützt:</p>
+        <ul>
+            <li>Sämtlicher Quellcode der Anwendung</li>
+            <li>Gestaltung der Benutzeroberfläche (UI), Layouts und visuelle Elemente</li>
+            <li>Visuelle Elemente einschließlich Symbolen, Grafiken und Bildmaterial</li>
+            <li>Aufbau und Darstellung der kuratierten Mantra-Bibliothek</li>
+            <li>Auswahl und Kuratierung der täglichen Weisheitszitate</li>
+            <li>Sämtliche Originaltexte, Formulierungen und Dokumentationen</li>
+        </ul>
+        <p>Kein Teil dieser proprietären Materialien darf ohne die ausdrückliche schriftliche Genehmigung von MidMightBit Games vervielfältigt, verbreitet, verändert, zurückentwickelt oder in einem Bearbeitungswerk verwendet werden.</p>
+
+        <h2>Traditionelle Inhalte</h2>
+        <p>Die in JapaMalaSol enthaltenen Mantras stammen aus traditionellen hinduistischen spirituellen Texten und sind gemeinfrei. Die konkrete Auswahl, Anordnung, Transliteration und Darstellung dieser Mantras innerhalb der App ist ein Originalwerk von MidMightBit Games.</p>
+
+        <h2>Markenhinweise</h2>
+        <p>Die folgenden Marken sind Eigentum ihrer jeweiligen Inhaber und werden in dieser Anwendung und ihrer Dokumentation ausschließlich zu Identifikations- und Beschreibungszwecken verwendet:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> ist eine Marke der Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> und <strong style="color: #ccc;">Saga</strong> sind Marken von Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> steht in Verbindung mit dem Solana Seeker-Gerät.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> wird von Solana Mobile Inc. entwickelt.</li>
+            <li><strong style="color: #ccc;">Android</strong> ist eine Marke von Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> und <strong style="color: #ccc;">Jetpack Compose</strong> sind Marken von Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> ist eine Marke der Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Keine Verbindung</h2>
+        <p>JapaMalaSol und MidMightBit Games stehen in keiner Verbindung zur Solana Foundation, zu Solana Mobile Inc., zu Google LLC, zur Kotlin Foundation oder zu einer religiösen Organisation, einem Tempel oder einer spirituellen Einrichtung und werden von diesen weder unterstützt noch gesponsert.</p>
+
+        <h2>Zulässige Nutzung</h2>
+        <p>Ihre Nutzung von JapaMalaSol unterliegt den <a href="terms.html">Allgemeinen Geschäftsbedingungen</a>. Sie dürfen die Anwendung ausschließlich in dem nach diesen Bedingungen ausdrücklich gestatteten Umfang nutzen.</p>
+
+        <h2>DMCA &amp; urheberrechtliche Anliegen</h2>
+        <p>Wenn Sie der Auffassung sind, dass Inhalte innerhalb von JapaMalaSol Ihr Urheberrecht verletzen, kontaktieren Sie uns bitte mit den folgenden Angaben:</p>
+        <ul>
+            <li>Eine Beschreibung des urheberrechtlich geschützten Werks, dessen Verletzung Sie geltend machen</li>
+            <li>Eine Beschreibung, wo sich das angeblich rechtsverletzende Material innerhalb der Anwendung befindet</li>
+            <li>Ihre Kontaktdaten (Name, Adresse, E-Mail, Telefonnummer)</li>
+            <li>Eine Erklärung, dass Sie in gutem Glauben davon ausgehen, dass die Nutzung nicht vom Urheberrechtsinhaber, dessen Vertreter oder dem Gesetz genehmigt ist</li>
+            <li>Eine unter Strafandrohung wegen Meineids abgegebene Erklärung, dass die Angaben in Ihrer Mitteilung zutreffend sind und dass Sie der Urheberrechtsinhaber sind oder befugt sind, im Namen des Inhabers zu handeln</li>
+            <li>Ihre eigenhändige oder elektronische Unterschrift</li>
+        </ul>
+        <p>Senden Sie alle urheberrechtsbezogenen Mitteilungen an: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="el" lang="el">
+<h1>Japa<span>Mala</span>Sol &mdash; Σημείωση Πνευματικών Δικαιωμάτων</h1>
+        <p class="date">Ισχύει από: March 2026</p>
+
+        <h2>Πνευματικά Δικαιώματα</h2>
+        <p>&copy; 2026 MidMightBit Games. Με την επιφύλαξη παντός δικαιώματος.</p>
+        <p>Το JapaMalaSol αναπτύσσεται και εκδίδεται από τη MidMightBit Games, με έδρα τη Melbourne, VIC, Australia.</p>
+
+        <h2>Ιδιόκτητο Υλικό</h2>
+        <p>Τα ακόλουθα στοιχεία του JapaMalaSol αποτελούν ιδιόκτητη πνευματική ιδιοκτησία της MidMightBit Games και προστατεύονται από την ισχύουσα νομοθεσία περί πνευματικών δικαιωμάτων και πνευματικής ιδιοκτησίας:</p>
+        <ul>
+            <li>Όλος ο πηγαίος κώδικας της εφαρμογής</li>
+            <li>Ο σχεδιασμός της διεπαφής χρήστη (UI), οι διατάξεις και τα οπτικά στοιχεία</li>
+            <li>Τα οπτικά στοιχεία, συμπεριλαμβανομένων εικονιδίων, γραφικών και εικόνων</li>
+            <li>Η οργάνωση και η παρουσίαση της επιμελημένης βιβλιοθήκης μάντρα</li>
+            <li>Η επιλογή και η επιμέλεια των καθημερινών αποφθεγμάτων σοφίας</li>
+            <li>Όλο το πρωτότυπο κείμενο, το περιεχόμενο και η τεκμηρίωση</li>
+        </ul>
+        <p>Κανένα μέρος αυτού του ιδιόκτητου υλικού δεν επιτρέπεται να αναπαραχθεί, να διανεμηθεί, να τροποποιηθεί, να υποστεί αντίστροφη μηχανίκευση ή να χρησιμοποιηθεί σε οποιοδήποτε παράγωγο έργο χωρίς τη ρητή γραπτή άδεια της MidMightBit Games.</p>
+
+        <h2>Παραδοσιακό Περιεχόμενο</h2>
+        <p>Τα μάντρα που περιλαμβάνονται στο JapaMalaSol προέρχονται από παραδοσιακά ινδουιστικά πνευματικά κείμενα και ανήκουν στη δημόσια σφαίρα. Η συγκεκριμένη επιλογή, οργάνωση, μεταγραφή και παρουσίαση αυτών των μάντρα εντός της Εφαρμογής αποτελεί πρωτότυπο έργο της MidMightBit Games.</p>
+
+        <h2>Αναφορές Εμπορικών Σημάτων</h2>
+        <p>Τα ακόλουθα εμπορικά σήματα αποτελούν ιδιοκτησία των αντίστοιχων κατόχων τους και χρησιμοποιούνται στην παρούσα εφαρμογή και στην τεκμηρίωσή της αποκλειστικά για σκοπούς αναγνώρισης και περιγραφής:</p>
+        <ul>
+            <li>Το <strong style="color: #ccc;">Solana</strong> είναι εμπορικό σήμα του Solana Foundation.</li>
+            <li>Τα <strong style="color: #ccc;">Seeker</strong> και <strong style="color: #ccc;">Saga</strong> είναι εμπορικά σήματα της Solana Mobile Inc.</li>
+            <li>Το <strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> συνδέεται με τη συσκευή Solana Seeker.</li>
+            <li>Το <strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> αναπτύσσεται από τη Solana Mobile Inc.</li>
+            <li>Το <strong style="color: #ccc;">Android</strong> είναι εμπορικό σήμα της Google LLC.</li>
+            <li>Τα <strong style="color: #ccc;">Material Design</strong> και <strong style="color: #ccc;">Jetpack Compose</strong> είναι εμπορικά σήματα της Google LLC.</li>
+            <li>Το <strong style="color: #ccc;">Kotlin</strong> είναι εμπορικό σήμα του Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Καμία Σχέση Συνεργασίας</h2>
+        <p>Το JapaMalaSol και η MidMightBit Games δεν συνδέονται, δεν υποστηρίζονται και δεν χορηγούνται από το Solana Foundation, τη Solana Mobile Inc., τη Google LLC, το Kotlin Foundation ή οποιαδήποτε θρησκευτική οργάνωση, ναό ή πνευματικό ίδρυμα.</p>
+
+        <h2>Επιτρεπόμενη Χρήση</h2>
+        <p>Η χρήση του JapaMalaSol από εσάς διέπεται από τους <a href="terms.html">Όρους Χρήσης</a>. Μπορείτε να χρησιμοποιείτε την εφαρμογή μόνο όπως επιτρέπεται ρητά βάσει αυτών των όρων.</p>
+
+        <h2>DMCA &amp; Ζητήματα Πνευματικών Δικαιωμάτων</h2>
+        <p>Εάν πιστεύετε ότι οποιοδήποτε περιεχόμενο εντός του JapaMalaSol προσβάλλει τα πνευματικά σας δικαιώματα, επικοινωνήστε μαζί μας παρέχοντας τις ακόλουθες πληροφορίες:</p>
+        <ul>
+            <li>Περιγραφή του έργου που προστατεύεται από πνευματικά δικαιώματα και το οποίο ισχυρίζεστε ότι έχει προσβληθεί</li>
+            <li>Περιγραφή του σημείου όπου βρίσκεται το φερόμενο ως παραβατικό υλικό εντός της εφαρμογής</li>
+            <li>Τα στοιχεία επικοινωνίας σας (όνομα, διεύθυνση, email, αριθμός τηλεφώνου)</li>
+            <li>Δήλωση ότι έχετε καλόπιστη πεποίθηση πως η χρήση δεν έχει εγκριθεί από τον κάτοχο των πνευματικών δικαιωμάτων, τον αντιπρόσωπό του ή τον νόμο</li>
+            <li>Δήλωση, γενόμενη επί ποινή ψευδορκίας, ότι οι πληροφορίες στην ειδοποίησή σας είναι ακριβείς και ότι είστε ο κάτοχος των πνευματικών δικαιωμάτων ή είστε εξουσιοδοτημένος να ενεργείτε για λογαριασμό του κατόχου</li>
+            <li>Τη φυσική ή ηλεκτρονική σας υπογραφή</li>
+        </ul>
+        <p>Αποστείλετε όλες τις ειδοποιήσεις που αφορούν πνευματικά δικαιώματα στο: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="es" lang="es">
+<h1>Japa<span>Mala</span>Sol &mdash; Aviso de Derechos de Autor</h1>
+        <p class="date">Vigencia: March 2026</p>
+
+        <h2>Derechos de Autor</h2>
+        <p>&copy; 2026 MidMightBit Games. Todos los derechos reservados.</p>
+        <p>JapaMalaSol es desarrollada y publicada por MidMightBit Games, con sede en Melbourne, VIC, Australia.</p>
+
+        <h2>Materiales Propietarios</h2>
+        <p>Los siguientes elementos de JapaMalaSol son propiedad intelectual exclusiva de MidMightBit Games y están protegidos por las leyes de derechos de autor y de propiedad intelectual aplicables:</p>
+        <ul>
+            <li>Todo el código fuente de la aplicación</li>
+            <li>El diseño de la interfaz de usuario (UI), las maquetaciones y los elementos visuales</li>
+            <li>Los recursos visuales, incluidos iconos, gráficos e imágenes</li>
+            <li>La organización y presentación de la biblioteca de mantras seleccionada</li>
+            <li>La selección y curaduría de las citas diarias de sabiduría</li>
+            <li>Todo el texto original, los contenidos redactados y la documentación</li>
+        </ul>
+        <p>Ninguna parte de estos materiales propietarios podrá ser reproducida, distribuida, modificada, sometida a ingeniería inversa o utilizada en ninguna obra derivada sin el permiso expreso y por escrito de MidMightBit Games.</p>
+
+        <h2>Contenido Tradicional</h2>
+        <p>Los mantras incluidos en JapaMalaSol proceden de textos espirituales hindúes tradicionales y son de dominio público. La selección, organización, transliteración y presentación específicas de estos mantras dentro de la Aplicación son obra original de MidMightBit Games.</p>
+
+        <h2>Atribuciones de Marcas Comerciales</h2>
+        <p>Las siguientes marcas comerciales son propiedad de sus respectivos titulares y se utilizan en esta aplicación y en su documentación únicamente con fines de identificación y descripción:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> es una marca comercial de Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> y <strong style="color: #ccc;">Saga</strong> son marcas comerciales de Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> está asociado al dispositivo Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> es desarrollado por Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> es una marca comercial de Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> y <strong style="color: #ccc;">Jetpack Compose</strong> son marcas comerciales de Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> es una marca comercial de Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Sin Afiliación</h2>
+        <p>JapaMalaSol y MidMightBit Games no están afiliadas a, ni respaldadas o patrocinadas por, Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation, ni ninguna organización religiosa, templo o institución espiritual.</p>
+
+        <h2>Uso Permitido</h2>
+        <p>Su uso de JapaMalaSol se rige por los <a href="terms.html">Términos de Servicio</a>. Usted podrá usar la aplicación únicamente en la forma expresamente permitida por dichos términos.</p>
+
+        <h2>DMCA &amp; Cuestiones de Derechos de Autor</h2>
+        <p>Si considera que algún contenido dentro de JapaMalaSol infringe sus derechos de autor, contáctenos con la siguiente información:</p>
+        <ul>
+            <li>Una descripción de la obra protegida por derechos de autor que usted alega que ha sido infringida</li>
+            <li>Una descripción de dónde se encuentra dentro de la aplicación el material presuntamente infractor</li>
+            <li>Sus datos de contacto (nombre, dirección, correo electrónico, número de teléfono)</li>
+            <li>Una declaración de que usted cree de buena fe que el uso no está autorizado por el titular de los derechos de autor, su agente o la ley</li>
+            <li>Una declaración, formulada bajo pena de perjurio, de que la información contenida en su notificación es exacta y de que usted es el titular de los derechos de autor o está autorizado para actuar en nombre del titular</li>
+            <li>Su firma física o electrónica</li>
+        </ul>
+        <p>Envíe todas las notificaciones relacionadas con derechos de autor a: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="fil" lang="fil">
+<h1>Japa<span>Mala</span>Sol &mdash; Paunawa ng Copyright</h1>
+        <p class="date">Bisa: March 2026</p>
+
+        <h2>Copyright</h2>
+        <p>&copy; 2026 MidMightBit Games. Nakalaan ang lahat ng karapatan.</p>
+        <p>Ang JapaMalaSol ay binuo at inilathala ng MidMightBit Games, na matatagpuan sa Melbourne, VIC, Australia.</p>
+
+        <h2>Mga Pagmamay-aring Materyal</h2>
+        <p>Ang sumusunod na mga elemento ng JapaMalaSol ay pagmamay-aring intelektwal na ari-arian ng MidMightBit Games at protektado ng mga naaangkop na batas sa copyright at intelektwal na ari-arian:</p>
+        <ul>
+            <li>Lahat ng source code ng aplikasyon</li>
+            <li>Disenyo ng user interface (UI), mga layout, at mga biswal na elemento</li>
+            <li>Mga biswal na asset kabilang ang mga icon, grapiko, at imahe</li>
+            <li>Pagkakaayos at paglalahad ng kinalap na aklatan ng mantra</li>
+            <li>Pagpili at pagkalap ng pang-araw-araw na sipi ng karunungan</li>
+            <li>Lahat ng orihinal na teksto, kopya, at dokumentasyon</li>
+        </ul>
+        <p>Walang bahagi ng mga pagmamay-aring materyal na ito ang maaaring kopyahin, ipamahagi, baguhin, i-reverse engineer, o gamitin sa anumang gawang hango nang walang hayag na nakasulat na pahintulot ng MidMightBit Games.</p>
+
+        <h2>Tradisyonal na Nilalaman</h2>
+        <p>Ang mga mantra na kasama sa JapaMalaSol ay hango mula sa tradisyonal na mga espirituwal na teksto ng Hindu at nasa pampublikong domain. Ang tiyak na pagpili, pagkakaayos, transliterasyon, at paglalahad ng mga mantrang ito sa loob ng App ay orihinal na gawa ng MidMightBit Games.</p>
+
+        <h2>Mga Atribusyon ng Trademark</h2>
+        <p>Ang sumusunod na mga trademark ay pag-aari ng kani-kanilang mga may-ari at ginagamit sa aplikasyong ito at sa dokumentasyon nito para lamang sa pagkakakilanlan at paglalarawan:</p>
+        <ul>
+            <li>Ang <strong style="color: #ccc;">Solana</strong> ay trademark ng Solana Foundation.</li>
+            <li>Ang <strong style="color: #ccc;">Seeker</strong> at <strong style="color: #ccc;">Saga</strong> ay mga trademark ng Solana Mobile Inc.</li>
+            <li>Ang <strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> ay nauugnay sa Solana Seeker device.</li>
+            <li>Ang <strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> ay binuo ng Solana Mobile Inc.</li>
+            <li>Ang <strong style="color: #ccc;">Android</strong> ay trademark ng Google LLC.</li>
+            <li>Ang <strong style="color: #ccc;">Material Design</strong> at <strong style="color: #ccc;">Jetpack Compose</strong> ay mga trademark ng Google LLC.</li>
+            <li>Ang <strong style="color: #ccc;">Kotlin</strong> ay trademark ng Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Walang Kaugnayan</h2>
+        <p>Ang JapaMalaSol at ang MidMightBit Games ay walang kaugnayan sa, hindi inendorso ng, at hindi isinusuporta ng Solana Foundation, Solana Mobile Inc., Google LLC, ng Kotlin Foundation, o ng anumang relihiyosong organisasyon, templo, o espirituwal na institusyon.</p>
+
+        <h2>Pinahihintulutang Paggamit</h2>
+        <p>Ang iyong paggamit ng JapaMalaSol ay pinamamahalaan ng <a href="terms.html">Mga Tuntunin ng Serbisyo</a>. Maaari mo lamang gamitin ang aplikasyon ayon sa hayagang pinahihintulutan sa ilalim ng mga tuntuning iyon.</p>
+
+        <h2>DMCA at mga Alalahanin sa Copyright</h2>
+        <p>Kung naniniwala kang ang anumang nilalaman sa loob ng JapaMalaSol ay lumalabag sa iyong copyright, mangyaring kontakin kami kasama ang sumusunod na impormasyon:</p>
+        <ul>
+            <li>Isang paglalarawan ng gawang naka-copyright na sinasabi mong nilabag</li>
+            <li>Isang paglalarawan kung saan matatagpuan sa loob ng aplikasyon ang materyal na diumano'y lumalabag</li>
+            <li>Ang iyong impormasyon sa pakikipag-ugnayan (pangalan, address, email, numero ng telepono)</li>
+            <li>Isang pahayag na mayroon kang paniniwalang may mabuting hangarin na ang paggamit ay hindi pinahihintulutan ng may-ari ng copyright, ng ahente nito, o ng batas</li>
+            <li>Isang pahayag, na ginawa sa ilalim ng parusa ng perhuryo, na ang impormasyon sa iyong paunawa ay tumpak at ikaw ang may-ari ng copyright o awtorisado kang kumilos sa ngalan ng may-ari</li>
+            <li>Ang iyong pisikal o elektronikong lagda</li>
+        </ul>
+        <p>Ipadala ang lahat ng paunawang may kaugnayan sa copyright sa: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="fr" lang="fr">
+<h1>Japa<span>Mala</span>Sol &mdash; Avis de Droit d'Auteur</h1>
+        <p class="date">En vigueur : March 2026</p>
+
+        <h2>Droit d'Auteur</h2>
+        <p>&copy; 2026 MidMightBit Games. Tous droits réservés.</p>
+        <p>JapaMalaSol est développée et publiée par MidMightBit Games, située à Melbourne, VIC, Australie.</p>
+
+        <h2>Éléments Propriétaires</h2>
+        <p>Les éléments suivants de JapaMalaSol constituent la propriété intellectuelle exclusive de MidMightBit Games et sont protégés par les lois applicables en matière de droit d'auteur et de propriété intellectuelle :</p>
+        <ul>
+            <li>L'intégralité du code source de l'application</li>
+            <li>La conception de l'interface utilisateur (UI), les mises en page et les éléments visuels</li>
+            <li>Les ressources visuelles, y compris les icônes, graphismes et images</li>
+            <li>L'organisation et la présentation de la bibliothèque de mantras sélectionnés</li>
+            <li>La sélection et la curation des citations de sagesse quotidiennes</li>
+            <li>L'ensemble des textes originaux, des contenus rédactionnels et de la documentation</li>
+        </ul>
+        <p>Aucune partie de ces éléments propriétaires ne peut être reproduite, distribuée, modifiée, soumise à ingénierie inverse ou utilisée dans une œuvre dérivée sans l'autorisation écrite expresse de MidMightBit Games.</p>
+
+        <h2>Contenu Traditionnel</h2>
+        <p>Les mantras inclus dans JapaMalaSol sont issus de textes spirituels hindous traditionnels et relèvent du domaine public. La sélection, l'organisation, la translittération et la présentation spécifiques de ces mantras au sein de l'Application constituent une œuvre originale de MidMightBit Games.</p>
+
+        <h2>Attributions de Marques</h2>
+        <p>Les marques suivantes sont la propriété de leurs détenteurs respectifs et sont utilisées dans cette application et sa documentation uniquement à des fins d'identification et de description :</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> est une marque de Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> et <strong style="color: #ccc;">Saga</strong> sont des marques de Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> est associé à l'appareil Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> est développé par Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> est une marque de Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> et <strong style="color: #ccc;">Jetpack Compose</strong> sont des marques de Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> est une marque de la Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Absence d'Affiliation</h2>
+        <p>JapaMalaSol et MidMightBit Games ne sont ni affiliées à, ni approuvées par, ni parrainées par Solana Foundation, Solana Mobile Inc., Google LLC, la Kotlin Foundation, ou une quelconque organisation religieuse, temple ou institution spirituelle.</p>
+
+        <h2>Utilisation Autorisée</h2>
+        <p>Votre utilisation de JapaMalaSol est régie par les <a href="terms.html">Conditions d'Utilisation</a>. Vous ne pouvez utiliser l'application que dans la mesure expressément autorisée par ces conditions.</p>
+
+        <h2>DMCA &amp; Questions de Droit d'Auteur</h2>
+        <p>Si vous estimez qu'un contenu figurant dans JapaMalaSol porte atteinte à votre droit d'auteur, veuillez nous contacter en fournissant les informations suivantes :</p>
+        <ul>
+            <li>Une description de l'œuvre protégée par le droit d'auteur dont vous alléguez la contrefaçon</li>
+            <li>Une description de l'emplacement du contenu prétendument contrefaisant au sein de l'application</li>
+            <li>Vos coordonnées (nom, adresse, e-mail, numéro de téléphone)</li>
+            <li>Une déclaration selon laquelle vous croyez de bonne foi que l'utilisation n'est autorisée ni par le titulaire du droit d'auteur, ni par son agent, ni par la loi</li>
+            <li>Une déclaration, faite sous peine de parjure, selon laquelle les informations contenues dans votre notification sont exactes et que vous êtes le titulaire du droit d'auteur ou que vous êtes autorisé à agir pour le compte du titulaire</li>
+            <li>Votre signature manuscrite ou électronique</li>
+        </ul>
+        <p>Envoyez toutes les notifications relatives au droit d'auteur à : <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="hi" lang="hi">
+<h1>Japa<span>Mala</span>Sol &mdash; कॉपीराइट सूचना</h1>
+        <p class="date">प्रभावी: मार्च 2026</p>
+
+        <h2>कॉपीराइट</h2>
+        <p>&copy; 2026 MidMightBit Games. सर्वाधिकार सुरक्षित।</p>
+        <p>JapaMalaSol को MidMightBit Games द्वारा विकसित और प्रकाशित किया गया है, जो मेलबर्न, VIC, ऑस्ट्रेलिया में स्थित है।</p>
+
+        <h2>स्वामित्वाधीन सामग्री</h2>
+        <p>JapaMalaSol के निम्नलिखित तत्व MidMightBit Games की स्वामित्वाधीन बौद्धिक संपदा हैं और लागू कॉपीराइट तथा बौद्धिक संपदा कानूनों द्वारा संरक्षित हैं:</p>
+        <ul>
+            <li>संपूर्ण अनुप्रयोग स्रोत कोड</li>
+            <li>यूज़र इंटरफ़ेस (UI) डिज़ाइन, लेआउट, और दृश्य तत्व</li>
+            <li>आइकन, ग्राफ़िक्स, और चित्रों सहित दृश्य सामग्री</li>
+            <li>संकलित मंत्र लाइब्रेरी का संगठन और प्रस्तुतीकरण</li>
+            <li>दैनिक ज्ञान-वचनों का चयन और संकलन</li>
+            <li>समस्त मौलिक पाठ, लेखन-सामग्री, और दस्तावेज़ीकरण</li>
+        </ul>
+        <p>इस स्वामित्वाधीन सामग्री के किसी भी भाग का MidMightBit Games की स्पष्ट लिखित अनुमति के बिना पुनरुत्पादन, वितरण, संशोधन, रिवर्स-इंजीनियरिंग, या किसी व्युत्पन्न कृति में उपयोग नहीं किया जा सकता।</p>
+
+        <h2>पारंपरिक सामग्री</h2>
+        <p>JapaMalaSol में सम्मिलित मंत्र पारंपरिक हिंदू आध्यात्मिक ग्रंथों से लिए गए हैं और सार्वजनिक डोमेन में हैं। ऐप के भीतर इन मंत्रों का विशिष्ट चयन, संगठन, लिप्यंतरण, और प्रस्तुतीकरण MidMightBit Games का मौलिक कार्य है।</p>
+
+        <h2>ट्रेडमार्क श्रेय</h2>
+        <p>निम्नलिखित ट्रेडमार्क अपने-अपने स्वामियों की संपत्ति हैं और इस अनुप्रयोग तथा इसके दस्तावेज़ीकरण में केवल पहचान और वर्णनात्मक प्रयोजनों हेतु उपयोग किए गए हैं:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> Solana Foundation का ट्रेडमार्क है।</li>
+            <li><strong style="color: #ccc;">Seeker</strong> और <strong style="color: #ccc;">Saga</strong> Solana Mobile Inc. के ट्रेडमार्क हैं।</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> Solana Seeker डिवाइस से संबद्ध है।</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> Solana Mobile Inc. द्वारा विकसित है।</li>
+            <li><strong style="color: #ccc;">Android</strong> Google LLC का ट्रेडमार्क है।</li>
+            <li><strong style="color: #ccc;">Material Design</strong> और <strong style="color: #ccc;">Jetpack Compose</strong> Google LLC के ट्रेडमार्क हैं।</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> Kotlin Foundation का ट्रेडमार्क है।</li>
+        </ul>
+
+        <h2>कोई संबद्धता नहीं</h2>
+        <p>JapaMalaSol और MidMightBit Games, Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation, अथवा किसी भी धार्मिक संगठन, मंदिर, या आध्यात्मिक संस्था से संबद्ध नहीं हैं, न ही उनके द्वारा समर्थित या प्रायोजित हैं।</p>
+
+        <h2>अनुमत उपयोग</h2>
+        <p>JapaMalaSol का आपका उपयोग <a href="terms.html">सेवा की शर्तों</a> द्वारा नियंत्रित होता है। आप अनुप्रयोग का उपयोग केवल उसी सीमा तक कर सकते हैं जिसकी उन शर्तों के अंतर्गत स्पष्ट रूप से अनुमति है।</p>
+
+        <h2>DMCA एवं कॉपीराइट संबंधी चिंताएँ</h2>
+        <p>यदि आप मानते हैं कि JapaMalaSol के भीतर कोई भी सामग्री आपके कॉपीराइट का उल्लंघन करती है, तो कृपया निम्नलिखित जानकारी के साथ हमसे संपर्क करें:</p>
+        <ul>
+            <li>उस कॉपीराइट-संरक्षित कृति का विवरण जिसका उल्लंघन होने का आप दावा करते हैं</li>
+            <li>इस बात का विवरण कि कथित उल्लंघनकारी सामग्री अनुप्रयोग के भीतर कहाँ स्थित है</li>
+            <li>आपकी संपर्क जानकारी (नाम, पता, ईमेल, फ़ोन नंबर)</li>
+            <li>एक कथन कि आपको सद्भावनापूर्ण विश्वास है कि यह उपयोग कॉपीराइट स्वामी, उसके एजेंट, या कानून द्वारा अधिकृत नहीं है</li>
+            <li>मिथ्या साक्ष्य के दंड के अधीन किया गया एक कथन कि आपकी सूचना में दी गई जानकारी सटीक है और यह कि आप कॉपीराइट स्वामी हैं या स्वामी की ओर से कार्य करने हेतु अधिकृत हैं</li>
+            <li>आपका भौतिक या इलेक्ट्रॉनिक हस्ताक्षर</li>
+        </ul>
+        <p>कॉपीराइट से संबंधित सभी सूचनाएँ यहाँ भेजें: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="hu" lang="hu">
+<h1>Japa<span>Mala</span>Sol &mdash; Szerzői Jogi Nyilatkozat</h1>
+        <p class="date">Hatályos: March 2026</p>
+
+        <h2>Szerzői jog</h2>
+        <p>&copy; 2026 MidMightBit Games. Minden jog fenntartva.</p>
+        <p>A JapaMalaSolt a MidMightBit Games fejleszti és adja ki, amelynek székhelye Melbourne, VIC, Ausztrália.</p>
+
+        <h2>Tulajdonosi anyagok</h2>
+        <p>A JapaMalaSol alábbi elemei a MidMightBit Games tulajdonosi szellemi tulajdonát képezik, és az alkalmazandó szerzői jogi és szellemitulajdon-jogi jogszabályok védelme alatt állnak:</p>
+        <ul>
+            <li>Az alkalmazás teljes forráskódja</li>
+            <li>A felhasználói felület (UI) kialakítása, elrendezései és vizuális elemei</li>
+            <li>Vizuális elemek, köztük ikonok, grafikák és képek</li>
+            <li>A válogatott mantrakönyvtár rendszerezése és bemutatása</li>
+            <li>A napi bölcsességidézetek kiválasztása és válogatása</li>
+            <li>Minden eredeti szöveg, szövegezés és dokumentáció</li>
+        </ul>
+        <p>E tulajdonosi anyagok egyetlen része sem sokszorosítható, terjeszthető, módosítható, fejthető vissza, illetve nem használható fel semmilyen származékos műben a MidMightBit Games kifejezett írásbeli engedélye nélkül.</p>
+
+        <h2>Hagyományos tartalom</h2>
+        <p>A JapaMalaSolban szereplő mantrák hagyományos hindu spirituális szövegekből származnak, és közkincsnek minősülnek. E mantrák konkrét kiválasztása, rendszerezése, átírása és bemutatása az Alkalmazáson belül a MidMightBit Games eredeti műve.</p>
+
+        <h2>Védjegyekkel kapcsolatos megjelölések</h2>
+        <p>Az alábbi védjegyek a mindenkori jogosultjaik tulajdonát képezik, és a jelen alkalmazásban, valamint annak dokumentációjában kizárólag azonosítási és leíró célból szerepelnek:</p>
+        <ul>
+            <li>A <strong style="color: #ccc;">Solana</strong> a Solana Foundation védjegye.</li>
+            <li>A <strong style="color: #ccc;">Seeker</strong> és a <strong style="color: #ccc;">Saga</strong> a Solana Mobile Inc. védjegyei.</li>
+            <li>Az <strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> a Solana Seeker készülékhez kapcsolódik.</li>
+            <li>A <strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> fejlesztője a Solana Mobile Inc.</li>
+            <li>Az <strong style="color: #ccc;">Android</strong> a Google LLC védjegye.</li>
+            <li>A <strong style="color: #ccc;">Material Design</strong> és a <strong style="color: #ccc;">Jetpack Compose</strong> a Google LLC védjegyei.</li>
+            <li>A <strong style="color: #ccc;">Kotlin</strong> a Kotlin Foundation védjegye.</li>
+        </ul>
+
+        <h2>Nincs kapcsolat</h2>
+        <p>A JapaMalaSol és a MidMightBit Games nem áll kapcsolatban a Solana Foundationnel, a Solana Mobile Inc.-kel, a Google LLC-vel, a Kotlin Foundationnel, illetve bármely vallási szervezettel, templommal vagy spirituális intézménnyel, és azok nem támogatják és nem szponzorálják.</p>
+
+        <h2>Megengedett használat</h2>
+        <p>A JapaMalaSol Ön általi használatára a <a href="terms.html">Szolgáltatási Feltételek</a> az irányadók. Az alkalmazást kizárólag az ott kifejezetten megengedett módon használhatja.</p>
+
+        <h2>DMCA &amp; szerzői jogi észrevételek</h2>
+        <p>Ha úgy véli, hogy a JapaMalaSolban található bármely tartalom sérti az Ön szerzői jogát, kérjük, vegye fel velünk a kapcsolatot az alábbi információkkal:</p>
+        <ul>
+            <li>Az Ön állítása szerint megsértett, szerzői jogi védelem alatt álló mű leírása</li>
+            <li>Annak leírása, hogy az állítólagosan jogsértő anyag hol található az alkalmazáson belül</li>
+            <li>Az Ön elérhetőségei (név, cím, e-mail, telefonszám)</li>
+            <li>Nyilatkozat arról, hogy Ön jóhiszeműen úgy véli, hogy a felhasználást a szerzői jog jogosultja, annak képviselője vagy a jogszabály nem engedélyezte</li>
+            <li>Büntetőjogi felelősség tudatában tett nyilatkozat arról, hogy az értesítésében szereplő információk pontosak, és hogy Ön a szerzői jog jogosultja, vagy jogosult a jogosult nevében eljárni</li>
+            <li>Az Ön fizikai vagy elektronikus aláírása</li>
+        </ul>
+        <p>Minden szerzői joggal kapcsolatos értesítést az alábbi címre küldjön: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="id" lang="id">
+<h1>Japa<span>Mala</span>Sol &mdash; Pemberitahuan Hak Cipta</h1>
+        <p class="date">Berlaku: March 2026</p>
+
+        <h2>Hak Cipta</h2>
+        <p>&copy; 2026 MidMightBit Games. Seluruh hak dilindungi undang-undang.</p>
+        <p>JapaMalaSol dikembangkan dan diterbitkan oleh MidMightBit Games, yang berkedudukan di Melbourne, VIC, Australia.</p>
+
+        <h2>Materi Berpemilik</h2>
+        <p>Elemen-elemen JapaMalaSol berikut merupakan kekayaan intelektual milik MidMightBit Games dan dilindungi oleh undang-undang hak cipta dan kekayaan intelektual yang berlaku:</p>
+        <ul>
+            <li>Seluruh kode sumber aplikasi</li>
+            <li>Desain antarmuka pengguna (UI), tata letak, dan elemen visual</li>
+            <li>Aset visual termasuk ikon, grafis, dan citra</li>
+            <li>Penyusunan dan penyajian pustaka mantra terkurasi</li>
+            <li>Pemilihan dan kurasi kutipan kebijaksanaan harian</li>
+            <li>Seluruh teks asli, naskah, dan dokumentasi</li>
+        </ul>
+        <p>Tidak ada bagian dari materi berpemilik ini yang boleh diperbanyak, didistribusikan, dimodifikasi, direkayasa balik, atau digunakan dalam karya turunan apa pun tanpa izin tertulis yang tegas dari MidMightBit Games.</p>
+
+        <h2>Konten Tradisional</h2>
+        <p>Mantra yang disertakan dalam JapaMalaSol diambil dari naskah spiritual Hindu tradisional dan berada dalam domain publik. Pemilihan, penyusunan, transliterasi, dan penyajian mantra-mantra tersebut secara khusus di dalam Aplikasi merupakan karya asli MidMightBit Games.</p>
+
+        <h2>Atribusi Merek Dagang</h2>
+        <p>Merek dagang berikut adalah milik pemiliknya masing-masing dan digunakan dalam aplikasi ini serta dokumentasinya semata-mata untuk tujuan identifikasi dan deskriptif:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> adalah merek dagang dari Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> dan <strong style="color: #ccc;">Saga</strong> adalah merek dagang dari Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> terkait dengan perangkat Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> dikembangkan oleh Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> adalah merek dagang dari Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> dan <strong style="color: #ccc;">Jetpack Compose</strong> adalah merek dagang dari Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> adalah merek dagang dari Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Tidak Ada Afiliasi</h2>
+        <p>JapaMalaSol dan MidMightBit Games tidak berafiliasi dengan, tidak didukung oleh, dan tidak disponsori oleh Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation, atau organisasi keagamaan, kuil, maupun lembaga spiritual mana pun.</p>
+
+        <h2>Penggunaan yang Diizinkan</h2>
+        <p>Penggunaan JapaMalaSol oleh Anda diatur oleh <a href="terms.html">Ketentuan Layanan</a>. Anda hanya boleh menggunakan aplikasi ini sebagaimana secara tegas diizinkan berdasarkan ketentuan tersebut.</p>
+
+        <h2>DMCA &amp; Keluhan Hak Cipta</h2>
+        <p>Jika Anda meyakini bahwa konten apa pun di dalam JapaMalaSol melanggar hak cipta Anda, silakan hubungi kami dengan menyertakan informasi berikut:</p>
+        <ul>
+            <li>Deskripsi karya berhak cipta yang Anda klaim telah dilanggar</li>
+            <li>Deskripsi lokasi materi yang diduga melanggar di dalam aplikasi</li>
+            <li>Informasi kontak Anda (nama, alamat, email, nomor telepon)</li>
+            <li>Pernyataan bahwa Anda memiliki keyakinan dengan itikad baik bahwa penggunaan tersebut tidak diizinkan oleh pemilik hak cipta, agennya, atau oleh hukum</li>
+            <li>Pernyataan, yang dibuat di bawah ancaman hukuman atas sumpah palsu, bahwa informasi dalam pemberitahuan Anda akurat dan bahwa Anda adalah pemilik hak cipta atau berwenang untuk bertindak atas nama pemilik</li>
+            <li>Tanda tangan fisik atau elektronik Anda</li>
+        </ul>
+        <p>Kirimkan semua pemberitahuan terkait hak cipta ke: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="it" lang="it">
+<h1>Japa<span>Mala</span>Sol &mdash; Avviso di Copyright</h1>
+        <p class="date">In vigore da: March 2026</p>
+
+        <h2>Copyright</h2>
+        <p>&copy; 2026 MidMightBit Games. Tutti i diritti riservati.</p>
+        <p>JapaMalaSol è sviluppata e pubblicata da MidMightBit Games, con sede a Melbourne, VIC, Australia.</p>
+
+        <h2>Materiali Proprietari</h2>
+        <p>I seguenti elementi di JapaMalaSol costituiscono proprietà intellettuale esclusiva di MidMightBit Games e sono tutelati dalle leggi applicabili in materia di copyright e proprietà intellettuale:</p>
+        <ul>
+            <li>Tutto il codice sorgente dell'applicazione</li>
+            <li>Progettazione dell'interfaccia utente (UI), layout ed elementi visivi</li>
+            <li>Risorse visive, tra cui icone, elementi grafici e immagini</li>
+            <li>Organizzazione e presentazione della raccolta curata di mantra</li>
+            <li>Selezione e curatela delle citazioni di saggezza quotidiane</li>
+            <li>Tutti i testi originali, i contenuti redazionali e la documentazione</li>
+        </ul>
+        <p>Nessuna parte di tali materiali proprietari può essere riprodotta, distribuita, modificata, sottoposta a reverse engineering o utilizzata in alcuna opera derivata senza l'espressa autorizzazione scritta di MidMightBit Games.</p>
+
+        <h2>Contenuti Tradizionali</h2>
+        <p>I mantra inclusi in JapaMalaSol sono tratti da testi spirituali induisti tradizionali e sono di pubblico dominio. La specifica selezione, organizzazione, traslitterazione e presentazione di tali mantra all'interno dell'App costituiscono opera originale di MidMightBit Games.</p>
+
+        <h2>Attribuzioni dei Marchi</h2>
+        <p>I seguenti marchi appartengono ai rispettivi titolari e sono utilizzati nella presente applicazione e nella relativa documentazione esclusivamente a fini identificativi e descrittivi:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> è un marchio di Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> e <strong style="color: #ccc;">Saga</strong> sono marchi di Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> è associato al dispositivo Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> è sviluppato da Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> è un marchio di Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> e <strong style="color: #ccc;">Jetpack Compose</strong> sono marchi di Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> è un marchio della Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Assenza di Affiliazione</h2>
+        <p>JapaMalaSol e MidMightBit Games non sono affiliate a, approvate da o sponsorizzate da Solana Foundation, Solana Mobile Inc., Google LLC, la Kotlin Foundation o qualsiasi organizzazione religiosa, tempio o istituzione spirituale.</p>
+
+        <h2>Uso Consentito</h2>
+        <p>L'utilizzo di JapaMalaSol da parte dell'utente è disciplinato dai <a href="terms.html">Termini di Servizio</a>. L'utente può utilizzare l'applicazione soltanto nei modi espressamente consentiti da tali termini.</p>
+
+        <h2>DMCA &amp; Segnalazioni in Materia di Copyright</h2>
+        <p>Qualora si ritenga che un qualsiasi contenuto presente in JapaMalaSol violi il proprio copyright, si prega di contattarci fornendo le seguenti informazioni:</p>
+        <ul>
+            <li>Una descrizione dell'opera protetta da copyright che si ritiene violata</li>
+            <li>Una descrizione della collocazione, all'interno dell'applicazione, del materiale asseritamente lesivo</li>
+            <li>I propri recapiti (nome, indirizzo, e-mail, numero di telefono)</li>
+            <li>Una dichiarazione attestante di ritenere in buona fede che l'utilizzo non sia autorizzato dal titolare del copyright, dal suo agente o dalla legge</li>
+            <li>Una dichiarazione, resa sotto pena di falsa testimonianza, attestante che le informazioni contenute nella segnalazione sono accurate e che il segnalante è il titolare del copyright o è autorizzato ad agire per conto del titolare</li>
+            <li>La propria firma autografa o elettronica</li>
+        </ul>
+        <p>Inviare tutte le segnalazioni relative al copyright a: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="ja" lang="ja">
+<h1>Japa<span>Mala</span>Sol &mdash; 著作権表示</h1>
+        <p class="date">発効日: March 2026</p>
+
+        <h2>著作権</h2>
+        <p>&copy; 2026 MidMightBit Games. All rights reserved.</p>
+        <p>JapaMalaSol は、オーストラリア・ビクトリア州メルボルンに所在する MidMightBit Games が開発し公開しています。</p>
+
+        <h2>専有物</h2>
+        <p>JapaMalaSol の以下の要素は、MidMightBit Games の専有的な知的財産であり、適用される著作権法および知的財産法により保護されています。</p>
+        <ul>
+            <li>アプリケーションのすべてのソースコード</li>
+            <li>ユーザーインターフェース（UI）のデザイン、レイアウトおよび視覚的要素</li>
+            <li>アイコン、グラフィックおよび画像を含む視覚素材</li>
+            <li>編纂されたマントラライブラリの構成および提示方法</li>
+            <li>日々の智慧の言葉の選定および編纂</li>
+            <li>すべてのオリジナルのテキスト、文章およびドキュメント</li>
+        </ul>
+        <p>これらの専有物のいかなる部分も、MidMightBit Games の明示的な書面による許可なく、複製、頒布、改変、リバースエンジニアリングし、またはいかなる二次的著作物においても使用することはできません。</p>
+
+        <h2>伝統的コンテンツ</h2>
+        <p>JapaMalaSol に収録されているマントラは、伝統的なヒンドゥー教の聖典に由来するものであり、パブリックドメインに属します。本アプリ内におけるこれらのマントラの具体的な選定、構成、翻字および提示方法は、MidMightBit Games によるオリジナルの成果物です。</p>
+
+        <h2>商標の帰属</h2>
+        <p>以下の商標は、それぞれの所有者に帰属するものであり、本アプリケーションおよびその関連文書においては、識別および説明の目的にのみ使用されています。</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> は Solana Foundation の商標です。</li>
+            <li><strong style="color: #ccc;">Seeker</strong> および <strong style="color: #ccc;">Saga</strong> は Solana Mobile Inc. の商標です。</li>
+            <li><strong style="color: #ccc;">SGT（Seeker Genesis Token）</strong> は Solana Seeker デバイスに関連するものです。</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter（MWA）</strong> は Solana Mobile Inc. により開発されています。</li>
+            <li><strong style="color: #ccc;">Android</strong> は Google LLC の商標です。</li>
+            <li><strong style="color: #ccc;">Material Design</strong> および <strong style="color: #ccc;">Jetpack Compose</strong> は Google LLC の商標です。</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> は Kotlin Foundation の商標です。</li>
+        </ul>
+
+        <h2>提携関係の不存在</h2>
+        <p>JapaMalaSol および MidMightBit Games は、Solana Foundation、Solana Mobile Inc.、Google LLC、Kotlin Foundation、またはいかなる宗教団体、寺院もしくは霊的機関とも、提携関係になく、これらによる承認または後援も受けていません。</p>
+
+        <h2>許容される使用</h2>
+        <p>お客様による JapaMalaSol の使用は、<a href="terms.html">利用規約</a>に準拠します。お客様は、当該規約により明示的に許可された範囲においてのみ、本アプリケーションを使用することができます。</p>
+
+        <h2>DMCA &amp; 著作権に関するお問い合わせ</h2>
+        <p>JapaMalaSol 内のコンテンツがお客様の著作権を侵害しているとお考えの場合は、以下の情報を添えて当社までご連絡ください。</p>
+        <ul>
+            <li>侵害されたと主張される著作物の説明</li>
+            <li>侵害しているとされる素材が本アプリケーション内のどこに所在するかの説明</li>
+            <li>お客様の連絡先情報（氏名、住所、メールアドレス、電話番号）</li>
+            <li>当該使用が著作権者、その代理人または法律により許諾されていないと信じるに足る誠実な信念を有する旨の陳述</li>
+            <li>通知に記載された情報が正確であること、およびお客様が著作権者であるかまたは著作権者に代わって行為する権限を有することを、偽証罪の処罰を受けることを前提として述べる陳述</li>
+            <li>お客様の署名（自筆または電子的なもの）</li>
+        </ul>
+        <p>著作権に関するすべての通知は、以下までお送りください: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="ko" lang="ko">
+<h1>Japa<span>Mala</span>Sol &mdash; 저작권 고지</h1>
+        <p class="date">시행일: 2026년 3월</p>
+
+        <h2>저작권</h2>
+        <p>&copy; 2026 MidMightBit Games. All rights reserved.</p>
+        <p>JapaMalaSol은 호주 Melbourne, VIC에 소재한 MidMightBit Games가 개발 및 배포합니다.</p>
+
+        <h2>독점 자료</h2>
+        <p>JapaMalaSol의 다음 요소는 MidMightBit Games의 독점적 지식재산이며 관련 저작권법 및 지식재산권법에 의하여 보호됩니다.</p>
+        <ul>
+            <li>모든 애플리케이션 소스 코드</li>
+            <li>사용자 인터페이스(UI) 디자인, 레이아웃 및 시각적 요소</li>
+            <li>아이콘, 그래픽 및 이미지를 포함한 시각 자산</li>
+            <li>선별된 만트라 라이브러리의 구성 및 제시 방식</li>
+            <li>일일 지혜 문구의 선정 및 큐레이션</li>
+            <li>모든 원저작 텍스트, 문안 및 문서</li>
+        </ul>
+        <p>이러한 독점 자료의 어떠한 부분도 MidMightBit Games의 명시적인 서면 허락 없이 복제, 배포, 수정, 역설계되거나 어떠한 2차적 저작물에도 사용될 수 없습니다.</p>
+
+        <h2>전통 콘텐츠</h2>
+        <p>JapaMalaSol에 포함된 만트라는 전통 힌두 영적 문헌에서 인용된 것으로서 퍼블릭 도메인에 속합니다. 본 앱 내에서 이러한 만트라의 구체적인 선정, 구성, 음역 및 제시 방식은 MidMightBit Games의 원저작물입니다.</p>
+
+        <h2>상표 귀속</h2>
+        <p>다음 상표는 각 소유자의 재산이며, 본 애플리케이션 및 그 문서에서 오직 식별 및 설명의 목적으로만 사용됩니다.</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong>는 Solana Foundation의 상표입니다.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> 및 <strong style="color: #ccc;">Saga</strong>는 Solana Mobile Inc.의 상표입니다.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong>는 Solana Seeker 기기와 관련되어 있습니다.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong>는 Solana Mobile Inc.가 개발하였습니다.</li>
+            <li><strong style="color: #ccc;">Android</strong>는 Google LLC의 상표입니다.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> 및 <strong style="color: #ccc;">Jetpack Compose</strong>는 Google LLC의 상표입니다.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong>은 Kotlin Foundation의 상표입니다.</li>
+        </ul>
+
+        <h2>제휴 관계 없음</h2>
+        <p>JapaMalaSol 및 MidMightBit Games는 Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation 또는 어떠한 종교 단체, 사원, 영적 기관과도 제휴, 보증 또는 후원 관계에 있지 않습니다.</p>
+
+        <h2>허용되는 사용</h2>
+        <p>귀하의 JapaMalaSol 사용은 <a href="terms.html">서비스 이용약관</a>의 적용을 받습니다. 귀하는 해당 약관에서 명시적으로 허용하는 범위에서만 본 애플리케이션을 사용할 수 있습니다.</p>
+
+        <h2>DMCA &amp; 저작권 관련 문의</h2>
+        <p>JapaMalaSol 내의 콘텐츠가 귀하의 저작권을 침해한다고 판단하는 경우, 다음 정보를 포함하여 당사에 연락하여 주십시오.</p>
+        <ul>
+            <li>침해되었다고 주장하는 저작물에 대한 설명</li>
+            <li>침해로 주장되는 자료가 본 애플리케이션 내 어디에 위치하는지에 대한 설명</li>
+            <li>귀하의 연락처 정보(이름, 주소, 이메일, 전화번호)</li>
+            <li>해당 사용이 저작권자, 그 대리인 또는 법률에 의하여 허락된 것이 아니라고 선의로 믿고 있다는 진술</li>
+            <li>귀하의 통지에 포함된 정보가 정확하며 귀하가 저작권자이거나 저작권자를 대리할 권한이 있다는, 위증 시 처벌을 감수한다는 진술</li>
+            <li>귀하의 자필 또는 전자 서명</li>
+        </ul>
+        <p>모든 저작권 관련 통지는 다음으로 보내주십시오. <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="nl" lang="nl">
+<h1>Japa<span>Mala</span>Sol &mdash; Auteursrechtvermelding</h1>
+        <p class="date">Van kracht: March 2026</p>
+
+        <h2>Auteursrecht</h2>
+        <p>&copy; 2026 MidMightBit Games. Alle rechten voorbehouden.</p>
+        <p>JapaMalaSol wordt ontwikkeld en uitgegeven door MidMightBit Games, gevestigd in Melbourne, VIC, Australia.</p>
+
+        <h2>Eigendomsmateriaal</h2>
+        <p>De volgende onderdelen van JapaMalaSol zijn het exclusieve intellectuele eigendom van MidMightBit Games en worden beschermd door de toepasselijke wetgeving inzake auteursrecht en intellectuele eigendom:</p>
+        <ul>
+            <li>Alle broncode van de applicatie</li>
+            <li>Ontwerp, indelingen en visuele elementen van de gebruikersinterface (UI)</li>
+            <li>Visuele middelen, waaronder pictogrammen, afbeeldingen en beeldmateriaal</li>
+            <li>Ordening en presentatie van de samengestelde mantrabibliotheek</li>
+            <li>Selectie en samenstelling van de dagelijkse wijsheidscitaten</li>
+            <li>Alle originele tekst, teksten en documentatie</li>
+        </ul>
+        <p>Geen enkel deel van dit eigendomsmateriaal mag worden verveelvoudigd, verspreid, gewijzigd, aan reverse-engineering onderworpen of gebruikt in enig afgeleid werk zonder de uitdrukkelijke schriftelijke toestemming van MidMightBit Games.</p>
+
+        <h2>Traditionele inhoud</h2>
+        <p>De mantra's in JapaMalaSol zijn ontleend aan traditionele hindoeïstische spirituele teksten en bevinden zich in het publieke domein. De specifieke selectie, ordening, transliteratie en presentatie van deze mantra's binnen de App is origineel werk van MidMightBit Games.</p>
+
+        <h2>Handelsmerkvermeldingen</h2>
+        <p>De volgende handelsmerken zijn eigendom van hun respectieve eigenaren en worden in deze applicatie en de bijbehorende documentatie uitsluitend gebruikt ter identificatie en beschrijving:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> is een handelsmerk van Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> en <strong style="color: #ccc;">Saga</strong> zijn handelsmerken van Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> is verbonden aan het Solana Seeker-apparaat.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> is ontwikkeld door Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> is een handelsmerk van Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> en <strong style="color: #ccc;">Jetpack Compose</strong> zijn handelsmerken van Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> is een handelsmerk van de Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Geen banden</h2>
+        <p>JapaMalaSol en MidMightBit Games zijn niet verbonden aan, onderschreven door of gesponsord door Solana Foundation, Solana Mobile Inc., Google LLC, de Kotlin Foundation of enige religieuze organisatie, tempel of spirituele instelling.</p>
+
+        <h2>Toegestaan gebruik</h2>
+        <p>Uw gebruik van JapaMalaSol valt onder de <a href="terms.html">Servicevoorwaarden</a>. U mag de applicatie uitsluitend gebruiken zoals uitdrukkelijk toegestaan onder die voorwaarden.</p>
+
+        <h2>DMCA &amp; auteursrechtkwesties</h2>
+        <p>Als u van mening bent dat enige inhoud binnen JapaMalaSol inbreuk maakt op uw auteursrecht, neem dan contact met ons op met de volgende informatie:</p>
+        <ul>
+            <li>Een beschrijving van het auteursrechtelijk beschermde werk waarop volgens u inbreuk is gemaakt</li>
+            <li>Een beschrijving van waar het vermeend inbreukmakende materiaal zich binnen de applicatie bevindt</li>
+            <li>Uw contactgegevens (naam, adres, e-mailadres, telefoonnummer)</li>
+            <li>Een verklaring dat u te goeder trouw meent dat het gebruik niet is toegestaan door de auteursrechthebbende, diens vertegenwoordiger of de wet</li>
+            <li>Een verklaring, afgelegd op straffe van meineed, dat de informatie in uw melding juist is en dat u de auteursrechthebbende bent of bevoegd bent om namens de rechthebbende op te treden</li>
+            <li>Uw fysieke of elektronische handtekening</li>
+        </ul>
+        <p>Stuur alle auteursrechtgerelateerde meldingen naar: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="pl" lang="pl">
+<h1>Japa<span>Mala</span>Sol &mdash; Informacja o prawach autorskich</h1>
+        <p class="date">Obowiązuje od: March 2026</p>
+
+        <h2>Prawa autorskie</h2>
+        <p>&copy; 2026 MidMightBit Games. Wszelkie prawa zastrzeżone.</p>
+        <p>JapaMalaSol jest opracowywany i wydawany przez MidMightBit Games z siedzibą w Melbourne, VIC, Australia.</p>
+
+        <h2>Materiały objęte prawami własności</h2>
+        <p>Następujące elementy JapaMalaSol stanowią własność intelektualną MidMightBit Games i są chronione właściwymi przepisami o prawie autorskim i własności intelektualnej:</p>
+        <ul>
+            <li>Cały kod źródłowy aplikacji</li>
+            <li>Projekt interfejsu użytkownika (UI), układy i elementy wizualne</li>
+            <li>Zasoby wizualne, w tym ikony, grafiki i obrazy</li>
+            <li>Organizacja i prezentacja wyselekcjonowanej biblioteki mantr</li>
+            <li>Dobór i kuracja codziennych cytatów mądrości</li>
+            <li>Wszystkie oryginalne teksty, treści redakcyjne i dokumentacja</li>
+        </ul>
+        <p>Żadna część tych materiałów objętych prawami własności nie może być powielana, rozpowszechniana, modyfikowana, poddawana inżynierii wstecznej ani wykorzystywana w jakimkolwiek utworze zależnym bez wyraźnej pisemnej zgody MidMightBit Games.</p>
+
+        <h2>Treści tradycyjne</h2>
+        <p>Mantry zawarte w JapaMalaSol pochodzą z tradycyjnych hinduskich tekstów duchowych i należą do domeny publicznej. Konkretny dobór, organizacja, transliteracja i prezentacja tych mantr w Aplikacji stanowią oryginalne dzieło MidMightBit Games.</p>
+
+        <h2>Informacje o znakach towarowych</h2>
+        <p>Poniższe znaki towarowe stanowią własność ich odpowiednich właścicieli i są używane w tej aplikacji oraz w jej dokumentacji wyłącznie w celach identyfikacyjnych i opisowych:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> jest znakiem towarowym Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> i <strong style="color: #ccc;">Saga</strong> są znakami towarowymi Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> jest powiązany z urządzeniem Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> jest opracowywany przez Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> jest znakiem towarowym Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> i <strong style="color: #ccc;">Jetpack Compose</strong> są znakami towarowymi Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> jest znakiem towarowym Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Brak powiązań</h2>
+        <p>JapaMalaSol ani MidMightBit Games nie są powiązane z Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation ani z jakąkolwiek organizacją religijną, świątynią czy instytucją duchową, ani nie są przez nie wspierane lub sponsorowane.</p>
+
+        <h2>Dozwolone użycie</h2>
+        <p>Korzystanie przez Ciebie z JapaMalaSol podlega <a href="terms.html">Regulaminowi</a>. Możesz korzystać z aplikacji wyłącznie w zakresie wyraźnie dozwolonym przez ten Regulamin.</p>
+
+        <h2>DMCA &amp; kwestie praw autorskich</h2>
+        <p>Jeśli uważasz, że jakakolwiek treść w JapaMalaSol narusza Twoje prawa autorskie, skontaktuj się z nami, podając następujące informacje:</p>
+        <ul>
+            <li>Opis utworu chronionego prawem autorskim, który Twoim zdaniem został naruszony</li>
+            <li>Opis miejsca w aplikacji, w którym znajduje się rzekomo naruszający materiał</li>
+            <li>Twoje dane kontaktowe (imię i nazwisko, adres, e-mail, numer telefonu)</li>
+            <li>Oświadczenie, że działasz w dobrej wierze, będąc przekonanym, iż takie użycie nie jest autoryzowane przez właściciela praw autorskich, jego przedstawiciela ani przez prawo</li>
+            <li>Oświadczenie, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań, że informacje zawarte w Twoim zgłoszeniu są prawdziwe oraz że jesteś właścicielem praw autorskich lub jesteś upoważniony do działania w imieniu właściciela</li>
+            <li>Twój podpis własnoręczny lub elektroniczny</li>
+        </ul>
+        <p>Wszelkie zawiadomienia dotyczące praw autorskich prosimy przesyłać na adres: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="pt-BR" lang="pt-BR">
+<h1>Japa<span>Mala</span>Sol &mdash; Aviso de Direitos Autorais</h1>
+        <p class="date">Vigência: March 2026</p>
+
+        <h2>Direitos Autorais</h2>
+        <p>&copy; 2026 MidMightBit Games. Todos os direitos reservados.</p>
+        <p>O JapaMalaSol é desenvolvido e publicado pela MidMightBit Games, localizada em Melbourne, VIC, Australia.</p>
+
+        <h2>Materiais Proprietários</h2>
+        <p>Os seguintes elementos do JapaMalaSol são propriedade intelectual proprietária da MidMightBit Games e são protegidos pelas leis de direitos autorais e de propriedade intelectual aplicáveis:</p>
+        <ul>
+            <li>Todo o código-fonte do aplicativo</li>
+            <li>Design da interface do usuário (UI), layouts e elementos visuais</li>
+            <li>Ativos visuais, incluindo ícones, gráficos e imagens</li>
+            <li>Organização e apresentação da biblioteca curada de mantras</li>
+            <li>Seleção e curadoria das citações diárias de sabedoria</li>
+            <li>Todo o texto original, redação e documentação</li>
+        </ul>
+        <p>Nenhuma parte destes materiais proprietários pode ser reproduzida, distribuída, modificada, submetida a engenharia reversa ou usada em qualquer obra derivada sem a permissão expressa por escrito da MidMightBit Games.</p>
+
+        <h2>Conteúdo Tradicional</h2>
+        <p>Os mantras incluídos no JapaMalaSol são extraídos de textos espirituais hindus tradicionais e estão em domínio público. A seleção, a organização, a transliteração e a apresentação específicas desses mantras dentro do Aplicativo são obra original da MidMightBit Games.</p>
+
+        <h2>Atribuições de Marcas Registradas</h2>
+        <p>As marcas registradas a seguir são propriedade de seus respectivos titulares e são usadas neste aplicativo e em sua documentação exclusivamente para fins de identificação e descrição:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> é uma marca registrada da Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> e <strong style="color: #ccc;">Saga</strong> são marcas registradas da Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> está associado ao dispositivo Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> é desenvolvido pela Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> é uma marca registrada da Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> e <strong style="color: #ccc;">Jetpack Compose</strong> são marcas registradas da Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> é uma marca registrada da Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Ausência de Afiliação</h2>
+        <p>O JapaMalaSol e a MidMightBit Games não são afiliados, endossados ou patrocinados pela Solana Foundation, pela Solana Mobile Inc., pela Google LLC, pela Kotlin Foundation ou por qualquer organização religiosa, templo ou instituição espiritual.</p>
+
+        <h2>Uso Permitido</h2>
+        <p>Seu uso do JapaMalaSol é regido pelos <a href="terms.html">Termos de Serviço</a>. Você pode usar o aplicativo apenas conforme expressamente permitido por esses termos.</p>
+
+        <h2>DMCA &amp; Questões de Direitos Autorais</h2>
+        <p>Se você acredita que algum conteúdo do JapaMalaSol viola seus direitos autorais, entre em contato conosco com as seguintes informações:</p>
+        <ul>
+            <li>Uma descrição da obra protegida por direitos autorais que você alega ter sido violada</li>
+            <li>Uma descrição de onde o material supostamente infrator está localizado dentro do aplicativo</li>
+            <li>Suas informações de contato (nome, endereço, e-mail, número de telefone)</li>
+            <li>Uma declaração de que você tem a convicção de boa-fé de que o uso não é autorizado pelo titular dos direitos autorais, seu agente ou pela lei</li>
+            <li>Uma declaração, feita sob pena de perjúrio, de que as informações da sua notificação são precisas e de que você é o titular dos direitos autorais ou está autorizado a agir em nome do titular</li>
+            <li>Sua assinatura física ou eletrônica</li>
+        </ul>
+        <p>Envie todas as notificações relacionadas a direitos autorais para: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="ro" lang="ro">
+<h1>Japa<span>Mala</span>Sol &mdash; Notă privind Drepturile de Autor</h1>
+        <p class="date">În vigoare: March 2026</p>
+
+        <h2>Drepturi de autor</h2>
+        <p>&copy; 2026 MidMightBit Games. Toate drepturile rezervate.</p>
+        <p>JapaMalaSol este dezvoltată și publicată de MidMightBit Games, cu sediul în Melbourne, VIC, Australia.</p>
+
+        <h2>Materiale proprietare</h2>
+        <p>Următoarele elemente ale aplicației JapaMalaSol constituie proprietatea intelectuală exclusivă a MidMightBit Games și sunt protejate de legile aplicabile privind drepturile de autor și proprietatea intelectuală:</p>
+        <ul>
+            <li>Întregul cod sursă al aplicației</li>
+            <li>Designul interfeței cu utilizatorul (UI), machetele și elementele vizuale</li>
+            <li>Resursele vizuale, inclusiv pictogramele, grafica și imaginile</li>
+            <li>Organizarea și prezentarea bibliotecii selectate de mantre</li>
+            <li>Selecția și curatoria citatelor zilnice de înțelepciune</li>
+            <li>Toate textele originale, conținutul redacțional și documentația</li>
+        </ul>
+        <p>Nicio parte din aceste materiale proprietare nu poate fi reprodusă, distribuită, modificată, supusă ingineriei inverse sau utilizată în vreo operă derivată fără permisiunea scrisă expresă a MidMightBit Games.</p>
+
+        <h2>Conținut tradițional</h2>
+        <p>Mantrele incluse în JapaMalaSol provin din texte spirituale hinduse tradiționale și se află în domeniul public. Selecția, organizarea, transliterarea și prezentarea specifică a acestor mantre în cadrul Aplicației reprezintă o operă originală a MidMightBit Games.</p>
+
+        <h2>Atribuiri de mărci comerciale</h2>
+        <p>Următoarele mărci comerciale sunt proprietatea deținătorilor lor respectivi și sunt utilizate în această aplicație și în documentația sa exclusiv în scopuri de identificare și descriere:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> este o marcă comercială a Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> și <strong style="color: #ccc;">Saga</strong> sunt mărci comerciale ale Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> este asociat cu dispozitivul Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> este dezvoltat de Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> este o marcă comercială a Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> și <strong style="color: #ccc;">Jetpack Compose</strong> sunt mărci comerciale ale Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> este o marcă comercială a Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Lipsa afilierii</h2>
+        <p>JapaMalaSol și MidMightBit Games nu sunt afiliate cu, aprobate de sau sponsorizate de Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation sau de vreo organizație religioasă, templu sau instituție spirituală.</p>
+
+        <h2>Utilizare permisă</h2>
+        <p>Utilizarea de către dumneavoastră a aplicației JapaMalaSol este guvernată de <a href="terms.html">Termenii de Serviciu</a>. Puteți utiliza aplicația numai în modul permis în mod expres de acei termeni.</p>
+
+        <h2>DMCA &amp; Aspecte privind drepturile de autor</h2>
+        <p>Dacă considerați că vreun conținut din JapaMalaSol vă încalcă drepturile de autor, vă rugăm să ne contactați cu următoarele informații:</p>
+        <ul>
+            <li>O descriere a operei protejate prin drepturi de autor despre care susțineți că a fost încălcată</li>
+            <li>O descriere a locului în care se află materialul presupus a fi contrafăcut în cadrul aplicației</li>
+            <li>Datele dumneavoastră de contact (nume, adresă, e-mail, număr de telefon)</li>
+            <li>O declarație că aveți convingerea de bună-credință că utilizarea nu este autorizată de titularul drepturilor de autor, de agentul acestuia sau de lege</li>
+            <li>O declarație, dată sub sancțiunea legii privind sperjurul, că informațiile din notificarea dumneavoastră sunt exacte și că sunteți titularul drepturilor de autor sau sunteți autorizat să acționați în numele titularului</li>
+            <li>Semnătura dumneavoastră fizică sau electronică</li>
+        </ul>
+        <p>Trimiteți toate notificările legate de drepturile de autor la: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="ru" lang="ru">
+<h1>Japa<span>Mala</span>Sol &mdash; Уведомление об авторских правах</h1>
+        <p class="date">Действует с: March 2026</p>
+
+        <h2>Авторские права</h2>
+        <p>&copy; 2026 MidMightBit Games. Все права защищены.</p>
+        <p>JapaMalaSol разработано и издано компанией MidMightBit Games, расположенной в Melbourne, VIC, Australia.</p>
+
+        <h2>Проприетарные материалы</h2>
+        <p>Следующие элементы JapaMalaSol являются проприетарной интеллектуальной собственностью MidMightBit Games и защищены применимым законодательством об авторском праве и интеллектуальной собственности:</p>
+        <ul>
+            <li>Весь исходный код приложения</li>
+            <li>Дизайн пользовательского интерфейса (UI), макеты и визуальные элементы</li>
+            <li>Визуальные материалы, включая иконки, графику и изображения</li>
+            <li>Организация и представление кураторской библиотеки мантр</li>
+            <li>Отбор и курирование ежедневных цитат мудрости</li>
+            <li>Все оригинальные тексты, формулировки и документация</li>
+        </ul>
+        <p>Никакая часть этих проприетарных материалов не может быть воспроизведена, распространена, изменена, подвергнута обратной разработке или использована в каком-либо производном произведении без прямого письменного разрешения MidMightBit Games.</p>
+
+        <h2>Традиционный контент</h2>
+        <p>Мантры, включённые в JapaMalaSol, взяты из традиционных индуистских духовных текстов и находятся в общественном достоянии. Конкретный отбор, организация, транслитерация и представление этих мантр в Приложении являются оригинальной работой MidMightBit Games.</p>
+
+        <h2>Указания на товарные знаки</h2>
+        <p>Следующие товарные знаки являются собственностью их соответствующих владельцев и используются в этом приложении и его документации исключительно в целях идентификации и описания:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> является товарным знаком Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> и <strong style="color: #ccc;">Saga</strong> являются товарными знаками Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> связан с устройством Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> разработан Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> является товарным знаком Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> и <strong style="color: #ccc;">Jetpack Compose</strong> являются товарными знаками Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> является товарным знаком Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Отсутствие аффилированности</h2>
+        <p>JapaMalaSol и MidMightBit Games не аффилированы с Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation или какой-либо религиозной организацией, храмом либо духовным учреждением, не одобрены и не спонсируются ими.</p>
+
+        <h2>Разрешённое использование</h2>
+        <p>Ваше использование JapaMalaSol регулируется <a href="terms.html">Условиями обслуживания</a>. Вы можете использовать приложение только в объёме, прямо разрешённом этими условиями.</p>
+
+        <h2>DMCA &amp; вопросы авторского права</h2>
+        <p>Если вы считаете, что какой-либо контент в JapaMalaSol нарушает ваши авторские права, пожалуйста, свяжитесь с нами и предоставьте следующую информацию:</p>
+        <ul>
+            <li>Описание произведения, охраняемого авторским правом, права на которое, как вы утверждаете, были нарушены</li>
+            <li>Описание того, где именно в приложении находится предположительно нарушающий права материал</li>
+            <li>Вашу контактную информацию (имя, адрес, электронная почта, номер телефона)</li>
+            <li>Заявление о том, что вы добросовестно полагаете, что использование не разрешено правообладателем, его агентом или законом</li>
+            <li>Заявление, сделанное под страхом наказания за лжесвидетельство, о том, что информация в вашем уведомлении является достоверной и что вы являетесь правообладателем либо уполномочены действовать от имени правообладателя</li>
+            <li>Вашу физическую или электронную подпись</li>
+        </ul>
+        <p>Направляйте все уведомления, связанные с авторским правом, по адресу: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="sv" lang="sv">
+<h1>Japa<span>Mala</span>Sol &mdash; Upphovsrättsmeddelande</h1>
+        <p class="date">Gäller från: March 2026</p>
+
+        <h2>Upphovsrätt</h2>
+        <p>&copy; 2026 MidMightBit Games. Med ensamrätt.</p>
+        <p>JapaMalaSol utvecklas och ges ut av MidMightBit Games, beläget i Melbourne, VIC, Australia.</p>
+
+        <h2>Proprietärt material</h2>
+        <p>Följande delar av JapaMalaSol utgör MidMightBit Games proprietära immateriella rättigheter och skyddas av tillämplig upphovsrättslagstiftning och immaterialrättslig lagstiftning:</p>
+        <ul>
+            <li>All källkod till applikationen</li>
+            <li>Användargränssnittets (UI) design, layouter och visuella element</li>
+            <li>Visuella tillgångar inklusive ikoner, grafik och bildmaterial</li>
+            <li>Det kurerade mantrabibliotekets organisation och presentation</li>
+            <li>Urval och kuratering av dagliga visdomscitat</li>
+            <li>All originaltext, alla texter och all dokumentation</li>
+        </ul>
+        <p>Ingen del av detta proprietära material får mångfaldigas, distribueras, ändras, bakåtkompileras eller användas i något bearbetat verk utan uttryckligt skriftligt tillstånd från MidMightBit Games.</p>
+
+        <h2>Traditionellt innehåll</h2>
+        <p>De mantran som ingår i JapaMalaSol är hämtade från traditionella hinduiska andliga texter och är allmän egendom. Det specifika urvalet, organisationen, transkriberingen och presentationen av dessa mantran i Appen är originalarbete av MidMightBit Games.</p>
+
+        <h2>Varumärkesangivelser</h2>
+        <p>Följande varumärken tillhör sina respektive ägare och används i denna applikation och dess dokumentation uteslutande i identifierande och beskrivande syfte:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> är ett varumärke som tillhör Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> och <strong style="color: #ccc;">Saga</strong> är varumärken som tillhör Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> är förknippat med enheten Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> är utvecklad av Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> är ett varumärke som tillhör Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> och <strong style="color: #ccc;">Jetpack Compose</strong> är varumärken som tillhör Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> är ett varumärke som tillhör Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Ingen anknytning</h2>
+        <p>JapaMalaSol och MidMightBit Games har ingen anknytning till och stöds eller sponsras inte av Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation eller någon religiös organisation, något tempel eller någon andlig institution.</p>
+
+        <h2>Tillåten användning</h2>
+        <p>Din användning av JapaMalaSol regleras av <a href="terms.html">användarvillkoren</a>. Du får endast använda applikationen på det sätt som uttryckligen tillåts enligt dessa villkor.</p>
+
+        <h2>DMCA &amp; upphovsrättsfrågor</h2>
+        <p>Om du anser att något innehåll i JapaMalaSol gör intrång i din upphovsrätt, vänligen kontakta oss med följande information:</p>
+        <ul>
+            <li>En beskrivning av det upphovsrättsskyddade verk som du hävdar har utsatts för intrång</li>
+            <li>En beskrivning av var i applikationen det påstått intrångsgörande materialet finns</li>
+            <li>Dina kontaktuppgifter (namn, adress, e-post, telefonnummer)</li>
+            <li>Ett uttalande om att du i god tro anser att användningen inte är godkänd av upphovsrättsinnehavaren, dennes ombud eller lagen</li>
+            <li>Ett uttalande, avgivet under straffansvar för mened, om att informationen i ditt meddelande är korrekt och att du är upphovsrättsinnehavaren eller har behörighet att agera för innehavarens räkning</li>
+            <li>Din fysiska eller elektroniska underskrift</li>
+        </ul>
+        <p>Skicka alla upphovsrättsrelaterade meddelanden till: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="th" lang="th">
+<h1>Japa<span>Mala</span>Sol &mdash; ประกาศลิขสิทธิ์</h1>
+        <p class="date">มีผลบังคับใช้: March 2026</p>
+
+        <h2>ลิขสิทธิ์</h2>
+        <p>&copy; 2026 MidMightBit Games สงวนลิขสิทธิ์ทุกประการ</p>
+        <p>JapaMalaSol พัฒนาและเผยแพร่โดย MidMightBit Games ซึ่งตั้งอยู่ที่ Melbourne, VIC, Australia</p>
+
+        <h2>ทรัพย์สินที่มีกรรมสิทธิ์</h2>
+        <p>องค์ประกอบต่อไปนี้ของ JapaMalaSol เป็นทรัพย์สินทางปัญญาอันมีกรรมสิทธิ์ของ MidMightBit Games และได้รับความคุ้มครองตามกฎหมายลิขสิทธิ์และกฎหมายทรัพย์สินทางปัญญาที่ใช้บังคับ:</p>
+        <ul>
+            <li>ซอร์สโค้ดทั้งหมดของแอปพลิเคชัน</li>
+            <li>การออกแบบส่วนติดต่อผู้ใช้ (UI) เลย์เอาต์ และองค์ประกอบด้านภาพ</li>
+            <li>ทรัพย์สินด้านภาพ รวมถึงไอคอน กราฟิก และภาพประกอบ</li>
+            <li>การจัดหมวดหมู่และการนำเสนอคลังมนตร์ที่คัดสรรแล้ว</li>
+            <li>การคัดเลือกและการคัดสรรข้อคิดแห่งปัญญาประจำวัน</li>
+            <li>ข้อความต้นฉบับ ถ้อยคำ และเอกสารประกอบทั้งหมด</li>
+        </ul>
+        <p>ห้ามทำซ้ำ เผยแพร่ ดัดแปลง ทำวิศวกรรมย้อนกลับ หรือนำส่วนใดส่วนหนึ่งของทรัพย์สินอันมีกรรมสิทธิ์เหล่านี้ไปใช้ในงานดัดแปลงใด ๆ โดยปราศจากการอนุญาตเป็นลายลักษณ์อักษรอย่างชัดแจ้งจาก MidMightBit Games</p>
+
+        <h2>เนื้อหาดั้งเดิม</h2>
+        <p>มนตร์ที่รวมอยู่ใน JapaMalaSol นำมาจากคัมภีร์ทางจิตวิญญาณของฮินดูดั้งเดิม และอยู่ในสาธารณสมบัติ การคัดเลือก การจัดหมวดหมู่ การถอดอักษร และการนำเสนอมนตร์เหล่านี้ภายในแอปโดยเฉพาะ เป็นผลงานต้นฉบับของ MidMightBit Games</p>
+
+        <h2>การรับรองเครื่องหมายการค้า</h2>
+        <p>เครื่องหมายการค้าต่อไปนี้เป็นทรัพย์สินของเจ้าของแต่ละราย และถูกใช้ในแอปพลิเคชันนี้และเอกสารประกอบเพื่อวัตถุประสงค์ในการระบุและอธิบายเท่านั้น:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> เป็นเครื่องหมายการค้าของ Solana Foundation</li>
+            <li><strong style="color: #ccc;">Seeker</strong> และ <strong style="color: #ccc;">Saga</strong> เป็นเครื่องหมายการค้าของ Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> เกี่ยวข้องกับอุปกรณ์ Solana Seeker</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> พัฒนาโดย Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> เป็นเครื่องหมายการค้าของ Google LLC</li>
+            <li><strong style="color: #ccc;">Material Design</strong> และ <strong style="color: #ccc;">Jetpack Compose</strong> เป็นเครื่องหมายการค้าของ Google LLC</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> เป็นเครื่องหมายการค้าของ Kotlin Foundation</li>
+        </ul>
+
+        <h2>ไม่มีความเกี่ยวข้อง</h2>
+        <p>JapaMalaSol และ MidMightBit Games ไม่มีความเกี่ยวข้องกับ ไม่ได้รับการรับรองจาก และไม่ได้รับการสนับสนุนจาก Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation หรือองค์กรทางศาสนา วัด หรือสถาบันทางจิตวิญญาณใด ๆ</p>
+
+        <h2>การใช้งานที่ได้รับอนุญาต</h2>
+        <p>การใช้งาน JapaMalaSol ของท่านอยู่ภายใต้บังคับของ<a href="terms.html">ข้อกำหนดการให้บริการ</a> ท่านสามารถใช้แอปพลิเคชันได้เพียงเท่าที่ได้รับอนุญาตโดยชัดแจ้งภายใต้ข้อกำหนดดังกล่าวเท่านั้น</p>
+
+        <h2>DMCA &amp; ข้อกังวลด้านลิขสิทธิ์</h2>
+        <p>หากท่านเชื่อว่าเนื้อหาใด ๆ ภายใน JapaMalaSol ละเมิดลิขสิทธิ์ของท่าน โปรดติดต่อเราพร้อมข้อมูลดังต่อไปนี้:</p>
+        <ul>
+            <li>คำอธิบายงานอันมีลิขสิทธิ์ที่ท่านอ้างว่าถูกละเมิด</li>
+            <li>คำอธิบายว่าเนื้อหาที่ถูกกล่าวหาว่าละเมิดนั้นอยู่ที่ใดภายในแอปพลิเคชัน</li>
+            <li>ข้อมูลติดต่อของท่าน (ชื่อ ที่อยู่ อีเมล หมายเลขโทรศัพท์)</li>
+            <li>คำแถลงว่าท่านเชื่อโดยสุจริตว่าการใช้งานดังกล่าวไม่ได้รับอนุญาตจากเจ้าของลิขสิทธิ์ ตัวแทนของเจ้าของลิขสิทธิ์ หรือกฎหมาย</li>
+            <li>คำแถลงซึ่งทำขึ้นภายใต้บทกำหนดโทษฐานเบิกความเท็จ ว่าข้อมูลในหนังสือแจ้งของท่านถูกต้อง และท่านเป็นเจ้าของลิขสิทธิ์หรือได้รับอนุญาตให้ดำเนินการแทนเจ้าของลิขสิทธิ์</li>
+            <li>ลายมือชื่อของท่านในรูปแบบกายภาพหรืออิเล็กทรอนิกส์</li>
+        </ul>
+        <p>โปรดส่งหนังสือแจ้งที่เกี่ยวข้องกับลิขสิทธิ์ทั้งหมดไปที่: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="tr" lang="tr">
+<h1>Japa<span>Mala</span>Sol &mdash; Telif Hakkı Bildirimi</h1>
+        <p class="date">Yürürlük Tarihi: March 2026</p>
+
+        <h2>Telif Hakkı</h2>
+        <p>&copy; 2026 MidMightBit Games. Tüm hakları saklıdır.</p>
+        <p>JapaMalaSol, Melbourne, VIC, Australia'da bulunan MidMightBit Games tarafından geliştirilmekte ve yayımlanmaktadır.</p>
+
+        <h2>Tescilli Materyaller</h2>
+        <p>JapaMalaSol'un aşağıdaki unsurları MidMightBit Games'in tescilli fikrî mülkiyetidir ve yürürlükteki telif hakkı ile fikrî mülkiyet yasalarıyla korunmaktadır:</p>
+        <ul>
+            <li>Tüm uygulama kaynak kodu</li>
+            <li>Kullanıcı arayüzü (UI) tasarımı, düzenleri ve görsel unsurları</li>
+            <li>Simgeler, grafikler ve imgeler dâhil olmak üzere görsel varlıklar</li>
+            <li>Derlenmiş mantra kütüphanesinin düzeni ve sunumu</li>
+            <li>Günlük hikmet sözü seçkisi ve derlemesi</li>
+            <li>Tüm özgün metin, içerik ve belgeler</li>
+        </ul>
+        <p>Bu tescilli materyallerin hiçbir kısmı, MidMightBit Games'in açık yazılı izni olmaksızın çoğaltılamaz, dağıtılamaz, değiştirilemez, tersine mühendisliğe tabi tutulamaz veya herhangi bir türev çalışmada kullanılamaz.</p>
+
+        <h2>Geleneksel İçerik</h2>
+        <p>JapaMalaSol'da yer alan mantralar geleneksel Hindu manevi metinlerinden alınmıştır ve kamuya açık alandadır. Bu mantraların Uygulama içindeki belirli seçkisi, düzeni, transliterasyonu ve sunumu MidMightBit Games'in özgün çalışmasıdır.</p>
+
+        <h2>Ticari Marka Atıfları</h2>
+        <p>Aşağıdaki ticari markalar ilgili sahiplerinin mülkiyetindedir ve bu uygulamada ve belgelerinde yalnızca tanımlama ve betimleme amacıyla kullanılmaktadır:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong>, Solana Foundation'ın ticari markasıdır.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> ve <strong style="color: #ccc;">Saga</strong>, Solana Mobile Inc.'in ticari markalarıdır.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong>, Solana Seeker cihazıyla ilişkilidir.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong>, Solana Mobile Inc. tarafından geliştirilmektedir.</li>
+            <li><strong style="color: #ccc;">Android</strong>, Google LLC'nin ticari markasıdır.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> ve <strong style="color: #ccc;">Jetpack Compose</strong>, Google LLC'nin ticari markalarıdır.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong>, Kotlin Foundation'ın ticari markasıdır.</li>
+        </ul>
+
+        <h2>Bağlantı Bulunmaması</h2>
+        <p>JapaMalaSol ve MidMightBit Games; Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation ya da herhangi bir dinî kuruluş, tapınak veya manevi kurum ile bağlantılı değildir, bunlar tarafından onaylanmamakta veya desteklenmemektedir.</p>
+
+        <h2>İzin Verilen Kullanım</h2>
+        <p>JapaMalaSol'u kullanımınız <a href="terms.html">Hizmet Şartlarına</a> tabidir. Uygulamayı yalnızca söz konusu şartlar kapsamında açıkça izin verildiği şekilde kullanabilirsiniz.</p>
+
+        <h2>DMCA &amp; Telif Hakkı Talepleri</h2>
+        <p>JapaMalaSol içindeki herhangi bir içeriğin telif hakkınızı ihlal ettiğine inanıyorsanız, lütfen aşağıdaki bilgilerle bizimle iletişime geçin:</p>
+        <ul>
+            <li>İhlal edildiğini iddia ettiğiniz telif hakkıyla korunan eserin bir açıklaması</li>
+            <li>İhlal ettiği iddia edilen materyalin uygulama içinde nerede bulunduğuna dair bir açıklama</li>
+            <li>İletişim bilgileriniz (ad, adres, e-posta, telefon numarası)</li>
+            <li>Söz konusu kullanımın telif hakkı sahibi, temsilcisi veya hukuk tarafından yetkilendirilmediğine dair iyi niyetli bir inancınız olduğuna ilişkin bir beyan</li>
+            <li>Bildiriminizdeki bilgilerin doğru olduğuna ve telif hakkı sahibi olduğunuza ya da sahibi adına hareket etmeye yetkili olduğunuza dair, yalan beyan cezası altında yapılmış bir beyan</li>
+            <li>Islak veya elektronik imzanız</li>
+        </ul>
+        <p>Telif hakkıyla ilgili tüm bildirimleri şu adrese gönderin: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="uk" lang="uk">
+<h1>Japa<span>Mala</span>Sol &mdash; Повідомлення про авторські права</h1>
+        <p class="date">Чинне з: March 2026</p>
+
+        <h2>Авторське право</h2>
+        <p>&copy; 2026 MidMightBit Games. Усі права захищено.</p>
+        <p>JapaMalaSol розроблено та опубліковано компанією MidMightBit Games, що розташована в Melbourne, VIC, Australia.</p>
+
+        <h2>Матеріали, що є нашою власністю</h2>
+        <p>Наведені нижче елементи JapaMalaSol є інтелектуальною власністю MidMightBit Games і захищені чинним законодавством про авторське право та інтелектуальну власність:</p>
+        <ul>
+            <li>Увесь вихідний код застосунку</li>
+            <li>Дизайн користувацького інтерфейсу (UI), макети та візуальні елементи</li>
+            <li>Візуальні матеріали, зокрема піктограми, графіка та зображення</li>
+            <li>Упорядкування та подання кураторської бібліотеки мантр</li>
+            <li>Добір і кураторство щоденних цитат мудрості</li>
+            <li>Усі оригінальні тексти, редакційні матеріали та документація</li>
+        </ul>
+        <p>Жодна частина цих матеріалів, що є нашою власністю, не може бути відтворена, поширена, змінена, піддана зворотній розробці або використана в будь-якому похідному творі без прямого письмового дозволу MidMightBit Games.</p>
+
+        <h2>Традиційний вміст</h2>
+        <p>Мантри, включені до JapaMalaSol, походять із традиційних індуїстських духовних текстів і перебувають у суспільному надбанні. Конкретний добір, упорядкування, транслітерація та подання цих мантр у Застосунку є оригінальним твором MidMightBit Games.</p>
+
+        <h2>Атрибуція торговельних марок</h2>
+        <p>Наведені нижче торговельні марки є власністю відповідних правовласників і використовуються в цьому застосунку та його документації виключно з метою ідентифікації та опису:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> є торговельною маркою Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> і <strong style="color: #ccc;">Saga</strong> є торговельними марками Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> пов'язаний із пристроєм Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> розроблено Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> є торговельною маркою Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> і <strong style="color: #ccc;">Jetpack Compose</strong> є торговельними марками Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> є торговельною маркою Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Відсутність афілійованості</h2>
+        <p>JapaMalaSol і MidMightBit Games не афілійовані з Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation чи будь-якою релігійною організацією, храмом або духовною установою, не схвалені та не спонсоруються ними.</p>
+
+        <h2>Дозволене використання</h2>
+        <p>Ваше використання JapaMalaSol регулюється <a href="terms.html">Умовами надання послуг</a>. Ви можете використовувати застосунок лише в межах, прямо дозволених цими умовами.</p>
+
+        <h2>DMCA &amp; питання авторського права</h2>
+        <p>Якщо ви вважаєте, що будь-який вміст у JapaMalaSol порушує ваші авторські права, будь ласка, зв'яжіться з нами та надайте таку інформацію:</p>
+        <ul>
+            <li>Опис твору, захищеного авторським правом, права на який, як ви стверджуєте, було порушено</li>
+            <li>Опис місця розташування нібито порушливого матеріалу в застосунку</li>
+            <li>Ваші контактні дані (ім'я, адреса, електронна пошта, номер телефону)</li>
+            <li>Заяву про те, що ви добросовісно вважаєте, що таке використання не дозволене власником авторського права, його агентом або законом</li>
+            <li>Заяву, зроблену під страхом відповідальності за неправдиві свідчення, про те, що інформація у вашому повідомленні є достовірною і що ви є власником авторського права або уповноважені діяти від імені власника</li>
+            <li>Ваш власноручний або електронний підпис</li>
+        </ul>
+        <p>Надсилайте всі повідомлення, пов'язані з авторським правом, на адресу: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="ur" lang="ur" dir="rtl">
+<h1>Japa<span>Mala</span>Sol &mdash; کاپی رائٹ نوٹس</h1>
+        <p class="date">نافذ العمل: March 2026</p>
+
+        <h2>کاپی رائٹ</h2>
+        <p>&copy; 2026 MidMightBit Games۔ جملہ حقوق محفوظ ہیں۔</p>
+        <p>JapaMalaSol کو MidMightBit Games نے تیار اور شائع کیا ہے، جو Melbourne, VIC, Australia میں واقع ہے۔</p>
+
+        <h2>ملکیتی مواد</h2>
+        <p>JapaMalaSol کے درج ذیل عناصر MidMightBit Games کی ملکیتی دانشورانہ املاک ہیں اور قابلِ اطلاق کاپی رائٹ اور دانشورانہ املاک کے قوانین کے تحت محفوظ ہیں:</p>
+        <ul>
+            <li>ایپلی کیشن کا تمام سورس کوڈ</li>
+            <li>یوزر انٹرفیس (UI) کا ڈیزائن، لے آؤٹس، اور بصری عناصر</li>
+            <li>بصری اثاثے بشمول آئیکنز، گرافکس، اور تصاویر</li>
+            <li>مرتب کردہ منتر لائبریری کی ترتیب اور پیشکش</li>
+            <li>روزانہ کے حکمت بھرے اقتباسات کا انتخاب اور ترتیب</li>
+            <li>تمام اصل متن، عبارت، اور دستاویزات</li>
+        </ul>
+        <p>MidMightBit Games کی صریح تحریری اجازت کے بغیر ان ملکیتی مواد کے کسی حصے کو دوبارہ پیش، تقسیم، تبدیل، ریورس انجینئر، یا کسی مشتق کام میں استعمال نہیں کیا جا سکتا۔</p>
+
+        <h2>روایتی مواد</h2>
+        <p>JapaMalaSol میں شامل منتر روایتی ہندو روحانی متون سے لیے گئے ہیں اور عوامی ملکیت میں ہیں۔ ایپ کے اندر ان منتروں کا مخصوص انتخاب، ترتیب، نقلِ حرفی، اور پیشکش MidMightBit Games کا اصل کام ہے۔</p>
+
+        <h2>ٹریڈ مارک کے اعترافات</h2>
+        <p>درج ذیل ٹریڈ مارکس اپنے متعلقہ مالکان کی ملکیت ہیں اور اس ایپلی کیشن اور اس کی دستاویزات میں صرف شناخت اور وضاحتی مقاصد کے لیے استعمال کیے گئے ہیں:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> Solana Foundation کا ٹریڈ مارک ہے۔</li>
+            <li><strong style="color: #ccc;">Seeker</strong> اور <strong style="color: #ccc;">Saga</strong> Solana Mobile Inc. کے ٹریڈ مارکس ہیں۔</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> Solana Seeker ڈیوائس سے وابستہ ہے۔</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> Solana Mobile Inc. نے تیار کیا ہے۔</li>
+            <li><strong style="color: #ccc;">Android</strong> Google LLC کا ٹریڈ مارک ہے۔</li>
+            <li><strong style="color: #ccc;">Material Design</strong> اور <strong style="color: #ccc;">Jetpack Compose</strong> Google LLC کے ٹریڈ مارکس ہیں۔</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> Kotlin Foundation کا ٹریڈ مارک ہے۔</li>
+        </ul>
+
+        <h2>کوئی وابستگی نہیں</h2>
+        <p>JapaMalaSol اور MidMightBit Games کی Solana Foundation، Solana Mobile Inc.، Google LLC، Kotlin Foundation، یا کسی مذہبی تنظیم، مندر، یا روحانی ادارے سے کوئی وابستگی نہیں ہے، اور نہ ہی انہوں نے اس کی توثیق یا سرپرستی کی ہے۔</p>
+
+        <h2>اجازت شدہ استعمال</h2>
+        <p>JapaMalaSol کا آپ کا استعمال <a href="terms.html">شرائطِ سروس</a> کے تحت ہے۔ آپ ایپلی کیشن کو صرف اسی حد تک استعمال کر سکتے ہیں جس کی ان شرائط کے تحت صریح اجازت دی گئی ہے۔</p>
+
+        <h2>DMCA اور کاپی رائٹ سے متعلق خدشات</h2>
+        <p>اگر آپ سمجھتے ہیں کہ JapaMalaSol کے اندر کوئی مواد آپ کے کاپی رائٹ کی خلاف ورزی کرتا ہے، تو براہ کرم درج ذیل معلومات کے ساتھ ہم سے رابطہ کریں:</p>
+        <ul>
+            <li>اس کاپی رائٹ شدہ کام کی تفصیل جس کی خلاف ورزی کا آپ دعویٰ کرتے ہیں</li>
+            <li>اس بات کی تفصیل کہ مبینہ خلاف ورزی کرنے والا مواد ایپلی کیشن کے اندر کہاں واقع ہے</li>
+            <li>آپ کی رابطہ معلومات (نام، پتہ، ای میل، فون نمبر)</li>
+            <li>ایک بیان کہ آپ کو نیک نیتی پر مبنی یقین ہے کہ یہ استعمال کاپی رائٹ کے مالک، اس کے ایجنٹ، یا قانون کی جانب سے مجاز نہیں ہے</li>
+            <li>ایک بیان، جھوٹی گواہی کی سزا کے تحت دیا گیا، کہ آپ کے نوٹس میں دی گئی معلومات درست ہیں اور یہ کہ آپ کاپی رائٹ کے مالک ہیں یا مالک کی جانب سے کارروائی کرنے کے مجاز ہیں</li>
+            <li>آپ کے جسمانی یا الیکٹرانک دستخط</li>
+        </ul>
+        <p>کاپی رائٹ سے متعلق تمام نوٹس یہاں بھیجیں: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="vi" lang="vi">
+<h1>Japa<span>Mala</span>Sol &mdash; Thông báo Bản quyền</h1>
+        <p class="date">Có hiệu lực: March 2026</p>
+
+        <h2>Bản quyền</h2>
+        <p>&copy; 2026 MidMightBit Games. Bảo lưu mọi quyền.</p>
+        <p>JapaMalaSol được phát triển và phát hành bởi MidMightBit Games, có trụ sở tại Melbourne, VIC, Australia.</p>
+
+        <h2>Tài sản Độc quyền</h2>
+        <p>Các thành phần sau đây của JapaMalaSol là tài sản trí tuệ độc quyền của MidMightBit Games và được bảo hộ bởi các luật về bản quyền và sở hữu trí tuệ hiện hành:</p>
+        <ul>
+            <li>Toàn bộ mã nguồn ứng dụng</li>
+            <li>Thiết kế giao diện người dùng (UI), bố cục và các thành phần đồ họa</li>
+            <li>Tài nguyên hình ảnh bao gồm biểu tượng, đồ họa và hình ảnh minh họa</li>
+            <li>Cách tổ chức và trình bày thư viện mantra được tuyển chọn</li>
+            <li>Việc lựa chọn và tuyển chọn các trích dẫn minh triết hằng ngày</li>
+            <li>Toàn bộ văn bản gốc, nội dung viết và tài liệu</li>
+        </ul>
+        <p>Không phần nào của các tài sản độc quyền này được phép sao chép, phân phối, sửa đổi, dịch ngược hoặc sử dụng trong bất kỳ tác phẩm phái sinh nào nếu không có sự cho phép rõ ràng bằng văn bản của MidMightBit Games.</p>
+
+        <h2>Nội dung Truyền thống</h2>
+        <p>Các mantra có trong JapaMalaSol được lấy từ các văn bản tâm linh truyền thống của Ấn Độ giáo và thuộc phạm vi công cộng. Việc lựa chọn, tổ chức, chuyển tự và trình bày cụ thể các mantra này trong Ứng dụng là tác phẩm gốc của MidMightBit Games.</p>
+
+        <h2>Ghi nhận Nhãn hiệu</h2>
+        <p>Các nhãn hiệu sau đây thuộc sở hữu của các chủ sở hữu tương ứng và được sử dụng trong ứng dụng này cùng tài liệu của ứng dụng chỉ nhằm mục đích nhận diện và mô tả:</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> là nhãn hiệu của Solana Foundation.</li>
+            <li><strong style="color: #ccc;">Seeker</strong> và <strong style="color: #ccc;">Saga</strong> là các nhãn hiệu của Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">SGT (Seeker Genesis Token)</strong> gắn liền với thiết bị Solana Seeker.</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> được phát triển bởi Solana Mobile Inc.</li>
+            <li><strong style="color: #ccc;">Android</strong> là nhãn hiệu của Google LLC.</li>
+            <li><strong style="color: #ccc;">Material Design</strong> và <strong style="color: #ccc;">Jetpack Compose</strong> là các nhãn hiệu của Google LLC.</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> là nhãn hiệu của Kotlin Foundation.</li>
+        </ul>
+
+        <h2>Không có Liên kết</h2>
+        <p>JapaMalaSol và MidMightBit Games không liên kết với, không được chứng thực bởi, và không được tài trợ bởi Solana Foundation, Solana Mobile Inc., Google LLC, Kotlin Foundation, hay bất kỳ tổ chức tôn giáo, đền thờ hoặc cơ sở tâm linh nào.</p>
+
+        <h2>Sử dụng được Phép</h2>
+        <p>Việc bạn sử dụng JapaMalaSol được điều chỉnh bởi <a href="terms.html">Điều khoản Dịch vụ</a>. Bạn chỉ được sử dụng ứng dụng theo đúng những gì được cho phép rõ ràng trong các điều khoản đó.</p>
+
+        <h2>DMCA &amp; Vấn đề Bản quyền</h2>
+        <p>Nếu bạn cho rằng bất kỳ nội dung nào trong JapaMalaSol xâm phạm bản quyền của bạn, vui lòng liên hệ với chúng tôi kèm theo các thông tin sau:</p>
+        <ul>
+            <li>Mô tả về tác phẩm có bản quyền mà bạn cho rằng đã bị xâm phạm</li>
+            <li>Mô tả về vị trí của tài liệu bị cho là xâm phạm bên trong ứng dụng</li>
+            <li>Thông tin liên hệ của bạn (tên, địa chỉ, email, số điện thoại)</li>
+            <li>Một tuyên bố rằng bạn tin tưởng một cách ngay tình rằng việc sử dụng đó không được chủ sở hữu bản quyền, đại diện của họ hoặc pháp luật cho phép</li>
+            <li>Một tuyên bố, được đưa ra với trách nhiệm chịu hình phạt về tội khai man, rằng thông tin trong thông báo của bạn là chính xác và rằng bạn là chủ sở hữu bản quyền hoặc được ủy quyền hành động thay mặt chủ sở hữu</li>
+            <li>Chữ ký vật lý hoặc chữ ký điện tử của bạn</li>
+        </ul>
+        <p>Gửi mọi thông báo liên quan đến bản quyền tới: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="zh-CN" lang="zh-CN">
+<h1>Japa<span>Mala</span>Sol &mdash; 版权声明</h1>
+        <p class="date">生效日期：March 2026</p>
+
+        <h2>版权</h2>
+        <p>&copy; 2026 MidMightBit Games。保留所有权利。</p>
+        <p>JapaMalaSol 由位于 Melbourne, VIC, Australia 的 MidMightBit Games 开发并发行。</p>
+
+        <h2>专有材料</h2>
+        <p>JapaMalaSol 的下列要素属于 MidMightBit Games 的专有知识产权，受适用的版权法及知识产权法保护：</p>
+        <ul>
+            <li>全部应用程序源代码</li>
+            <li>用户界面（UI）设计、布局及视觉元素</li>
+            <li>视觉素材，包括图标、图形和图像</li>
+            <li>精选曼特拉（mantra）库的编排与呈现</li>
+            <li>每日智慧箴言的甄选与编纂</li>
+            <li>全部原创文本、文案和文档</li>
+        </ul>
+        <p>未经 MidMightBit Games 明确的书面许可，不得以任何方式复制、分发、修改、逆向工程这些专有材料的任何部分，或将其用于任何衍生作品。</p>
+
+        <h2>传统内容</h2>
+        <p>JapaMalaSol 所收录的曼特拉取自印度教传统灵修典籍，属于公有领域。这些曼特拉在本应用内的具体甄选、编排、转写和呈现方式，是 MidMightBit Games 的原创作品。</p>
+
+        <h2>商标归属</h2>
+        <p>下列商标均为其各自所有者的财产，在本应用及其文档中使用，仅用于识别和描述目的：</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> 是 Solana Foundation 的商标。</li>
+            <li><strong style="color: #ccc;">Seeker</strong> 和 <strong style="color: #ccc;">Saga</strong> 是 Solana Mobile Inc. 的商标。</li>
+            <li><strong style="color: #ccc;">SGT（Seeker Genesis Token）</strong> 与 Solana Seeker 设备相关联。</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter (MWA)</strong> 由 Solana Mobile Inc. 开发。</li>
+            <li><strong style="color: #ccc;">Android</strong> 是 Google LLC 的商标。</li>
+            <li><strong style="color: #ccc;">Material Design</strong> 和 <strong style="color: #ccc;">Jetpack Compose</strong> 是 Google LLC 的商标。</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> 是 Kotlin Foundation 的商标。</li>
+        </ul>
+
+        <h2>无关联关系</h2>
+        <p>JapaMalaSol 与 MidMightBit Games 均不隶属于 Solana Foundation、Solana Mobile Inc.、Google LLC、Kotlin Foundation，或任何宗教组织、寺庙或灵修机构，亦未获得其认可或赞助。</p>
+
+        <h2>许可使用</h2>
+        <p>您对 JapaMalaSol 的使用受 <a href="terms.html">服务条款</a> 管辖。您只能在该等条款明确允许的范围内使用本应用。</p>
+
+        <h2>DMCA &amp; 版权事宜</h2>
+        <p>如果您认为 JapaMalaSol 内的任何内容侵犯了您的版权，请通过以下信息与我们联系：</p>
+        <ul>
+            <li>您主张遭到侵权的受版权保护作品的描述</li>
+            <li>被指称的侵权材料在本应用内所处位置的描述</li>
+            <li>您的联系方式（姓名、地址、电子邮箱、电话号码）</li>
+            <li>一份声明，表明您善意地相信该使用未经版权所有者、其代理人或法律授权</li>
+            <li>一份在伪证罪处罚下作出的声明，表明您通知中的信息准确无误，且您是版权所有者或获授权代表所有者行事</li>
+            <li>您的实体签名或电子签名</li>
+        </ul>
+        <p>请将所有与版权相关的通知发送至：<a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
+
+        <article id="zh-TW" lang="zh-TW">
+<h1>Japa<span>Mala</span>Sol &mdash; 著作權聲明</h1>
+        <p class="date">生效日期：March 2026</p>
+
+        <h2>著作權</h2>
+        <p>&copy; 2026 MidMightBit Games。保留一切權利。</p>
+        <p>JapaMalaSol 由位於 Melbourne, VIC, Australia 的 MidMightBit Games 開發並發行。</p>
+
+        <h2>專屬素材</h2>
+        <p>JapaMalaSol 之下列要素為 MidMightBit Games 之專屬智慧財產，並受適用之著作權及智慧財產權法律保護：</p>
+        <ul>
+            <li>所有應用程式原始碼</li>
+            <li>使用者介面（UI）設計、版面配置及視覺元素</li>
+            <li>視覺素材，包括圖示、圖形及影像</li>
+            <li>經彙整之真言庫編排與呈現方式</li>
+            <li>每日智慧語錄之選錄與彙整</li>
+            <li>所有原創文字、文案及文件</li>
+        </ul>
+        <p>未經 MidMightBit Games 明示書面許可，不得重製、散布、修改、還原工程該等專屬素材之任何部分，亦不得將其用於任何衍生著作。</p>
+
+        <h2>傳統內容</h2>
+        <p>JapaMalaSol 所收錄之真言取自傳統印度教靈性典籍，屬於公共領域。該等真言於本應用程式內之特定選錄、編排、轉寫及呈現方式，為 MidMightBit Games 之原創著作。</p>
+
+        <h2>商標聲明</h2>
+        <p>下列商標為其各自所有人之財產，於本應用程式及其文件中使用，僅供識別及描述之用：</p>
+        <ul>
+            <li><strong style="color: #ccc;">Solana</strong> 為 Solana Foundation 之商標。</li>
+            <li><strong style="color: #ccc;">Seeker</strong> 與 <strong style="color: #ccc;">Saga</strong> 為 Solana Mobile Inc. 之商標。</li>
+            <li><strong style="color: #ccc;">SGT（Seeker Genesis Token）</strong> 與 Solana Seeker 裝置相關聯。</li>
+            <li><strong style="color: #ccc;">Mobile Wallet Adapter（MWA）</strong> 由 Solana Mobile Inc. 開發。</li>
+            <li><strong style="color: #ccc;">Android</strong> 為 Google LLC 之商標。</li>
+            <li><strong style="color: #ccc;">Material Design</strong> 與 <strong style="color: #ccc;">Jetpack Compose</strong> 為 Google LLC 之商標。</li>
+            <li><strong style="color: #ccc;">Kotlin</strong> 為 Kotlin Foundation 之商標。</li>
+        </ul>
+
+        <h2>無隸屬關係</h2>
+        <p>JapaMalaSol 與 MidMightBit Games 並未與 Solana Foundation、Solana Mobile Inc.、Google LLC、Kotlin Foundation，或任何宗教組織、寺廟或靈性機構有隸屬關係，亦未獲其背書或贊助。</p>
+
+        <h2>允許之使用</h2>
+        <p>您對 JapaMalaSol 之使用受<a href="terms.html">服務條款</a>規範。您僅得於該等條款明示允許之範圍內使用本應用程式。</p>
+
+        <h2>DMCA 與著作權相關事宜</h2>
+        <p>若您認為 JapaMalaSol 內之任何內容侵害您的著作權，請提供下列資訊與我們聯絡：</p>
+        <ul>
+            <li>您主張遭侵害之受著作權保護著作之說明</li>
+            <li>所稱侵權素材於本應用程式內所在位置之說明</li>
+            <li>您的聯絡資訊（姓名、地址、電子郵件、電話號碼）</li>
+            <li>一份聲明，表明您本於善意相信該使用未經著作權人、其代理人或法律授權</li>
+            <li>一份於偽證罪處罰下所作之聲明，表明您通知中之資訊正確無誤，且您為著作權人或經授權代表著作權人行事</li>
+            <li>您的實體或電子簽名</li>
+        </ul>
+        <p>請將所有著作權相關通知寄送至：<a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        </article>
 
         <div class="footer">
             <p>&copy; 2026 MidMightBit Games. Melbourne, VIC, Australia.</p>
